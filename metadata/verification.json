@@ -1,0 +1,466 @@
+[
+  {
+    "label": "R._rhodochrous_ATCC_17895",
+    "accession": "NZ_ASJJ01000138.1",
+    "start": 275,
+    "end": 1792,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "ATCC 17895"
+    ],
+    "source_organism": [
+      "Rhodococcus erythropolis"
+    ],
+    "sequence_sha256": "219535658f8fbd53d1aba153e6ae7559b5f66dda6126372acaafe0f47fe8dc69"
+  },
+  {
+    "label": "R._erythropolis_PR4",
+    "accession": "NC_012490.1",
+    "start": 572193,
+    "end": 573710,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "PR4"
+    ],
+    "source_organism": [
+      "Rhodococcus erythropolis PR4"
+    ],
+    "sequence_sha256": "219535658f8fbd53d1aba153e6ae7559b5f66dda6126372acaafe0f47fe8dc69"
+  },
+  {
+    "label": "R._erythropolis_FUR100",
+    "accession": "NZ_JAECSB010000094.1",
+    "start": 3195,
+    "end": 4712,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "FUR100"
+    ],
+    "source_organism": [
+      "Rhodococcus erythropolis"
+    ],
+    "sequence_sha256": "219535658f8fbd53d1aba153e6ae7559b5f66dda6126372acaafe0f47fe8dc69"
+  },
+  {
+    "label": "R._qingshengii_VT6",
+    "accession": "NZ_CP088906.1",
+    "start": 2282836,
+    "end": 2284356,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "VT6"
+    ],
+    "source_organism": [
+      "Rhodococcus qingshengii"
+    ],
+    "sequence_sha256": "8136516dc2cdbc6fd7fd016bd68b163488cc7c89bcb8bf01a94c7339efc527f6"
+  },
+  {
+    "label": "R._sp._BH4",
+    "accession": "NZ_CP014941.1",
+    "start": 569643,
+    "end": 571160,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "BH4"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. BH4"
+    ],
+    "sequence_sha256": "c7c35cfaf5f26a6d24b01c3fdec91d0943885b2035154555d9b1bf4c99e8d50c"
+  },
+  {
+    "label": "R._qingshengii_VER34",
+    "accession": "NZ_CP085042.1",
+    "start": 618809,
+    "end": 620326,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "VER34"
+    ],
+    "source_organism": [
+      "Rhodococcus qingshengii"
+    ],
+    "sequence_sha256": "82e23f42a1a99517de6862c406e2fe7188dd8d7cec92581f80a43b442b3d2fa4"
+  },
+  {
+    "label": "R._qingshengii_djl-6",
+    "accession": "NZ_CP096563.1",
+    "start": 582406,
+    "end": 583923,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "djl-6"
+    ],
+    "source_organism": [
+      "Rhodococcus qingshengii JCM 15477"
+    ],
+    "sequence_sha256": "c7c35cfaf5f26a6d24b01c3fdec91d0943885b2035154555d9b1bf4c99e8d50c"
+  },
+  {
+    "label": "R._sp._NCIMB_12038",
+    "accession": "NZ_NHML01000011.1",
+    "start": 291192,
+    "end": 292710,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "NCIMB 12038"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. NCIMB 12038"
+    ],
+    "sequence_sha256": "e26a80375db66e1d6ec72dfce15354ce61e9acc34fe5d0cf97d5b9a700546d56"
+  },
+  {
+    "label": "R._sp._USK10",
+    "accession": "NZ_CP076048.1",
+    "start": 962985,
+    "end": 964503,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "USK10"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. USK10"
+    ],
+    "sequence_sha256": "3fee75d7656eaf4d72acf0c9016f7b4beacd932e4c3e4117003fe1e8ed02618d"
+  },
+  {
+    "label": "R._opacus_PD630",
+    "accession": "NZ_CP080954.2",
+    "start": 289598,
+    "end": 291116,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "PD630"
+    ],
+    "source_organism": [
+      "Rhodococcus opacus PD630"
+    ],
+    "sequence_sha256": "9fb4633c2a435871be4532dba6c41fc3a1fba56424176026308417027737e7f2"
+  },
+  {
+    "label": "R._sp._WB9",
+    "accession": "NZ_CP041769.1",
+    "start": 391519,
+    "end": 393037,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "WB9"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. WB9"
+    ],
+    "sequence_sha256": "3fee75d7656eaf4d72acf0c9016f7b4beacd932e4c3e4117003fe1e8ed02618d"
+  },
+  {
+    "label": "R._opacus_3D",
+    "accession": "CP128998.1",
+    "start": 4602064,
+    "end": 4603587,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "3D"
+    ],
+    "source_organism": [
+      "Rhodococcus opacus"
+    ],
+    "sequence_sha256": "325966182c2fd31bdcfdcf3e9e4274fc57e0e33926217988b460277d41ad57c5"
+  },
+  {
+    "label": "R._opacus_S8",
+    "accession": "NZ_CP093380.1",
+    "start": 7192010,
+    "end": 7193534,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "S8"
+    ],
+    "source_organism": [
+      "Rhodococcus opacus"
+    ],
+    "sequence_sha256": "553d56ea12658c390d825967d7d14138d7cf7622c4435b4e6e9ca2240a091435"
+  },
+  {
+    "label": "R._opacus_R7",
+    "accession": "NZ_CP008947.1",
+    "start": 4790653,
+    "end": 4792171,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "R7"
+    ],
+    "source_organism": [
+      "Rhodococcus opacus"
+    ],
+    "sequence_sha256": "9fb4633c2a435871be4532dba6c41fc3a1fba56424176026308417027737e7f2"
+  },
+  {
+    "label": "R._jostii_RHA1",
+    "accession": "NC_008268.1",
+    "start": 1001497,
+    "end": 1003014,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "RHA1"
+    ],
+    "source_organism": [
+      "Rhodococcus jostii RHA1"
+    ],
+    "sequence_sha256": "2f10b06538b801fa86dcc0645c3ca9752d4652d58440b788a7dc27c487a2ce92"
+  },
+  {
+    "label": "R._sp._DK17",
+    "accession": "NZ_CP118326.2",
+    "start": 1043384,
+    "end": 1044901,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "DK17"
+    ],
+    "source_organism": [
+      "Rhodococcus aromaticivorans"
+    ],
+    "sequence_sha256": "2f10b06538b801fa86dcc0645c3ca9752d4652d58440b788a7dc27c487a2ce92"
+  },
+  {
+    "label": "R._sp._BCP1",
+    "accession": "NZ_CM002177.1",
+    "start": 2420621,
+    "end": 2422140,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "BCP1"
+    ],
+    "source_organism": [
+      "Rhodococcus aetherivorans"
+    ],
+    "sequence_sha256": "84e7d8e548b77e9125061c4075c74827a22dc8b57fb864fc4a456c48d5fad42b"
+  },
+  {
+    "label": "R._ruber_YC-YT1",
+    "accession": "NZ_CP023714.1",
+    "start": 548400,
+    "end": 549922,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "YC-YT1"
+    ],
+    "source_organism": [
+      "Rhodococcus ruber"
+    ],
+    "sequence_sha256": "173200ed8b73dd166771326f3582a6ce0b19d4a21f0f8fdca684ca1dc68d9e21"
+  },
+  {
+    "label": "R._sp._P14",
+    "accession": "NZ_CP024315.1",
+    "start": 880500,
+    "end": 882022,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "P14"
+    ],
+    "source_organism": [
+      "Rhodococcus ruber"
+    ],
+    "sequence_sha256": "173200ed8b73dd166771326f3582a6ce0b19d4a21f0f8fdca684ca1dc68d9e21"
+  },
+  {
+    "label": "R._ruber_R1",
+    "accession": "NZ_CP038030.2",
+    "start": 332341,
+    "end": 333863,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "R1"
+    ],
+    "source_organism": [
+      "Rhodococcus ruber"
+    ],
+    "sequence_sha256": "173200ed8b73dd166771326f3582a6ce0b19d4a21f0f8fdca684ca1dc68d9e21"
+  },
+  {
+    "label": "R._sp._Q1",
+    "accession": "NZ_SDMJ01000019.1",
+    "start": 3621,
+    "end": 5142,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "Q1"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. Q1"
+    ],
+    "sequence_sha256": "b4753032f634fe415f3e3df1b5529b6ce42bf2a44791ce42e5a6edee93c6b4b4"
+  },
+  {
+    "label": "R._rhodochrous_ATCC_BAA870",
+    "accession": "NZ_CP032675.1",
+    "start": 682506,
+    "end": 684027,
+    "strand": 2,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "ATCC BAA870"
+    ],
+    "source_organism": [
+      "Rhodococcus rhodochrous"
+    ],
+    "sequence_sha256": "b2701ffc2d40b75f9f0378be03691ecd71eec5312f6099aadad50fb8fbdecd0b"
+  },
+  {
+    "label": "R._pyridinivorans_5Ap",
+    "accession": "NZ_CP063450.1",
+    "start": 281723,
+    "end": 283244,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "5Ap"
+    ],
+    "source_organism": [
+      "Rhodococcus pyridinivorans"
+    ],
+    "sequence_sha256": "570141f41f2367d94edbd888a32403b106ef102fb61ce37f964bc81f39222ff3"
+  },
+  {
+    "label": "R._pyridinivorans_B403",
+    "accession": "NZ_CP066853.1",
+    "start": 255055,
+    "end": 256576,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "B403"
+    ],
+    "source_organism": [
+      "Rhodococcus pyridinivorans"
+    ],
+    "sequence_sha256": "097f725841cfbb122d1e2ae8c9451b74816013d0874db5579250d596fe8cbd1e"
+  },
+  {
+    "label": "R._hoagii_WY",
+    "accession": "NZ_CP041647.1",
+    "start": 922206,
+    "end": 923724,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "WY"
+    ],
+    "source_organism": [
+      "Rhodococcus (subgen. Prescottella) equi"
+    ],
+    "sequence_sha256": "cd2f02773eec579c7fc6514769fb555d2d18caae558a33f02ba9a54e89162a1a"
+  },
+  {
+    "label": "R._hoagii_P2117036",
+    "accession": "NZ_CP093553.1",
+    "start": 239217,
+    "end": 240735,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "P2117036"
+    ],
+    "source_organism": [
+      "Rhodococcus (subgen. Prescottella) equi"
+    ],
+    "sequence_sha256": "cd2f02773eec579c7fc6514769fb555d2d18caae558a33f02ba9a54e89162a1a"
+  },
+  {
+    "label": "R._sp._Eu-32",
+    "accession": "NZ_QGNK01000043.1",
+    "start": 8,
+    "end": 1525,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "Eu-32"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. Eu-32"
+    ],
+    "sequence_sha256": "e873642c2ba15066cd99c7b8aafa6853254ea31728b0b24156f5e6ebcef9ae52"
+  },
+  {
+    "label": "R._sp._WAY2",
+    "accession": "NZ_CP046572.1",
+    "start": 721940,
+    "end": 723457,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "WAY2"
+    ],
+    "source_organism": [
+      "Rhodococcus sp. WAY2"
+    ],
+    "sequence_sha256": "fbfac9b7ed3d2b59a8d177bae51e88801691be38a69bb32d0d706a15c63334b9"
+  },
+  {
+    "label": "R._sp._S2-17",
+    "accession": "NZ_CP021354.1",
+    "start": 2774117,
+    "end": 2775636,
+    "strand": 1,
+    "sequence_matches_ncbi_genbank_region": true,
+    "annotated_16S_feature_matches": true,
+    "source_strain": [
+      "S2-17"
+    ],
+    "source_organism": [
+      "Rhodococcus oxybenzonivorans"
+    ],
+    "sequence_sha256": "6d76d40428ab3f04a0a2a8a93bb59ea429503a071f5081dc73ae5170019ff33b"
+  }
+]

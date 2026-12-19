@@ -1,0 +1,16 @@
+e1bdca77bc3633a176824dbdcde48e82  ./annotation_hashes.txt
+695bbc30790c40de9728e62df2ed1833  ./GCF_000014565.1_ASM1456v1_assembly_report.txt
+939e1ae1d055c52badeb97177cb80ed4  ./GCF_000014565.1_ASM1456v1_assembly_stats.txt
+5e2801def2bcd0214524e5adbdbe4842  ./GCF_000014565.1_ASM1456v1_cds_from_genomic.fna.gz
+35eed13d9ab394beed2ee85acbb4ec6f  ./GCF_000014565.1_ASM1456v1_fcs_report.txt
+2f4203e1aed1bedf911556283f00a215  ./GCF_000014565.1_ASM1456v1_feature_count.txt
+4ab829c753d0f2dd135be1b989a8d292  ./GCF_000014565.1_ASM1456v1_feature_table.txt.gz
+9c935368cc58c23dd71fea2ccdf4f8bf  ./GCF_000014565.1_ASM1456v1_gene_ontology.gaf.gz
+94e45261bedb01ef81da0dfccfad39de  ./GCF_000014565.1_ASM1456v1_genomic.fna.gz
+9325ac837adec0b4246ecc13de69c73d  ./GCF_000014565.1_ASM1456v1_genomic.gbff.gz
+31ab2d9085cadd9fda7b9ed0c608a022  ./GCF_000014565.1_ASM1456v1_genomic.gff.gz
+247230b50b5a4b460d6e8eb6a71e9081  ./GCF_000014565.1_ASM1456v1_genomic.gtf.gz
+db6faf2f17f4101d93510bee5c9e7270  ./GCF_000014565.1_ASM1456v1_protein.faa.gz
+f513a6aab2c3b5c80f873b00340aa970  ./GCF_000014565.1_ASM1456v1_protein.gpff.gz
+84d208361a329e8f0dd179ce96951ada  ./GCF_000014565.1_ASM1456v1_rna_from_genomic.fna.gz
+e401f4e691d5c633c1564135a1db5d62  ./GCF_000014565.1_ASM1456v1_translated_cds.faa.gz

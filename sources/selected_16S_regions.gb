@@ -1,0 +1,3543 @@
+LOCUS       NZ_ASJJ01000138         1518 bp    DNA     linear   CON 29-AUG-2026
+DEFINITION  Rhodococcus erythropolis strain ATCC 17895 contig_138, whole genome
+            sequence.
+ACCESSION   NZ_ASJJ01000138 REGION: 275..1792
+VERSION     NZ_ASJJ01000138.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN02469312
+            Assembly: GCF_000469645.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus erythropolis
+  ORGANISM  Rhodococcus erythropolis
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Chen,B.-S., Resch,V., Otten,L., Muyzer,G. and Hanefeld,U.
+  TITLE     Draft genome sequence of Rhodococcus rhodochrous strain ATCC 17895
+            by next-generation technology
+  JOURNAL   Stand Genomic Sci (2013) In press
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Chen,B.-S., Resch,V., Otten,L., Muyzer,G. and Hanefeld,U.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-MAY-2013) Department of Biotechnology, Applied
+            Sciences, Julianalaan 136, Delft 2628BL, The Netherlands
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            ASJJ01000138.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method       :: SSPACE v. 2.3; GapFiller v. 1.10
+            Genome Coverage       :: 50x
+            Sequencing Technology :: Illumina HiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_000469645.1-RS_2026_08_29
+            Annotation Date                   :: 08/29/2026 01:52:50
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 6,612
+            CDSs (total)                      :: 6,556
+            Genes (coding)                    :: 6,406
+            CDSs (with protein)               :: 6,406
+            Genes (RNA)                       :: 56
+            rRNAs                             :: 1, 1, 1 (5S, 16S, 23S)
+            complete rRNAs                    :: 1, 1, 1 (5S, 16S, 23S)
+            partial rRNAs                     ::
+            tRNAs                             :: 50
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 150
+            CDSs (without protein)            :: 150
+            Pseudo Genes (ambiguous residues) :: 0 of 150
+            Pseudo Genes (frameshifted)       :: 32 of 150
+            Pseudo Genes (incomplete)         :: 123 of 150
+            Pseudo Genes (internal stop)      :: 2 of 150
+            Pseudo Genes (multiple problems)  :: 7 of 150
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus erythropolis"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="contig_138"
+                     /strain="ATCC 17895"
+                     /culture_collection="ATCC:17895"
+                     /db_xref="taxon:1833"
+     gene            1..1518
+                     /locus_tag="L299_RS0131920"
+     rRNA            1..1518
+                     /locus_tag="L299_RS0131920"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctca
+      181 ggttgcatga cttggggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NC_012490               1518 bp    DNA     linear   CON 03-APR-2026
+DEFINITION  Rhodococcus erythropolis PR4, complete sequence.
+ACCESSION   NC_012490 REGION: 572193..573710
+VERSION     NC_012490.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMD00060932
+            Assembly: GCF_000010105.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus erythropolis PR4
+  ORGANISM  Rhodococcus erythropolis PR4
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1
+  AUTHORS   Sekine,M., Tanikawa,S., Omata,S., Saito,M., Fujisawa,T.,
+            Tsukatani,N., Tajima,T., Sekigawa,T., Kosugi,H., Matsuo,Y.,
+            Nishiko,R., Imamura,K., Ito,M., Narita,H., Tago,S., Fujita,N. and
+            Harayama,S.
+  TITLE     Sequence analysis of three plasmids harboured in Rhodococcus
+            erythropolis strain PR4
+  JOURNAL   Environ Microbiol 8 (2), 334-346 (2006)
+   PUBMED   16423019
+REFERENCE   2
+  AUTHORS   Takarada,H., Sekine,M., Hosoyama,A., Yamada,R., Fujisawa,T.,
+            Omata,S., Shimizu,A., Tsukatani,N., Tanikawa,S., Fujita,N. and
+            Harayama,S.
+  TITLE     Comparison of the complete genome sequences of Rhodococcus
+            erythropolis PR4 and Rhodococcus opacus B4
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1518)
+  AUTHORS   Sekine,M., Tanikawa,S., Omata,S., Saito,M., Fujisawa,T.,
+            Tsukatani,N., Tajima,T., Sekigawa,T., Kosugi,H., Baba,S., Takei,Y.,
+            Terui,Y., Matsuo,Y., Nishiko,R., Ito,M., Tago,S., Fujita,N. and
+            Harayama,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (31-MAR-2005) Contact:Director-General Department of
+            Biotechnology National Institute of Technology and Evaluation, NITE
+            Genome Analysis Center (NGAC), Department of Biotechnology; 2-49-10
+            Nishihara, Shibuya-ku, Tokyo 151-0066, Japan URL
+            :http://www.bio.nite.go.jp/
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            AP008957.1.
+            Rhodococcus erythropolis strain PR4 has been isolated from the
+            Pacific Ocean. This strain was capable of degrading normal alkanes
+            as well as branched alkanes as sources of carbon and energy
+            (Komukai-Nakamura et al., 1996).
+            
+            This work was supported by NEDO.
+            
+            Please visit our web site.
+            URL:http://www.bio.nite.go.jp/
+            
+            DOGAN ; Database of Genomes Analyzed at NITE
+            The database contains genome sequence data, physical maps and the
+            genomic and proteomic data of the microorganisms analyzed.
+            URL:http://www.bio.nite.go.jp/dogan/Top
+            
+            The microbial strain and microbial genomic DNA clones used for the
+            sequencing project are available through the NBRC.
+            URL:http://www.nbrc.nite.go.jp/e/index.html.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_000010105.1-RS_2026_03_30
+            Annotation Date                   :: 03/30/2026 14:01:32
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 6,535
+            CDSs (total)                      :: 6,463
+            Genes (coding)                    :: 6,396
+            CDSs (with protein)               :: 6,396
+            Genes (RNA)                       :: 72
+            rRNAs                             :: 5, 5, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 5, 5, 5 (5S, 16S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 67
+            CDSs (without protein)            :: 67
+            Pseudo Genes (ambiguous residues) :: 0 of 67
+            Pseudo Genes (frameshifted)       :: 24 of 67
+            Pseudo Genes (incomplete)         :: 51 of 67
+            Pseudo Genes (internal stop)      :: 8 of 67
+            Pseudo Genes (multiple problems)  :: 16 of 67
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus erythropolis PR4"
+                     /mol_type="genomic DNA"
+                     /strain="PR4"
+                     /isolation_source="seawater"
+                     /db_xref="NBRC:100887"
+                     /db_xref="taxon:234621"
+                     /note="This strain is also named as MBIC01337, PR4.;
+                     synonym: Rhodococcus erythropolis NBRC 100887"
+     gene            1..1518
+                     /locus_tag="RER_RS04560"
+                     /old_locus_tag="RER_r0010"
+     rRNA            1..1518
+                     /locus_tag="RER_RS04560"
+                     /old_locus_tag="RER_r0010"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctca
+      181 ggttgcatga cttggggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_JAECSB010000094      1518 bp    DNA     linear   CON 31-AUG-2026
+DEFINITION  Rhodococcus erythropolis strain FUR100 FUR100_94, whole genome
+            sequence.
+ACCESSION   NZ_JAECSB010000094 REGION: complement(3195..4712)
+VERSION     NZ_JAECSB010000094.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN16882220
+            Assembly: GCF_016019085.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus erythropolis
+  ORGANISM  Rhodococcus erythropolis
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Woiski,C.
+  TITLE     Draft genome sequence of furan degrading bacterial strain FUR100
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Woiski,C.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-DEC-2020) Institute for Sanitary Engineering, Water
+            Quality and Solid Waste Management, Department of Biological Waste
+            Air Purification, University of Stuttgart, Bandtaele 2, Stuttgart
+            70569, Germany
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            JAECSB010000094.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 2018
+            Assembly Method        :: ABySS v. 2018
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 215.0x
+            Sequencing Technology  :: Illumina HiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_016019085.1-RS_2026_08_30
+            Annotation Date                   :: 08/30/2026 18:53:12
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,250
+            CDSs (total)                      :: 7,188
+            Genes (coding)                    :: 7,089
+            CDSs (with protein)               :: 7,089
+            Genes (RNA)                       :: 62
+            rRNAs                             :: 4, 1, 1 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 1 (5S, 16S)
+            partial rRNAs                     :: 1 (23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 99
+            CDSs (without protein)            :: 99
+            Pseudo Genes (ambiguous residues) :: 0 of 99
+            Pseudo Genes (frameshifted)       :: 33 of 99
+            Pseudo Genes (incomplete)         :: 72 of 99
+            Pseudo Genes (internal stop)      :: 8 of 99
+            Pseudo Genes (multiple problems)  :: 13 of 99
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus erythropolis"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="FUR100_94"
+                     /strain="FUR100"
+                     /isolation_source="soil and activated sludge"
+                     /db_xref="taxon:1833"
+                     /geo_loc_name="Germany"
+                     /collection_date="2012"
+     gene            1..1518
+                     /locus_tag="I3517_RS29175"
+                     /old_locus_tag="I3517_29165"
+     rRNA            1..1518
+                     /locus_tag="I3517_RS29175"
+                     /old_locus_tag="I3517_29165"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctca
+      181 ggttgcatga cttggggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP088906             1521 bp    DNA     linear   CON 11-FEB-2026
+DEFINITION  Rhodococcus qingshengii strain VT6 chromosome, complete genome.
+ACCESSION   NZ_CP088906 REGION: complement(2282836..2284356)
+VERSION     NZ_CP088906.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN23500510
+            Assembly: GCF_021165975.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus qingshengii
+  ORGANISM  Rhodococcus qingshengii
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1  (bases 1 to 1521)
+  AUTHORS   Delegan,Y., Petrikov,K., Frantsuzova,E., Travkin,V., Bogun,A. and
+            Solyanikova,I.
+  TITLE     Complete genome sequence of Rhodococcus sp. VT6, a promising
+            degrader of persistent pollutants and biosurfactant producing
+            strain
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1521)
+  AUTHORS   Delegan,Y., Petrikov,K., Frantsuzova,E., Travkin,V., Bogun,A. and
+            Solyanikova,I.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-NOV-2021) Laboratory of Physiology of microrganisms,
+            IBPM RAS, Prospekt Nauki 5, Puschino, Moscow region 142290, Russia
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP088906.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from IBPM RAS, laboratory of
+            physiology of microorganisms.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 25-NOV-2021
+            Assembly Method        :: SPAdes v. 3.15.0; flye v. 2.9
+            Assembly Name          :: Rh_VT6
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 321.0x
+            Sequencing Technology  :: Illumina HiSeq; Oxford Nanopore MinION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_021165975.1-RS_2026_02_11
+            Annotation Date                   :: 02/11/2026 11:26:34
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 6,930
+            CDSs (total)                      :: 6,858
+            Genes (coding)                    :: 6,688
+            CDSs (with protein)               :: 6,688
+            Genes (RNA)                       :: 72
+            rRNAs                             :: 5, 5, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 5, 5, 5 (5S, 16S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 170
+            CDSs (without protein)            :: 170
+            Pseudo Genes (ambiguous residues) :: 0 of 170
+            Pseudo Genes (frameshifted)       :: 90 of 170
+            Pseudo Genes (incomplete)         :: 87 of 170
+            Pseudo Genes (internal stop)      :: 17 of 170
+            Pseudo Genes (multiple problems)  :: 21 of 170
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1521
+                     /organism="Rhodococcus qingshengii"
+                     /mol_type="genomic DNA"
+                     /strain="VT6"
+                     /isolation_source="forest soil"
+                     /db_xref="taxon:334542"
+                     /geo_loc_name="Russia: Pushchino"
+                     /collection_date="2010"
+                     /collected_by="Travkin V."
+                     /identified_by="Delegan Y."
+     gene            1..1521
+                     /locus_tag="LRL17_RS10615"
+                     /old_locus_tag="LRL17_10615"
+     rRNA            1..1521
+                     /locus_tag="LRL17_RS10615"
+                     /old_locus_tag="LRL17_10615"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctcc
+      181 tatcgcatgg tgggtggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cccttgtggt cggtatacag
+     1021 gtggtgcatg gctgtcgtca gctcgtgtcg tgagatgttg ggttaagtcc cgcaacgagc
+     1081 gcaaccccta tcttatgttg ccagcacgtt atggtgggga ctcgtaagag actgccgggg
+     1141 tcaactcgga ggaaggtggg gacgacgtca agtcatcatg ccccttatgt ccaggggctt
+     1201 cacacatgct acaatggcca gtacagaggg ctgcgagacc gtgaggtgga gcgaatccct
+     1261 taaagctggt ctcagttcgg atcggggtct gcaactcgac cccgtgaagt cggagtcgct
+     1321 agtaatcgca gatcagcaac gctgcggtga atacgttccc gggccttgta cacaccgccc
+     1381 gtcacgtcat gaaagtcggt aacacccgaa gccggtggct taaccccttg tgggagggag
+     1441 ccgtcgaagg tgggatcggc gattgggacg aagtcgtaac aaggtagccg taccggaagg
+     1501 tgcggctgga tcacctcctt t
+//
+
+
+LOCUS       NZ_CP014941             1518 bp    DNA     linear   CON 27-AUG-2025
+DEFINITION  Rhodococcus sp. BH4 chromosome, complete genome.
+ACCESSION   NZ_CP014941 REGION: 569643..571160
+VERSION     NZ_CP014941.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN04538165
+            Assembly: GCF_002079265.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus sp. BH4
+  ORGANISM  Rhodococcus sp. BH4
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Lee,J.-K., Kim,Y.-W., Lee,S.J., Jeong,H. and Lee,C.-H.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (10-MAR-2016) Department of Biomedical Science and
+            Biotechnology, Paichai University, Paichai-ro 155-40, Daejeon
+            302-735, Republic of Korea
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP014941.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Jung-Kee Lee
+            (leejk@pcu.ac.kr), Paichai University, Republic of Korea.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: JUL-2015
+            Assembly Method        :: RS HGAP Assembly 2 SMRT analysis v. 2.3.0
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 120.8x
+            Sequencing Technology  :: PacBio
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_002079265.1-RS_2025_08_25
+            Annotation Date                   :: 08/25/2025 09:36:03
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 6,569
+            CDSs (total)                      :: 6,498
+            Genes (coding)                    :: 6,445
+            CDSs (with protein)               :: 6,445
+            Genes (RNA)                       :: 71
+            rRNAs                             :: 5, 5, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 5, 5, 5 (5S, 16S, 23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 53
+            CDSs (without protein)            :: 53
+            Pseudo Genes (ambiguous residues) :: 0 of 53
+            Pseudo Genes (frameshifted)       :: 26 of 53
+            Pseudo Genes (incomplete)         :: 39 of 53
+            Pseudo Genes (internal stop)      :: 5 of 53
+            Pseudo Genes (multiple problems)  :: 16 of 53
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus sp. BH4"
+                     /mol_type="genomic DNA"
+                     /strain="BH4"
+                     /isolation_source="sludge of membrane bioreactor in a
+                     waste-water treatment plant"
+                     /db_xref="taxon:1807790"
+                     /geo_loc_name="South Korea: Okcheon-gun,
+                     Chungcheongbuk-do"
+                     /collection_date="2009-11"
+     gene            1..1518
+                     /locus_tag="A0W34_RS02715"
+                     /old_locus_tag="A0W34_02690"
+     rRNA            1..1518
+                     /locus_tag="A0W34_RS02715"
+                     /old_locus_tag="A0W34_02690"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctcc
+      181 tatcgcatgg tgggtggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP085042             1518 bp    DNA     linear   CON 28-JAN-2026
+DEFINITION  Rhodococcus qingshengii strain VER34 chromosome.
+ACCESSION   NZ_CP085042 REGION: 618809..620326
+VERSION     NZ_CP085042.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN22014169
+            Assembly: GCF_020535445.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus qingshengii
+  ORGANISM  Rhodococcus qingshengii
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Zaytseva,Y.V., Iablokov,S.N. and Sidorov,A.V.
+  TITLE     Rhodococcus qingshengii VER34
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Zaytseva,Y.V., Iablokov,S.N. and Sidorov,A.V.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-OCT-2021) Faculty of Biology and Ecology, P.G.
+            Demidov Yaroslavl State University, 14, Sovetskaya st, Yaroslavl
+            150003, Russia
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP085042.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date             :: 01-OCT-2021
+            Assembly Method           :: SPAdes v. 3.15.3; Ragout v. 2.3
+            Assembly Name             :: Rhodococcus qingshengii strain VER34
+            Genome Representation     :: Full
+            Expected Final Version    :: Yes
+            Reference-guided Assembly :: Rhodococcus qingshengii strain CW25
+            Genome Coverage           :: 506.0x
+            Sequencing Technology     :: Illumina NextSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_020535445.1-RS_2026_01_27
+            Annotation Date                   :: 01/27/2026 12:17:48
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,862
+            CDSs (total)                      :: 5,803
+            Genes (coding)                    :: 5,770
+            CDSs (with protein)               :: 5,770
+            Genes (RNA)                       :: 59
+            rRNAs                             :: 1, 1, 1 (5S, 16S, 23S)
+            complete rRNAs                    :: 1, 1, 1 (5S, 16S, 23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 33
+            CDSs (without protein)            :: 33
+            Pseudo Genes (ambiguous residues) :: 0 of 33
+            Pseudo Genes (frameshifted)       :: 10 of 33
+            Pseudo Genes (incomplete)         :: 22 of 33
+            Pseudo Genes (internal stop)      :: 1 of 33
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus qingshengii"
+                     /mol_type="genomic DNA"
+                     /strain="VER34"
+                     /isolation_source="soil"
+                     /db_xref="taxon:334542"
+                     /geo_loc_name="Russia:Yaroslavl Region"
+                     /collection_date="2016-07"
+                     /collected_by="Zaytseva Y.V. and Sidorov A.V."
+     gene            1..1518
+                     /locus_tag="LE551_RS02865"
+                     /old_locus_tag="LE551_02870"
+     rRNA            1..1518
+                     /locus_tag="LE551_RS02865"
+                     /old_locus_tag="LE551_02870"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctcc
+      181 tatcgcatgg tgggtggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgccc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP096563             1518 bp    DNA     linear   CON 15-MAY-2026
+DEFINITION  Rhodococcus qingshengii JCM 15477 strain djl-6 chromosome, complete
+            genome.
+ACCESSION   NZ_CP096563 REGION: 582406..583923
+VERSION     NZ_CP096563.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN27755118
+            Assembly: GCF_023221595.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus qingshengii JCM 15477
+  ORGANISM  Rhodococcus qingshengii JCM 15477
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus
+            erythropolis group.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Zhang,M.
+  TITLE     Functional analysis, diversity, and distribution of carbendazim
+            hydrolases MheI and CbmA, responsible for the initial step in
+            carbendazim degradation
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Zhang,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-APR-2022) College of Life Sciences, Nanjing
+            Agricultural University, Weigang No. 1, Nanjing, Jiangsu 210095,
+            China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP096563.1.
+            Bacteria and source DNA available from Key Laboratory of
+            Agricultural Environmental Microbiology, Ministry of Agriculture,
+            College of Life Sciences, Nanjing Agricultural University, Nanjing.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: SOAPdenovo v. v2.04
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 733.0x
+            Sequencing Technology  :: Illumina HiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_023221595.1-RS_2026_05_14
+            Annotation Date                   :: 05/14/2026 23:54:40
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,025
+            CDSs (total)                      :: 6,951
+            Genes (coding)                    :: 6,847
+            CDSs (with protein)               :: 6,847
+            Genes (RNA)                       :: 74
+            rRNAs                             :: 6, 6, 6 (5S, 16S, 23S)
+            complete rRNAs                    :: 6, 6, 6 (5S, 16S, 23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 104
+            CDSs (without protein)            :: 104
+            Pseudo Genes (ambiguous residues) :: 0 of 104
+            Pseudo Genes (frameshifted)       :: 41 of 104
+            Pseudo Genes (incomplete)         :: 72 of 104
+            Pseudo Genes (internal stop)      :: 12 of 104
+            Pseudo Genes (multiple problems)  :: 20 of 104
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus qingshengii JCM 15477"
+                     /mol_type="genomic DNA"
+                     /strain="djl-6"
+                     /isolation_source="soil"
+                     /type_material="type strain of Rhodococcus qingshengii"
+                     /db_xref="taxon:1303681"
+                     /geo_loc_name="China: Jiangsu Province"
+                     /collection_date="2006-05-10"
+                     /collected_by="Xu jingliang"
+                     /identified_by="Xu jingliang"
+     gene            1..1518
+                     /locus_tag="M0639_RS02695"
+                     /old_locus_tag="M0639_02695"
+     rRNA            1..1518
+                     /locus_tag="M0639_RS02695"
+                     /old_locus_tag="M0639_02695"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgacctcc
+      181 tatcgcatgg tgggtggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aaccagcagc tcaactgctg
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatccgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gctgcagaga tgtggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccctatc ttatgttgcc agcacgttat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcttaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_NHML01000011         1519 bp    DNA     linear   CON 04-SEP-2024
+DEFINITION  Rhodococcus sp. NCIMB 12038 Contig_169, whole genome sequence.
+ACCESSION   NZ_NHML01000011 REGION: 291192..292710
+VERSION     NZ_NHML01000011.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN06957463
+            Assembly: GCF_002165735.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus sp. NCIMB 12038
+  ORGANISM  Rhodococcus sp. NCIMB 12038
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Dandare,S.U., Skvortsov,T. and Allen,C.C.R.
+  TITLE     Rhodococcus sp. NCIMB 12038 draft genome
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Dandare,S.U., Skvortsov,T. and Allen,C.C.R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-MAY-2017) School of Biological Sciences, Queen's
+            University Belfast, 97 Lisburn Road, Belfast, Antrim BT9 7BL,
+            United Kingdom
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            NHML01000011.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: SeqMan NGen v. 2014
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 40.0x
+            Sequencing Technology  :: Illumina MiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_002165735.1-RS_2024_09_04
+            Annotation Date                   :: 09/04/2024 03:01:45
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.8
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 8,536
+            CDSs (total)                      :: 8,472
+            Genes (coding)                    :: 8,255
+            CDSs (with protein)               :: 8,255
+            Genes (RNA)                       :: 64
+            rRNAs                             :: 4, 3, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 1 (5S, 16S)
+            partial rRNAs                     :: 2, 5 (16S, 23S)
+            tRNAs                             :: 49
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 217
+            CDSs (without protein)            :: 217
+            Pseudo Genes (ambiguous residues) :: 0 of 217
+            Pseudo Genes (frameshifted)       :: 100 of 217
+            Pseudo Genes (incomplete)         :: 155 of 217
+            Pseudo Genes (internal stop)      :: 10 of 217
+            Pseudo Genes (multiple problems)  :: 45 of 217
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus sp. NCIMB 12038"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="Contig_169"
+                     /strain="NCIMB 12038"
+                     /isolation_source="garden soil"
+                     /culture_collection="NCIMB:12038"
+                     /db_xref="taxon:933800"
+                     /geo_loc_name="United Kingdom: Wales, Cardiff, Radyr
+                     Chain"
+                     /collection_date="1984"
+                     /collected_by="M.J. Larkin, M.J. Day"
+     gene            1..1519
+                     /locus_tag="CA951_RS19150"
+                     /old_locus_tag="CA951_19125"
+     rRNA            1..1519
+                     /locus_tag="CA951_RS19150"
+                     /old_locus_tag="CA951_19125"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccaaa
+      181 ggctgcatgg tttttggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccggt acagagggct gcgataccgt gaggtggagc gaatccctta
+     1261 aagccggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta acccctcgtg ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NZ_CP076048             1519 bp    DNA     linear   CON 15-SEP-2024
+DEFINITION  Rhodococcus sp. USK10 chromosome, complete genome.
+ACCESSION   NZ_CP076048 REGION: complement(962985..964503)
+VERSION     NZ_CP076048.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN16789174
+            Assembly: GCF_019378875.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus sp. USK10
+  ORGANISM  Rhodococcus sp. USK10
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Kruger,U.S., Schostag,M.D., Hansen,L.H., Aamand,J. and
+            Ellegaard-Jensen,L.
+  TITLE     Genome sequence of Benzophone-3 mineralizing Rhodococcus sp. USK10
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Martin,J.D. and Nielsen,T.K.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (26-MAY-2021) Environmental Science, Aarhus University,
+            Frederiksborgvej 399, Roskilde 4000, Denmark
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP076048.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Joseph Martin, Aarhus
+            University Department of Environmental Science.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Flye v. 2.7-b1585
+            Assembly Name          :: KU-EMG_USK10
+            Genome Representation  :: Full
+            Expected Final Version :: No
+            Genome Coverage        :: 84.0x
+            Sequencing Technology  :: Oxford Nanopore MinION; Illumina NextSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_019378875.1-RS_2024_09_15
+            Annotation Date                   :: 09/15/2024 10:16:19
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.8
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 9,215
+            CDSs (total)                      :: 9,151
+            Genes (coding)                    :: 8,831
+            CDSs (with protein)               :: 8,831
+            Genes (RNA)                       :: 64
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 49
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 320
+            CDSs (without protein)            :: 320
+            Pseudo Genes (ambiguous residues) :: 0 of 320
+            Pseudo Genes (frameshifted)       :: 181 of 320
+            Pseudo Genes (incomplete)         :: 187 of 320
+            Pseudo Genes (internal stop)      :: 28 of 320
+            Pseudo Genes (multiple problems)  :: 72 of 320
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus sp. USK10"
+                     /mol_type="genomic DNA"
+                     /strain="USK10"
+                     /isolation_source="Alluvial sediment [ENVO_01001203]"
+                     /db_xref="taxon:2789739"
+                     /geo_loc_name="China"
+                     /lat_lon="25.569611 N 119.781000 E"
+                     /collection_date="2018-11-30"
+     gene            1..1519
+                     /locus_tag="I1A62_RS11315"
+                     /old_locus_tag="I1A62_11315"
+     rRNA            1..1519
+                     /locus_tag="I1A62_RS11315"
+                     /old_locus_tag="I1A62_11315"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaga gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccggt acagagggct gcgataccgt gaggtggagc gaatccctta
+     1261 aagccggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta accccttgtg ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NZ_CP080954             1519 bp    DNA     linear   CON 06-JAN-2026
+DEFINITION  Rhodococcus opacus PD630 chromosome, complete genome.
+ACCESSION   NZ_CP080954 REGION: 289598..291116
+VERSION     NZ_CP080954.2
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN20605963
+            Assembly: GCF_020542785.2
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus opacus PD630
+  ORGANISM  Rhodococcus opacus PD630
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Genchi,U., Barosa,B., Firrincieli,A. and Cappelletti,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-MAY-2025) Department of Pharmacy and Biotechnology,
+            University of Bologna, Via Irnerio, 42, Bologna, BO 40126, Italy
+  REMARK    Nucleotide sequence updated by submitter
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Firrincieli,A., Grigoriev,B., Dostalova,H. and Cappelletti,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (07-AUG-2021) Department of Pharmacy and Biotechnology,
+            University of Bologna, Via Irnerio, 42, Bologna 40126, Italy
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP080954.2.
+            
+            On Jan 6, 2026 this sequence version replaced NZ_CP080954.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from culture collection
+            identifier: DSMZ 44193.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: canu v. 2.2
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 438.9x
+            Sequencing Technology  :: Oxford Nanopore MinION; Illumina HiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_020542785.2-RS_2026_01_06
+            Annotation Date                   :: 01/06/2026 13:24:19
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 8,344
+            CDSs (total)                      :: 8,278
+            Genes (coding)                    :: 8,096
+            CDSs (with protein)               :: 8,096
+            Genes (RNA)                       :: 66
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 51
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 182
+            CDSs (without protein)            :: 182
+            Pseudo Genes (ambiguous residues) :: 0 of 182
+            Pseudo Genes (frameshifted)       :: 96 of 182
+            Pseudo Genes (incomplete)         :: 119 of 182
+            Pseudo Genes (internal stop)      :: 12 of 182
+            Pseudo Genes (multiple problems)  :: 40 of 182
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus opacus PD630"
+                     /mol_type="genomic DNA"
+                     /strain="PD630"
+                     /isolation_source="environmental"
+                     /db_xref="taxon:543736"
+                     /geo_loc_name="Germany: gas-works plant 10 km north of
+                     Gottingen"
+     gene            1..1519
+                     /locus_tag="K2Z90_RS43140"
+                     /old_locus_tag="K2Z90_000280"
+                     /db_xref="GeneID:69888139"
+     rRNA            1..1519
+                     /locus_tag="K2Z90_RS43140"
+                     /old_locus_tag="K2Z90_000280"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+                     /db_xref="GeneID:69888139"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccggt acagagggct gcgataccgt gaggtggagc gaatccctta
+     1261 aagccggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta accccttgtg ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NZ_CP041769             1519 bp    DNA     linear   CON 07-NOV-2024
+DEFINITION  Rhodococcus sp. WB9 chromosome, complete genome.
+ACCESSION   NZ_CP041769 REGION: 391519..393037
+VERSION     NZ_CP041769.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN12234611
+            Assembly: GCF_007558985.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus sp. WB9
+  ORGANISM  Rhodococcus sp. WB9
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Sun,S.
+  TITLE     Metabolic and Genomic Analysis of Phenanthrene Degradation Pathways
+            in Rhodococcus sp. WB9
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Sun,S.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-JUL-2019) College of Enviromental & Resource
+            Sciences, Zhejiang University, No.866, Yuhangtang Road, Xihu
+            District, Hangzhou, Zhejiang 310058, China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP041769.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Celera Assembler v. canu
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 151.29x
+            Sequencing Technology  :: Oxford Nanopore
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_007558985.1-RS_2024_11_06
+            Annotation Date                   :: 11/06/2024 05:14:59
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.8
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,196
+            CDSs (total)                      :: 7,132
+            Genes (coding)                    :: 6,900
+            CDSs (with protein)               :: 6,900
+            Genes (RNA)                       :: 64
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 49
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 232
+            CDSs (without protein)            :: 232
+            Pseudo Genes (ambiguous residues) :: 0 of 232
+            Pseudo Genes (frameshifted)       :: 135 of 232
+            Pseudo Genes (incomplete)         :: 132 of 232
+            Pseudo Genes (internal stop)      :: 19 of 232
+            Pseudo Genes (multiple problems)  :: 48 of 232
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus sp. WB9"
+                     /mol_type="genomic DNA"
+                     /strain="WB9"
+                     /isolation_source="Polycyclic aromatic
+                     hydrocarbons-contaminated"
+                     /db_xref="taxon:2594007"
+                     /geo_loc_name="China: Guangdong"
+                     /collection_date="2015-08-20"
+     gene            1..1519
+                     /locus_tag="FND50_RS01925"
+                     /old_locus_tag="FND50_01925"
+     rRNA            1..1519
+                     /locus_tag="FND50_RS01925"
+                     /old_locus_tag="FND50_01925"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaga gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccggt acagagggct gcgataccgt gaggtggagc gaatccctta
+     1261 aagccggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta accccttgtg ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       CP128998                1524 bp    DNA     linear   BCT 19-JUL-2023
+DEFINITION  Rhodococcus opacus strain 3D chromosome 1, complete sequence.
+ACCESSION   CP128998 REGION: 4602064..4603587
+VERSION     CP128998.1
+DBLINK      BioProject: PRJNA627471
+            BioSample: SAMN14671279
+KEYWORDS    .
+SOURCE      Rhodococcus opacus
+  ORGANISM  Rhodococcus opacus
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1524)
+  AUTHORS   Anokhina,T.O., Esikova,T.Z., Gafarov,A.B., Polivtseva,V.N.,
+            Baskunov,B.P. and Solyanikova,I.P.
+  TITLE     Alternative Naphthalene Metabolic Pathway Includes Formation of
+            ortho-Phthalic Acid and Cinnamic Acid Derivatives in the
+            Rhodococcus opacus Strain 3D
+  JOURNAL   Biochemistry (Mosc) 85 (3), 355-368 (2020)
+   PUBMED   32564740
+REFERENCE   2  (bases 1 to 1524)
+  AUTHORS   Solyanikova,I., Delegan,Y. and Anokhina,T.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-APR-2020) Laboratory of Physiology of microrganisms,
+            IBPM RAS, Prospekt Nauki 5, Puschino, Moscow region 142290, Russia
+REFERENCE   3  (bases 1 to 1524)
+  AUTHORS   Delegan,Y., Solyanikova,I. and Anokhina,T.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (21-JUN-2023) Laboratory of Physiology of microrganisms,
+            IBPM RAS, Prospekt Nauki 5, Puschino, Moscow region 142290, Russia
+COMMENT     Bacteria and source DNA available from IBPM RAS, Pushchino, Russia.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: OCT-2022
+            Assembly Method        :: SPAdes v. 3.15.4; flye v. 2.6
+            Assembly Name          :: R_opacus_539
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 15.0x
+            Sequencing Technology  :: Illumina HiSeq; Oxford Nanopore MinION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI
+            Annotation Date                   :: 06/28/2023 12:31:38
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.5
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 9,703
+            CDSs (total)                      :: 9,637
+            Genes (coding)                    :: 8,863
+            CDSs (with protein)               :: 8,863
+            Genes (RNA)                       :: 66
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 51
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 774
+            CDSs (without protein)            :: 774
+            Pseudo Genes (ambiguous residues) :: 0 of 774
+            Pseudo Genes (frameshifted)       :: 522 of 774
+            Pseudo Genes (incomplete)         :: 371 of 774
+            Pseudo Genes (internal stop)      :: 53 of 774
+            Pseudo Genes (multiple problems)  :: 152 of 774
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1524
+                     /organism="Rhodococcus opacus"
+                     /mol_type="genomic DNA"
+                     /strain="3D"
+                     /isolation_source="sludge"
+                     /db_xref="taxon:37919"
+                     /chromosome="1"
+                     /geo_loc_name="Russia: Pushchino"
+                     /collection_date="2016"
+                     /collected_by="Inna Solyanikova"
+     gene            1..1524
+                     /locus_tag="HJ581_0023890"
+     rRNA            1..1524
+                     /locus_tag="HJ581_0023890"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.4"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccccccttgt ggtcggtata
+     1021 caggtggtgc atggctgtcg tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg
+     1081 agcgcaaccc ttgtcttatg ttgccagcac gtaatggtgg ggactcgtaa gagactgccg
+     1141 gggtcaactc ggaggaaggt ggggacgacg tcaagtcatc atgcccctta tgtccagggc
+     1201 ttcacacatg ctacaatggc cggtacagag ggctgcgata ccgtgaggtg gagcgaatcc
+     1261 cttaaagccg gtctcagttc ggatcggggt ctgcaactcg acccccgtga agtcggagtc
+     1321 gctagtaatc gcagatcagc aacgctgcgg tgaatacgtt cccgggcctt gtacacaccg
+     1381 cccgtcacgt catgaaagtc ggtaacaccc gaagccggtg gcctaacccc ttgtgggagg
+     1441 gagccgtcga aggtgggatc ggcgattggg acgaagtcgt aacaaggtag ccgtaccgga
+     1501 aggtgcggct ggatcacctc cttt
+//
+
+
+LOCUS       NZ_CP093380             1525 bp    DNA     linear   CON 15-APR-2026
+DEFINITION  Rhodococcus opacus strain S8 chromosome, complete genome.
+ACCESSION   NZ_CP093380 REGION: 7192010..7193534
+VERSION     NZ_CP093380.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN26652345
+            Assembly: GCF_022655485.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus opacus
+  ORGANISM  Rhodococcus opacus
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1525)
+  AUTHORS   Delegan,Y., Solyanikova,I. and Travkin,V.
+  TITLE     Complete genome analysis of Rhodococcus opacus strain S8 capable of
+            alkanes degradation and biosurfactant production reveals its
+            genetic adaptation for crude oil decomposition
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1525)
+  AUTHORS   Delegan,Y., Solyanikova,I. and Travkin,V.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-MAR-2022) Laboratory of Physiology of microrganisms,
+            IBPM RAS, Prospekt Nauki 5, Puschino, Moscow region 142290, Russia
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP093380.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Russia, Pushchino, IBPM RAS.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: MAR-2022
+            Assembly Method        :: SPAdes v. 3.15.2; flye v. 2.9
+            Assembly Name          :: Rh_S8
+            Genome Representation  :: Full
+            Expected Final Version :: No
+            Genome Coverage        :: 172.0x
+            Sequencing Technology  :: Illumina NovaSeq; Oxford Nanopore MinION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_022655485.1-RS_2026_04_06
+            Annotation Date                   :: 04/06/2026 12:42:59
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 8,268
+            CDSs (total)                      :: 8,203
+            Genes (coding)                    :: 7,777
+            CDSs (with protein)               :: 7,777
+            Genes (RNA)                       :: 65
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 50
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 426
+            CDSs (without protein)            :: 426
+            Pseudo Genes (ambiguous residues) :: 0 of 426
+            Pseudo Genes (frameshifted)       :: 250 of 426
+            Pseudo Genes (incomplete)         :: 235 of 426
+            Pseudo Genes (internal stop)      :: 34 of 426
+            Pseudo Genes (multiple problems)  :: 82 of 426
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1525
+                     /organism="Rhodococcus opacus"
+                     /mol_type="genomic DNA"
+                     /strain="S8"
+                     /isolation_source="forest soil"
+                     /db_xref="taxon:37919"
+                     /geo_loc_name="Russia: Pushchino"
+                     /collection_date="2010"
+                     /collected_by="Inna Solyanikova"
+                     /identified_by="Inna Solyanikova"
+     gene            1..1525
+                     /locus_tag="MOO23_RS33470"
+                     /old_locus_tag="MOO23_33470"
+     rRNA            1..1525
+                     /locus_tag="MOO23_RS33470"
+                     /old_locus_tag="MOO23_33470"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aaactcgagg ctcaacctcg
+      601 agcttgcagg cgatacgggc agacttgagt actgcagggg agactggaat tcctggtgta
+      661 gcggtgaaat gcgcagatat caggaggaac accggtggcg aaggcgggtc tctgggcagt
+      721 aactgacgct gaggagcgaa agcgtgggta gcgaacagga ttagataccc tggtagtcca
+      781 cgccgtaaac ggtgggcgct aggtgtgggt ttccttccac gggatccgtg ccgtagctaa
+      841 cgcattaagc gccccgcctg gggagtacgg ccgcaaggct aaaactcaaa ggaattgacg
+      901 gggggcccgc acaagcggcg gagcatgtgg attaattcga tgcaacgcga agaaccttac
+      961 ctgggtttga catataccgg aaagccgtag agatacggcc cccccccctt gtggtcggta
+     1021 tacaggtggt gcatggctgt cgtcagctcg tgtcgtgaga tgttgggtta agtcccgcaa
+     1081 cgagcgcaac ccttgtctta tgttgccagc acgtaatggt ggggactcgt aagagactgc
+     1141 cggggtcaac tcggaggaag gtggggacga cgtcaagtca tcatgcccct tatgtccagg
+     1201 gcttcacaca tgctacaatg gccggtacag agggctgcga taccgtgagg tggagcgaat
+     1261 cccttaaagc cggtctcagt tcggatcggg gtctgcaact cgaccccgtg aagtcggagt
+     1321 cgctagtaat cgcagatcag caacgctgcg gtgaatacgt tcccgggcct tgtacacacc
+     1381 gcccgtcacg tcatgaaagt cggtaacacc cgaagccggt ggcctaaccc cttgtgggag
+     1441 ggagccgtcg aaggtgggat cggcgattgg gacgaagtcg taacaaggta gccgtaccgg
+     1501 aaggtgcggc tggatcacct ccttt
+//
+
+
+LOCUS       NZ_CP008947             1519 bp    DNA     linear   CON 27-AUG-2025
+DEFINITION  Rhodococcus opacus strain R7 chromosome.
+ACCESSION   NZ_CP008947 REGION: complement(4790653..4792171)
+VERSION     NZ_CP008947.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN02769606
+            Assembly: GCF_000736435.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus opacus
+  ORGANISM  Rhodococcus opacus
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Di Gennaro,P., Zampolli,J., Presti,I., Cappelletti,M., D'Ursi,P.,
+            Orro,A., Mezzelani,A. and Milanesi,L.
+  TITLE     Genome Sequence of Rhodococcus opacus Strain R7, a Biodegrader of
+            Mono- and Polycyclic Aromatic Hydrocarbons
+  JOURNAL   Genome Announc 2 (4), e00827-14 (2014)
+   PUBMED   25146139
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Di Gennaro,P., Zampolli,J., Presti,I., Cappelletti,M., D'Ursi,P.,
+            Orro,A., Mezzelani,A. and Milanesi,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (14-JUL-2014) Istituto di Tecnologie Biomediche,
+            Consiglio Nazionale delle Ricerche, Via Fratelli Cervi, 93,
+            Segrate, Milano 20090, Italy
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP008947.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 27-MAR-2014
+            Assembly Method        :: Newbler v. 2.6
+            Genome Representation  :: Full
+            Expected Final Version :: No
+            Genome Coverage        :: 17.0x
+            Sequencing Technology  :: 454
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_000736435.1-RS_2025_08_25
+            Annotation Date                   :: 08/25/2025 07:15:34
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 9,270
+            CDSs (total)                      :: 9,209
+            Genes (coding)                    :: 8,937
+            CDSs (with protein)               :: 8,937
+            Genes (RNA)                       :: 61
+            rRNAs                             :: 4, 1, 3 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 1, 3 (5S, 16S, 23S)
+            tRNAs                             :: 50
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 272
+            CDSs (without protein)            :: 272
+            Pseudo Genes (ambiguous residues) :: 0 of 272
+            Pseudo Genes (frameshifted)       :: 133 of 272
+            Pseudo Genes (incomplete)         :: 189 of 272
+            Pseudo Genes (internal stop)      :: 23 of 272
+            Pseudo Genes (multiple problems)  :: 66 of 272
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus opacus"
+                     /mol_type="genomic DNA"
+                     /strain="R7"
+                     /isolation_source="hydrocarbon contaminated soil"
+                     /culture_collection="CIP:107348"
+                     /db_xref="taxon:37919"
+                     /geo_loc_name="Italy"
+                     /collection_date="2001"
+                     /collected_by="Dr. Patrizia Di Gennaro"
+     gene            1..1519
+                     /locus_tag="EP51_RS21665"
+                     /old_locus_tag="EP51_21855"
+     rRNA            1..1519
+                     /locus_tag="EP51_RS21665"
+                     /old_locus_tag="EP51_21855"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggcc
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagc tcgtaggcgg tttgtcgcgt cgtctgtgaa aactcgaggc tcaacctcga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggagcgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt tccttccacg ggatccgtgc cgtagctaac
+      841 gcattaagcg ccccgcctgg ggagtacggc cgcaaggcta aaactcaaag gaattgacgg
+      901 gggcccgcac aagcggcgga gcatgtggat taattcgatg caacgcgaag aaccttacct
+      961 gggtttgaca tataccggaa agccgtagag atacggcccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccggt acagagggct gcgataccgt gaggtggagc gaatccctta
+     1261 aagccggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta accccttgtg ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NC_008268               1518 bp    DNA     linear   CON 13-OCT-2026
+DEFINITION  Rhodococcus jostii RHA1, complete sequence.
+ACCESSION   NC_008268 REGION: complement(1001497..1003014)
+VERSION     NC_008268.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN02604146
+            Assembly: GCF_000014565.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus jostii RHA1
+  ORGANISM  Rhodococcus jostii RHA1
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   McLeod,M.P., Warren,R.L., Araki,N., Hsiao,W.W.L., Myhre,M.,
+            Fernandes,C., Miyazawa,D., Wong,W., Lillquist,A.L., Wang,D.,
+            Dosanjh,M., Petrescu,A., Morin,R.D., Yang,G., Stott,J.M.,
+            Schein,J.E., Shin,H., Smailus,D., Siddiqui,A.S., Marra,M.A.,
+            Jones,S.J.M., Holt,R., Brinkman,F.S.L., Miyauchi,K., Fukuda,M.,
+            Davies,J.E., Mohn,W.W. and Eltis,L.D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-JUL-2006) Microbiology and Immunology, University of
+            British Columbia, 1365-2350 Health Sciences Mall, Vancouver, BC V6T
+            1Z3, Canada
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP000431.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria available by contacting Lindsay Eltis (leltis [at]
+            interchange.ubc.ca).
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_000014565.1-RS_2026_10_12
+            Annotation Date                   :: 10/12/2026 22:19:10
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 9,076
+            CDSs (total)                      :: 9,009
+            Genes (coding)                    :: 8,644
+            CDSs (with protein)               :: 8,644
+            Genes (RNA)                       :: 67
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 52
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 365
+            CDSs (without protein)            :: 365
+            Pseudo Genes (ambiguous residues) :: 0 of 365
+            Pseudo Genes (frameshifted)       :: 207 of 365
+            Pseudo Genes (incomplete)         :: 261 of 365
+            Pseudo Genes (internal stop)      :: 37 of 365
+            Pseudo Genes (multiple problems)  :: 122 of 365
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus jostii RHA1"
+                     /mol_type="genomic DNA"
+                     /strain="RHA1"
+                     /db_xref="taxon:101510"
+     gene            1..1518
+                     /locus_tag="RHA1_RS04510"
+                     /old_locus_tag="RHA1_ro00941"
+     rRNA            1..1518
+                     /locus_tag="RHA1_RS04510"
+                     /old_locus_tag="RHA1_ro00941"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aactcacagc tcaactgtga
+      601 gcctgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag caaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg gatctgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gccgtagaga tacggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccttgtc ttatgttgcc agcacgtaat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcctaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP118326             1518 bp    DNA     linear   CON 29-JUN-2026
+DEFINITION  Rhodococcus aromaticivorans strain DK17 chromosome, complete
+            genome.
+ACCESSION   NZ_CP118326 REGION: complement(1043384..1044901)
+VERSION     NZ_CP118326.2
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN33169483
+            Assembly: GCF_038447505.2
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus aromaticivorans
+  ORGANISM  Rhodococcus aromaticivorans
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Kim,D.
+  TITLE     Study for bacterial humic substance-degradation genes and pathways
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Kim,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (24-DEC-2024) Division of Life Sciences, Korea Polar
+            Research Institute, 26, Songdomirae-ro, Yeonsu-gu, Incheon 21990,
+            South Korea
+  REMARK    Nucleotide sequence updated by submitter
+REFERENCE   3  (bases 1 to 1518)
+  AUTHORS   Kim,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (09-FEB-2023) Division of Life Sciences, Korea Polar
+            Research Institute, Songdomirae-ro 26, Yeonsu-gu, Incheon 21990,
+            South Korea
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP118326.2.
+            
+            On Jan 16, 2025 this sequence version replaced NZ_CP118326.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: DEC-2024
+            Assembly Method        :: Unicycler v. v0.4.8-beta
+            Assembly Name          :: DK17
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 243x
+            Sequencing Technology  :: Illumina NovaSeq; Oxford Nanopore GridION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_038447505.2-RS_2026_06_29
+            Annotation Date                   :: 06/29/2026 03:09:30
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 8,897
+            CDSs (total)                      :: 8,832
+            Genes (coding)                    :: 8,495
+            CDSs (with protein)               :: 8,495
+            Genes (RNA)                       :: 65
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 50
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 337
+            CDSs (without protein)            :: 337
+            Pseudo Genes (ambiguous residues) :: 0 of 337
+            Pseudo Genes (frameshifted)       :: 194 of 337
+            Pseudo Genes (incomplete)         :: 220 of 337
+            Pseudo Genes (internal stop)      :: 39 of 337
+            Pseudo Genes (multiple problems)  :: 102 of 337
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus aromaticivorans"
+                     /mol_type="genomic DNA"
+                     /strain="DK17"
+                     /isolation_source="crude oil-contaminated soil"
+                     /type_material="type strain of Rhodococcus
+                     aromaticivorans"
+                     /db_xref="taxon:186196"
+                     /geo_loc_name="South Korea"
+                     /collection_date="1998-11"
+                     /collected_by="Dockyu Kim"
+                     /identified_by="Dockyu Kim"
+     gene            1..1518
+                     /locus_tag="PST05_RS04860"
+                     /old_locus_tag="PST05_04865"
+     rRNA            1..1518
+                     /locus_tag="PST05_RS04860"
+                     /old_locus_tag="PST05_04865"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcctggg aaactgggtc taataccgga tatgaccttc
+      181 ggctgcatgg ctgagggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgacggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgaaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aactcacagc tcaactgtga
+      601 gcctgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag caaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg gatctgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gccgtagaga tacggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccttgtc ttatgttgcc agcacgtaat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcctaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CM002177             1520 bp    DNA     linear   CON 08-FEB-2026
+DEFINITION  Rhodococcus aetherivorans strain BCP1 chromosome, whole genome
+            sequence.
+ACCESSION   NZ_CM002177 REGION: complement(2420621..2422140)
+VERSION     NZ_CM002177.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN02470652
+            Assembly: GCF_000470885.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus aetherivorans
+  ORGANISM  Rhodococcus aetherivorans
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1520)
+  AUTHORS   Cappelletti,M., Di Gennaro,P., D'Ursi,P., Orro,A., Mezzelani,A.,
+            Landini,M., Fedi,S., Frascari,D., Presentato,A., Zannoni,D. and
+            Milanesi,L.
+  TITLE     Genome Sequence of Rhodococcus sp. Strain BCP1, a Biodegrader of
+            Alkanes and Chlorinated Compounds
+  JOURNAL   Genome Announc 1 (5), e00657-13 (2013)
+   PUBMED   24158549
+REFERENCE   2  (bases 1 to 1520)
+  AUTHORS   Cappelletti,M., Di Gennaro,P., D'Ursi,P., Orro,A., Mezzelani,A.,
+            Landini,M., Fedi,S., Frascari,D., Presentato,A., Zannoni,D. and
+            Milanesi,L.
+  TITLE     Genome sequence of Rhodococcus sp. strain BCP1, a biodegrader of
+            alkanes and chlorinated compounds
+  JOURNAL   Unpublished
+REFERENCE   3  (bases 1 to 1520)
+  AUTHORS   Cappelletti,M., Di Gennaro,P., D'Ursi,P., Orro,A., Mezzelani,A.,
+            Landini,M., Fedi,S., Frascari,D., Presentato,A., Zannoni,D. and
+            Milanesi,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-AUG-2013) National Institute of Biomedical
+            Technologies (ITB), National Research Council (CNR), Via Fratelli
+            Cervi, 93, Segrate (Milan) 20090, Italy
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CM002177.1.
+            Bacteria available from Laboratory of Prof. Davide Zannoni, Dept.
+            of Pharmacy and Biotechnology, University of Bologna. Source DNA
+            available from Laboratory of Prof. Davide Zannoni, Dept. of
+            Pharmacy and Biotechnology, University of Bologna.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA are available from Laboratory of Prof.
+            Davide Zannoni, Dept. of Pharmacy and Biotechnology, University of
+            Bologna.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method       :: Newbler v. 2.6
+            Assembly Name         :: RhoBCP1_1.0
+            Genome Coverage       :: 65.0x
+            Sequencing Technology :: 454
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_000470885.1-RS_2026_02_08
+            Annotation Date                   :: 02/08/2026 10:12:20
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,783
+            CDSs (total)                      :: 5,722
+            Genes (coding)                    :: 5,623
+            CDSs (with protein)               :: 5,623
+            Genes (RNA)                       :: 61
+            rRNAs                             :: 3, 2, 3 (5S, 16S, 23S)
+            complete rRNAs                    :: 3, 2, 3 (5S, 16S, 23S)
+            tRNAs                             :: 50
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 99
+            CDSs (without protein)            :: 99
+            Pseudo Genes (ambiguous residues) :: 0 of 99
+            Pseudo Genes (frameshifted)       :: 35 of 99
+            Pseudo Genes (incomplete)         :: 72 of 99
+            Pseudo Genes (internal stop)      :: 5 of 99
+            Pseudo Genes (multiple problems)  :: 13 of 99
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1520
+                     /organism="Rhodococcus aetherivorans"
+                     /mol_type="genomic DNA"
+                     /strain="BCP1"
+                     /isolation_source="sediment contaminated with chlorinated
+                     solvents"
+                     /db_xref="taxon:191292"
+                     /geo_loc_name="Italy"
+                     /collection_date="2005-09"
+     gene            1..1520
+                     /locus_tag="N505_RS11365"
+                     /old_locus_tag="N505_0111375"
+     rRNA            1..1520
+                     /locus_tag="N505_RS11365"
+                     /old_locus_tag="N505_0111375"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcacttc gggataagcc tgggaaactg ggtctaatac cggataggac
+      181 ctcgggatgc atgttccggg gtggaaaggt tttccggtgc aggatgggcc cgcggcctat
+      241 cagcttgttg gtggggtaac ggcccaccaa ggcgacgacg ggtagccggc ctgagagggc
+      301 gaccggccac actgggactg agacacggcc cagactccta cgggaggcag cagtggggaa
+      361 tattgcacaa tgggcgcaag cctgatgcag cgacgccgcg tgagggatga cggccttcgg
+      421 gttgtaaacc tctttcagta ccgacgaagc gcgagtgacg gtaggtacag aagaagcacc
+      481 ggccaactac gtgccagcag ccgcggtaat acgtagggtg cgagcgttgt ccggaattac
+      541 tgggcgtaaa gagctcgtag gcggtttgtc gcgtcgtctg tgaaaacccg cagctcaact
+      601 gcgggcttgc aggcgatacg ggcagacttg agtactgcag gggagactgg aattcctggt
+      661 gtagcggtga aatgcgcaga tatcaggagg aacaccggtg gcgaaggcgg gtctctgggc
+      721 agtaactgac gctgaggagc gaaagcgtgg gtagcgaaca ggattagata ccctggtagt
+      781 ccacgccgta aacggtgggc gctaggtgtg ggtttccttc cacgggatcc gtgccgtagc
+      841 taacgcatta agcgccccgc ctggggagta cggccgcaag gctaaaacct caaaggaatt
+      901 gacgggggcc cgcacaagcg gcggagcatg tggattaatt cgatgcaacg cgaagaacct
+      961 tacctgggtt tgacatacac cggaccgccc cagagatggg gtttcccttg tggtcggtgt
+     1021 acaggtggtg catggctgtc gtcagctcgt gtcgtgagat gttgggttaa gtcccgcaac
+     1081 gagcgcaacc cttgtcctgt gttgccagca attcggttgg ggactcgcag gagactgccg
+     1141 gggtcaactc ggaggaaggt ggggacgacg tcaagtcatc atgcccctta tgtccagggc
+     1201 ttcacacatg ctacaatggc cggtacagag ggctgcgata ccgcgaggtg gagcgaatcc
+     1261 cttaaagccg gtctcagttc ggatcggggt ctgcaactcg accccgtgaa gtcggagtcg
+     1321 ctagtaatcg cagatcagca acgctgcggt gaatacgttc ccgggccttg tacacaccgc
+     1381 ccgtcacgtc atgaaagtcg gtaacacccg aagccggtgg cctaacccct cgtgggaggg
+     1441 agccgtcgaa ggtgggatcg gcgattggga cgaagtcgta acaaggtagc cgtaccggaa
+     1501 ggtgcggctg gatcacctcc
+//
+
+
+LOCUS       NZ_CP023714             1523 bp    DNA     linear   CON 24-APR-2026
+DEFINITION  Rhodococcus ruber strain YC-YT1 chromosome, complete genome.
+ACCESSION   NZ_CP023714 REGION: 548400..549922
+VERSION     NZ_CP023714.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN07604018
+            Assembly: GCF_003586525.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus ruber
+  ORGANISM  Rhodococcus ruber
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1523)
+  AUTHORS   Yang,T., Ren,L., Jia,Y., Fan,S. and Yan,Y.
+  TITLE     Rhodococcus ruber Genome sequencing and assembly
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1523)
+  AUTHORS   Yang,T., Ren,L., Jia,Y., Fan,S. and Yan,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (30-SEP-2017) Graduate school, Chinese Academy of
+            Agricultural Sciences, No. 12 Zhongguancun South Street, Beijing
+            100086, China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP023714.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Celera Assembler v. 2.3
+            Expected Final Version :: yes
+            Genome Coverage        :: 128.0x
+            Sequencing Technology  :: PacBio
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_003586525.1-RS_2026_04_23
+            Annotation Date                   :: 04/23/2026 13:15:44
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,450
+            CDSs (total)                      :: 5,382
+            Genes (coding)                    :: 5,295
+            CDSs (with protein)               :: 5,295
+            Genes (RNA)                       :: 68
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 87
+            CDSs (without protein)            :: 87
+            Pseudo Genes (ambiguous residues) :: 0 of 87
+            Pseudo Genes (frameshifted)       :: 39 of 87
+            Pseudo Genes (incomplete)         :: 58 of 87
+            Pseudo Genes (internal stop)      :: 4 of 87
+            Pseudo Genes (multiple problems)  :: 14 of 87
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1523
+                     /organism="Rhodococcus ruber"
+                     /mol_type="genomic DNA"
+                     /strain="YC-YT1"
+                     /isolation_source="dyed contaminated landsoil"
+                     /db_xref="taxon:1830"
+                     /geo_loc_name="China:Guangzhou city"
+                     /collection_date="2016"
+     gene            1..1523
+                     /locus_tag="YT1_RS03600"
+                     /old_locus_tag="YT1_0561"
+     rRNA            1..1523
+                     /locus_tag="YT1_RS03600"
+                     /old_locus_tag="YT1_0561"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcacttc gggataagcc tgggaaactg ggtctaatac cggataggac
+      181 ctcgggatgc atgttccggg gtggaaaggt tttccggtgc aggatgggcc cgcggcctat
+      241 cagcttgttg gtggggtaac ggcccaccaa ggcgacgacg ggtagccggc ctgagagggc
+      301 gaccggccac actgggactg agacacggcc cagactccta cgggaggcag cagtggggaa
+      361 tattgcacaa tgggcgcaag cctgatgcag cgacgccgcg tgagggatga cggccttcgg
+      421 gttgtaaacc tctttcagta ccgacgaagc gcaagtgacg gtaggtacag aagaagcacc
+      481 ggccaactac gtgccagcag ccgcggtaat acgtagggtg cgagcgttgt ccggaattac
+      541 tgggcgtaaa gagctcgtag gcggtttgtc gcgtcgtctg tgaaaacccg cagctcaact
+      601 gcgggcttgc aggcgatacg ggcagacttg agtactgcag gggagactgg aattcctggt
+      661 gtagcggtga aatgcgcaga tatcaggagg aacaccggtg gcgaaggcgg gtctctgggc
+      721 agtaactgac gctgaggagc gaaagcgtgg gtagcgaaca ggattagata ccctggtagt
+      781 ccacgccgta aacggtgggc gctaggtgtg ggtttccttc cacgggatcc gtgccgtagc
+      841 taacgcatta agcgccccgc ctggggagta cggccgcaag gctaaaactc aaaggaattg
+      901 acgggggccc gcacaagcgg cggagcatgt ggattaattc gatgcaacgc gaagaacctt
+      961 acctgggttt gacatacacc ggaccgcccc agagatgggg tttcccttgt ggtcggtgta
+     1021 caggtggtgc atggctgtcg tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg
+     1081 agcgcaaccc ttgtcctgtg ttgccagcac gtaatggtgg ggactcgcag gagactgccg
+     1141 gggtcaactc ggaggaaggt ggggacgacg tcaagtcatc atgcccctta tgtccagggc
+     1201 ttcacacatg ctacaatggc cggtacagag ggctgcgata ccgcgaggtg gagcgaatcc
+     1261 cttaaagccg gtctcagttc ggatcggggt ctgcaactcg accccgtgaa gtcggagtcg
+     1321 ctagtaatcg cagatcagca acgctgcggt gaatacgttc ccgggccttg tacacaccgc
+     1381 ccgtcacgtc atgaaagtcg gtaacacccg aagccggtgg cctaacccct cgtgggaggg
+     1441 agccgtcgaa ggtgggatcg gcgattggga cgaagtcgta acaaggtagc cgtaccggaa
+     1501 ggtgcggctg gatcacctcc ttt
+//
+
+
+LOCUS       NZ_CP024315             1523 bp    DNA     linear   CON 01-APR-2026
+DEFINITION  Rhodococcus ruber strain P14 chromosome, complete genome.
+ACCESSION   NZ_CP024315 REGION: complement(880500..882022)
+VERSION     NZ_CP024315.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN07836922
+            Assembly: GCF_002741725.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus ruber
+  ORGANISM  Rhodococcus ruber
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1523)
+  AUTHORS   Zhang,Y., Qin,F., Qiao,J., Li,G., Shen,C., Huang,T. and Hu,Z.
+  TITLE     Draft genome sequence of Rhodococcus sp. strain P14, a biodegrader
+            of high-molecular-weight polycyclic aromatic hydrocarbons
+  JOURNAL   J Bacteriol 194 (13), 3546 (2012)
+   PUBMED   22689235
+REFERENCE   2  (bases 1 to 1523)
+  AUTHORS   Hu,Z.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (25-OCT-2017) department of bilology, shantou university,
+            daxue street, shantou 515063, China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP024315.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from lab 427.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: SOAPdenovo v. may-2010
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 10.0x
+            Sequencing Technology  :: Illumina GAII
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_002741725.1-RS_2026_03_29
+            Annotation Date                   :: 03/29/2026 13:06:30
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,096
+            CDSs (total)                      :: 5,034
+            Genes (coding)                    :: 4,954
+            CDSs (with protein)               :: 4,954
+            Genes (RNA)                       :: 62
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 47
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 80
+            CDSs (without protein)            :: 80
+            Pseudo Genes (ambiguous residues) :: 0 of 80
+            Pseudo Genes (frameshifted)       :: 50 of 80
+            Pseudo Genes (incomplete)         :: 42 of 80
+            Pseudo Genes (internal stop)      :: 6 of 80
+            Pseudo Genes (multiple problems)  :: 16 of 80
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1523
+                     /organism="Rhodococcus ruber"
+                     /mol_type="genomic DNA"
+                     /strain="P14"
+                     /isolation_source="ocean"
+                     /db_xref="taxon:1830"
+                     /geo_loc_name="China: shantou"
+                     /collection_date="2012"
+     gene            1..1523
+                     /locus_tag="CS378_RS03985"
+                     /old_locus_tag="CS378_03970"
+     rRNA            1..1523
+                     /locus_tag="CS378_RS03985"
+                     /old_locus_tag="CS378_03970"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcacttc gggataagcc tgggaaactg ggtctaatac cggataggac
+      181 ctcgggatgc atgttccggg gtggaaaggt tttccggtgc aggatgggcc cgcggcctat
+      241 cagcttgttg gtggggtaac ggcccaccaa ggcgacgacg ggtagccggc ctgagagggc
+      301 gaccggccac actgggactg agacacggcc cagactccta cgggaggcag cagtggggaa
+      361 tattgcacaa tgggcgcaag cctgatgcag cgacgccgcg tgagggatga cggccttcgg
+      421 gttgtaaacc tctttcagta ccgacgaagc gcaagtgacg gtaggtacag aagaagcacc
+      481 ggccaactac gtgccagcag ccgcggtaat acgtagggtg cgagcgttgt ccggaattac
+      541 tgggcgtaaa gagctcgtag gcggtttgtc gcgtcgtctg tgaaaacccg cagctcaact
+      601 gcgggcttgc aggcgatacg ggcagacttg agtactgcag gggagactgg aattcctggt
+      661 gtagcggtga aatgcgcaga tatcaggagg aacaccggtg gcgaaggcgg gtctctgggc
+      721 agtaactgac gctgaggagc gaaagcgtgg gtagcgaaca ggattagata ccctggtagt
+      781 ccacgccgta aacggtgggc gctaggtgtg ggtttccttc cacgggatcc gtgccgtagc
+      841 taacgcatta agcgccccgc ctggggagta cggccgcaag gctaaaactc aaaggaattg
+      901 acgggggccc gcacaagcgg cggagcatgt ggattaattc gatgcaacgc gaagaacctt
+      961 acctgggttt gacatacacc ggaccgcccc agagatgggg tttcccttgt ggtcggtgta
+     1021 caggtggtgc atggctgtcg tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg
+     1081 agcgcaaccc ttgtcctgtg ttgccagcac gtaatggtgg ggactcgcag gagactgccg
+     1141 gggtcaactc ggaggaaggt ggggacgacg tcaagtcatc atgcccctta tgtccagggc
+     1201 ttcacacatg ctacaatggc cggtacagag ggctgcgata ccgcgaggtg gagcgaatcc
+     1261 cttaaagccg gtctcagttc ggatcggggt ctgcaactcg accccgtgaa gtcggagtcg
+     1321 ctagtaatcg cagatcagca acgctgcggt gaatacgttc ccgggccttg tacacaccgc
+     1381 ccgtcacgtc atgaaagtcg gtaacacccg aagccggtgg cctaacccct cgtgggaggg
+     1441 agccgtcgaa ggtgggatcg gcgattggga cgaagtcgta acaaggtagc cgtaccggaa
+     1501 ggtgcggctg gatcacctcc ttt
+//
+
+
+LOCUS       NZ_CP038030             1523 bp    DNA     linear   CON 18-MAR-2026
+DEFINITION  Rhodococcus ruber strain R1 chromosome, complete genome.
+ACCESSION   NZ_CP038030 REGION: 332341..333863
+VERSION     NZ_CP038030.2
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN11160054
+            Assembly: GCF_006351985.2
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus ruber
+  ORGANISM  Rhodococcus ruber
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1523)
+  AUTHORS   Donoso,R., Farkas,C. and Perez-Pantoja,D.
+  TITLE     Whole genome shotgun sequencing of a novel Rhodococcus bacterium
+            from kraft-pulp mill effluents with the ability to use several
+            aromatic pollutants as sole carbon and energy sources
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1523)
+  AUTHORS   Farkas,C., Melis-Arcos,F., Donoso,R. and Perez-Pantoja,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (04-DEC-2019) PIDi, Universidad Tecnologica Metropolitana
+            (UTEM), Chacabuco 1140, 1808, Concepcion, Biobio 4030000, Chile
+  REMARK    Sequence update by submitter
+REFERENCE   3  (bases 1 to 1523)
+  AUTHORS   Donoso,R., Farkas,C. and Perez-Pantoja,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (18-MAR-2019) PIDi, Universidad Tecnologica Metropolitana
+            (UTEM), Chacabuco 1140, 1808, Concepcion, Biobio 4030000, Chile
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP038030.2.
+            
+            On Jan 30, 2020 this sequence version replaced NZ_CP038030.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Danilo Perez-Pantoja.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 14-MAR-2019
+            Assembly Method        :: Unicycler v. v0.4.8-beta
+            Assembly Name          :: R1
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 1.0x
+            Sequencing Technology  :: PacBio
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_006351985.2-RS_2026_03_17
+            Annotation Date                   :: 03/17/2026 23:00:20
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,098
+            CDSs (total)                      :: 5,030
+            Genes (coding)                    :: 4,930
+            CDSs (with protein)               :: 4,930
+            Genes (RNA)                       :: 68
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 100
+            CDSs (without protein)            :: 100
+            Pseudo Genes (ambiguous residues) :: 0 of 100
+            Pseudo Genes (frameshifted)       :: 63 of 100
+            Pseudo Genes (incomplete)         :: 43 of 100
+            Pseudo Genes (internal stop)      :: 4 of 100
+            Pseudo Genes (multiple problems)  :: 9 of 100
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1523
+                     /organism="Rhodococcus ruber"
+                     /mol_type="genomic DNA"
+                     /strain="R1"
+                     /isolation_source="Chilean kraft-pulp mill effluents"
+                     /db_xref="taxon:1830"
+                     /geo_loc_name="Chile"
+                     /collection_date="2018-06"
+     gene            1..1523
+                     /locus_tag="E2561_RS01515"
+                     /old_locus_tag="E2561_01530"
+     rRNA            1..1523
+                     /locus_tag="E2561_RS01515"
+                     /old_locus_tag="E2561_01530"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcacttc gggataagcc tgggaaactg ggtctaatac cggataggac
+      181 ctcgggatgc atgttccggg gtggaaaggt tttccggtgc aggatgggcc cgcggcctat
+      241 cagcttgttg gtggggtaac ggcccaccaa ggcgacgacg ggtagccggc ctgagagggc
+      301 gaccggccac actgggactg agacacggcc cagactccta cgggaggcag cagtggggaa
+      361 tattgcacaa tgggcgcaag cctgatgcag cgacgccgcg tgagggatga cggccttcgg
+      421 gttgtaaacc tctttcagta ccgacgaagc gcaagtgacg gtaggtacag aagaagcacc
+      481 ggccaactac gtgccagcag ccgcggtaat acgtagggtg cgagcgttgt ccggaattac
+      541 tgggcgtaaa gagctcgtag gcggtttgtc gcgtcgtctg tgaaaacccg cagctcaact
+      601 gcgggcttgc aggcgatacg ggcagacttg agtactgcag gggagactgg aattcctggt
+      661 gtagcggtga aatgcgcaga tatcaggagg aacaccggtg gcgaaggcgg gtctctgggc
+      721 agtaactgac gctgaggagc gaaagcgtgg gtagcgaaca ggattagata ccctggtagt
+      781 ccacgccgta aacggtgggc gctaggtgtg ggtttccttc cacgggatcc gtgccgtagc
+      841 taacgcatta agcgccccgc ctggggagta cggccgcaag gctaaaactc aaaggaattg
+      901 acgggggccc gcacaagcgg cggagcatgt ggattaattc gatgcaacgc gaagaacctt
+      961 acctgggttt gacatacacc ggaccgcccc agagatgggg tttcccttgt ggtcggtgta
+     1021 caggtggtgc atggctgtcg tcagctcgtg tcgtgagatg ttgggttaag tcccgcaacg
+     1081 agcgcaaccc ttgtcctgtg ttgccagcac gtaatggtgg ggactcgcag gagactgccg
+     1141 gggtcaactc ggaggaaggt ggggacgacg tcaagtcatc atgcccctta tgtccagggc
+     1201 ttcacacatg ctacaatggc cggtacagag ggctgcgata ccgcgaggtg gagcgaatcc
+     1261 cttaaagccg gtctcagttc ggatcggggt ctgcaactcg accccgtgaa gtcggagtcg
+     1321 ctagtaatcg cagatcagca acgctgcggt gaatacgttc ccgggccttg tacacaccgc
+     1381 ccgtcacgtc atgaaagtcg gtaacacccg aagccggtgg cctaacccct cgtgggaggg
+     1441 agccgtcgaa ggtgggatcg gcgattggga cgaagtcgta acaaggtagc cgtaccggaa
+     1501 ggtgcggctg gatcacctcc ttt
+//
+
+
+LOCUS       NZ_SDMJ01000019         1522 bp    DNA     linear   CON 27-MAY-2024
+DEFINITION  Rhodococcus sp. Q1 NODE_19_length_5358_cov_1130.780345, whole
+            genome sequence.
+ACCESSION   NZ_SDMJ01000019 REGION: complement(3621..5142)
+VERSION     NZ_SDMJ01000019.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN10756431
+            Assembly: GCF_004153645.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus sp. Q1
+  ORGANISM  Rhodococcus sp. Q1
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1522)
+  AUTHORS   Gupta,N., Skinner,K.K., Summers,Z.M., Edirisinghe,J.J., Faria,J.P.,
+            Marshall,C., Sharma,A., Gottel,N., Gilbert,J., Henry,C.S. and
+            O'Loughlin,E.J.
+  TITLE     Draft Genome Sequence of Rhodococcus sp. ATCC 49988, a quinoline
+            degrading bacterium
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1522)
+  AUTHORS   Gupta,N., Skinner,K.K., Summers,Z.M., Edirisinghe,J.J., Faria,J.P.,
+            Marshall,C., Sharma,A., Gottel,N., Gilbert,J., Henry,C.S. and
+            O'Loughlin,E.J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (19-JAN-2019) Computational Data Science and Learning,
+            University of Chicago, Argonne National Lab, 5801 South Ellis
+            Avenue, Chicago 60637, IL 60637, USA
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            SDMJ01000019.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: SPAdes v. 3.12.0
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 409.0x
+            Sequencing Technology  :: Illumina MiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_004153645.1-RS_2024_05_27
+            Annotation Date                   :: 05/27/2024 02:05:31
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.7
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 4,572
+            CDSs (total)                      :: 4,513
+            Genes (coding)                    :: 4,456
+            CDSs (with protein)               :: 4,456
+            Genes (RNA)                       :: 59
+            rRNAs                             :: 1, 1, 1 (5S, 16S, 23S)
+            complete rRNAs                    :: 1, 1, 1 (5S, 16S, 23S)
+            partial rRNAs                     ::
+            tRNAs                             :: 53
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 57
+            CDSs (without protein)            :: 57
+            Pseudo Genes (ambiguous residues) :: 0 of 57
+            Pseudo Genes (frameshifted)       :: 22 of 57
+            Pseudo Genes (incomplete)         :: 44 of 57
+            Pseudo Genes (internal stop)      :: 6 of 57
+            Pseudo Genes (multiple problems)  :: 13 of 57
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1522
+                     /organism="Rhodococcus sp. Q1"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="NODE_19_length_5358_cov_1130.780345"
+                     /strain="Q1"
+                     /isolation_source="soil"
+                     /culture_collection="ATCC:49988"
+                     /db_xref="taxon:2508718"
+                     /geo_loc_name="USA"
+                     /collection_date="1996"
+     gene            1..1522
+                     /locus_tag="EQ874_RS22745"
+     rRNA            1..1522
+                     /locus_tag="EQ874_RS22745"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcactct gggataagcc tgggaaactg ggtctaatac cggataggac
+      181 cttcggccgc atggctgggg gtggaaagtt tttcggtgca ggatgagccc gcggcctatc
+      241 agcttgttgg tggggtaatg gcctaccaag gcgacgacgg gtagccggcc tgagagggcg
+      301 accggccaca ctgggactga gacacggccc agactcctac gggaggcagc agtggggaat
+      361 attgcacaat gggcgcaagc ctgatgcagc gacgccgcgt gagggatgac ggccttcggg
+      421 ttgtaaacct ctttcaccca tgacgaagcg caagtgacgg tagtgggaga agaagcaccg
+      481 gccaactacg tgccagcagc cgcggtaata cgtagggtgc gagcgttgtc cggaattact
+      541 gggcgtaaag agctcgtagg cggtttgtcg cgtcgtctgt gaaaacccgc agctcaactg
+      601 cgggcttgca ggcgatacgg gcagactcga gtactgcagg ggagactgga attcctggtg
+      661 tagcggtgaa atgcgcagat atcaggagga acaccggtgg cgaaggcggg tctctgggca
+      721 gtaactgacg ctgaggagcg aaagcgtggg tagcgaacag gattagatac cctggtagtc
+      781 cacgccgtaa acggtgggcg ctaggtgtgg gtttccttcc acgggatccg tgccgtagcc
+      841 aacgcattaa gcgccccgcc tggggagtac ggccgcaagg ctaaaactca aaggaattga
+      901 cgggggcccg cacaagcggc ggagcatgtg gattaattcg atgcaacgcg aagaacctta
+      961 cctgggtttg acatgtaccg gacgactgca gagatgtggt ttcccttgtg gccggtagac
+     1021 aggtggtgca tggctgtcgt cagctcgtgt cgtgagatgt tgggttaagt cccgcaacga
+     1081 gcgcaaccct tgtcctgtgt tgccagcacg taatggtggg gactcgcagg agactgccgg
+     1141 ggtcaactcg gaggaaggtg gggacgacgt caagtcatca tgccccttat gtccagggct
+     1201 tcacacatgc tacaatggtc ggtacagagg gctgcgatac cgtgaggtgg agcgaatccc
+     1261 ttaaagccgg tctcagttcg gatcggggtc tgcaactcga ccccgtgaag tcggagtcgc
+     1321 tagtaatcgc agatcagcaa cgctgcggtg aatacgttcc cgggccttgt acacaccgcc
+     1381 cgtcacgtca tgaaagtcgg taacacccga agccggtggc ctaacccctc gtgggaggga
+     1441 gccgtcgaag gtgggatcgg cgattgggac gaagtcgtaa caaggtagcc gtaccggaag
+     1501 gtgcggctgg atcacctcct tt
+//
+
+
+LOCUS       NZ_CP032675             1522 bp    DNA     linear   CON 20-JUL-2026
+DEFINITION  Rhodococcus rhodochrous strain ATCC BAA870 chromosome, complete
+            genome.
+ACCESSION   NZ_CP032675 REGION: complement(682506..684027)
+VERSION     NZ_CP032675.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN09909133
+            Assembly: GCF_009883715.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus rhodochrous
+  ORGANISM  Rhodococcus rhodochrous
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1522)
+  AUTHORS   Frederick,J., Hennessy,F., Horn,U., van den Broek,M., Strych,U.,
+            Willson,R., Hefer,C.A., Daran,J.-M.G., Sewell,T., Otten,L.G. and
+            Brady,D.
+  TITLE     The complete genome sequence of Rhodococcus rhodochrous ATCC
+            BAA870, an industrially important microbe isolated from soil
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1522)
+  AUTHORS   Frederick,J., Hennessy,F., Horn,U., van den Broek,M., Strych,U.,
+            Willson,R., Hefer,C.A., Daran,J.-M.G., Sewell,T., Otten,L.G. and
+            Brady,D.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (01-OCT-2018) Biosciences, CSIR, Meiring Naude Road,
+            Pretoria 0001, South Africa
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP032675.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 2018
+            Assembly Method        :: Canu v. 1.4
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 927.0x
+            Sequencing Technology  :: Oxford Nanopore MiniION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_009883715.1-RS_2026_07_19
+            Annotation Date                   :: 07/19/2026 19:54:23
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,356
+            CDSs (total)                      :: 5,287
+            Genes (coding)                    :: 5,193
+            CDSs (with protein)               :: 5,193
+            Genes (RNA)                       :: 69
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 94
+            CDSs (without protein)            :: 94
+            Pseudo Genes (ambiguous residues) :: 0 of 94
+            Pseudo Genes (frameshifted)       :: 47 of 94
+            Pseudo Genes (incomplete)         :: 55 of 94
+            Pseudo Genes (internal stop)      :: 8 of 94
+            Pseudo Genes (multiple problems)  :: 16 of 94
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1522
+                     /organism="Rhodococcus rhodochrous"
+                     /mol_type="genomic DNA"
+                     /strain="ATCC BAA870"
+                     /isolation_source="soil"
+                     /culture_collection="ATCC:BAA870"
+                     /db_xref="taxon:1829"
+                     /geo_loc_name="South Africa: Modderfontein"
+                     /lat_lon="26.0451 S 28.0803 E"
+                     /collection_date="2000-02-16"
+                     /collected_by="CSIR"
+     gene            1..1522
+                     /locus_tag="D1O33_RS03290"
+                     /old_locus_tag="D1O33_03285"
+     rRNA            1..1522
+                     /locus_tag="D1O33_RS03290"
+                     /old_locus_tag="D1O33_03285"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcactct gggataagcc tgggaaactg ggtctaatac cggatatgac
+      181 ctcgggatgc atgtcctggg gtggaaagtt tttcggtgca ggatgagccc gcggcctatc
+      241 agcttgttgg tggggtaatg gcctaccaag gcgacgacgg gtagccggcc tgagagggcg
+      301 accggccaca ctgggactga gacacggccc agactcctac gggaggcagc agtggggaat
+      361 attgcacaat gggcgcaagc ctgatgcagc gacgccgcgt gagggatgac ggccttcggg
+      421 ttgtaaacct ctttcaccca tgacgaagcg caagtgacgg tagtgggaga agaagcaccg
+      481 gccaactacg tgccagcagc cgcggtaata cgtagggtgc gagcgttgtc cggaattact
+      541 gggcgtaaag agctcgtagg cggtttgtcg cgtcgtctgt gaaatcccgc agctcaactg
+      601 cgggcttgca ggcgatacgg gcagactcga gtactgcagg ggagactgga attcctggtg
+      661 tagcggtgaa atgcgcagat atcaggagga acaccggtgg cgaaggcggg tctctgggca
+      721 gtaactgacg ctgaggagcg aaagcgtggg tagcgaacag gattagatac cctggtagtc
+      781 cacgccgtaa acggtgggcg ctaggtgtgg gtttccttcc acgggatccg tgccgtagcc
+      841 aacgcattaa gcgccccgcc tggggagtac ggccgcaagg ctaaaactca aaggaattga
+      901 cgggggcccg cacaagcggc ggagcatgtg gattaattcg atgcaacgcg aagaacctta
+      961 cctgggtttg acatgtaccg gacgactgca gagatgtggt ttcccttgtg gccggtagac
+     1021 aggtggtgca tggctgtcgt cagctcgtgt cgtgagatgt tgggttaagt cccgcaacga
+     1081 gcgcaaccct tgtcctgtgt tgccagcacg tgatggtggg gactcgcagg agactgccgg
+     1141 ggtcaactcg gaggaaggtg gggacgacgt caagtcatca tgccccttat gtccagggct
+     1201 tcacacatgc tacaatggtc ggtacagagg gctgcgatac cgtgaggtgg agcgaatccc
+     1261 ttaaagccgg tctcagttcg gatcggggtc tgcaactcga ccccgtgaag tcggagtcgc
+     1321 tagtaatcgc agatcagcaa cgctgcggtg aatacgttcc cgggccttgt acacaccgcc
+     1381 cgtcacgtca tgaaagtcgg taacacccga agccggtggc ctaacccctt gtgggaggga
+     1441 gccgtcgaag gtgggatcgg cgattgggac gaagtcgtaa caaggtagcc gtaccggaag
+     1501 gtgcggctgg atcacctcct tt
+//
+
+
+LOCUS       NZ_CP063450             1522 bp    DNA     linear   CON 22-DEC-2025
+DEFINITION  Rhodococcus pyridinivorans strain 5Ap chromosome, complete genome.
+ACCESSION   NZ_CP063450 REGION: 281723..283244
+VERSION     NZ_CP063450.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN16483867
+            Assembly: GCF_015169995.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus pyridinivorans
+  ORGANISM  Rhodococcus pyridinivorans
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1522)
+  AUTHORS   Akhremchuk,A.E., Valentovich,L.N., Charniauskaya,M.I.,
+            Bukliarevich,H.A. and Titok,M.A.
+  TITLE     Whole genome sequence of oil-degrading bacteria Rhodococcus
+            pyridinivorans strain 5Ap
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1522)
+  AUTHORS   Akhremchuk,A.E., Valentovich,L.N., Charniauskaya,M.I.,
+            Bukliarevich,H.A. and Titok,M.A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-OCT-2020) Department of Microbiology, Belarusian
+            State University, Kurchatova, Minsk 220064, Belarus
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP063450.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Dr. Maryia Charniauskaya,
+            Department of Microbiology,  Faculty of Biology of Belarusian State
+            University.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 01-OCT-2020
+            Assembly Method        :: Barapost v. 2020-09-21 edition; SPAdes v.
+                                      3.14.1; Flye v. 2.8-b1674
+            Assembly Name          :: 5Ap_v3a
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 100.0x
+            Sequencing Technology  :: Illumina MiSeq; Sanger; Oxford Nanopore
+                                      MinION
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_015169995.1-RS_2025_12_22
+            Annotation Date                   :: 12/22/2025 10:52:57
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,588
+            CDSs (total)                      :: 5,519
+            Genes (coding)                    :: 5,382
+            CDSs (with protein)               :: 5,382
+            Genes (RNA)                       :: 69
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 137
+            CDSs (without protein)            :: 137
+            Pseudo Genes (ambiguous residues) :: 0 of 137
+            Pseudo Genes (frameshifted)       :: 52 of 137
+            Pseudo Genes (incomplete)         :: 107 of 137
+            Pseudo Genes (internal stop)      :: 8 of 137
+            Pseudo Genes (multiple problems)  :: 29 of 137
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1522
+                     /organism="Rhodococcus pyridinivorans"
+                     /mol_type="genomic DNA"
+                     /strain="5Ap"
+                     /isolation_source="Libyan oil-polluted soil"
+                     /db_xref="taxon:103816"
+                     /geo_loc_name="Libya"
+                     /collection_date="2011-01"
+                     /collected_by="Belarusian State University"
+                     /identified_by="Maryia I. Charniauskaya, Marina A. Titok"
+     gene            1..1522
+                     /locus_tag="INP59_RS01275"
+                     /old_locus_tag="INP59_01275"
+     rRNA            1..1522
+                     /locus_tag="INP59_RS01275"
+                     /old_locus_tag="INP59_01275"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcactct gggataagcc tgggaaactg ggtctaatac cggatatgac
+      181 ctcgggatgc atgttctggg gtggaaagtt tttcggtgca ggatgagccc gcggcctatc
+      241 agcttgttgg tggggtaatg gcctaccaag gcgacgacgg gtagccggcc tgagagggcg
+      301 accggccaca ctgggactga gacacggccc agactcctac gggaggcagc agtggggaat
+      361 attgcacaat gggcgcaagc ctgatgcagc gacgccgcgt gagggatgac ggccttcggg
+      421 ttgtaaacct ctttcaccca tgacgaagcg caagtgacgg tagtgggaga agaagcaccg
+      481 gccaactacg tgccagcagc cgcggtaata cgtagggtgc gagcgttgtc cggaattact
+      541 gggcgtaaag agctcgtagg cggtttgtcg cgtcgtctgt gaaatcccgc agctcaactg
+      601 cgggcttgca ggcgatacgg gcagactcga gtactgcagg ggagactgga attcctggtg
+      661 tagcggtgaa atgcgcagat atcaggagga acaccggtgg cgaaggcggg tctctgggca
+      721 gtaactgacg ctgaggagcg aaagcgtggg tagcgaacag gattagatac cctggtagtc
+      781 cacgccgtaa acggtgggcg ctaggtgtgg gtttccttcc acgggatccg tgccgtagcc
+      841 aacgcattaa gcgccccgcc tggggagtac ggccgcaagg ctaaaactca aaggaattga
+      901 cgggggcccg cacaagcggc ggagcatgtg gattaattcg atgcaacgcg aagaacctta
+      961 cctgggtttg acatgtaccg gacgactgca gagatgtggt ttcccttgtg gccggtagac
+     1021 aggtggtgca tggctgtcgt cagctcgtgt cgtgagatgt tgggttaagt cccgcaacga
+     1081 gcgcaaccct tgtcctgtgt tgccagcacg tgatggtggg gactcgcagg agactgccgg
+     1141 ggtcaactcg gaggaaggtg gggacgacgt caagtcatca tgccccttat gtccagggct
+     1201 tcacacatgc tacaatggtc ggtacagagg gctgcgatac cgtgaggtgg agcgaatccc
+     1261 ttaaagccgg tctcagttcg gatcggggtc tgcaactcga ccccgtgaag tcggagtcgc
+     1321 tagtaatcgc agatcagcaa cgctgcggtg aatacgttcc cgggccttgt acacaccgcc
+     1381 cgtcacgtca tgaaagtcgg taacacccga agccggtggc ctaacccctt gtgggaggga
+     1441 gccgtcgaag gtgggatcgg cgattgggac gaagtcgtaa caaggtagcc gtaccggaag
+     1501 gtgcggctgg atcacctcct tt
+//
+
+
+LOCUS       NZ_CP066853             1522 bp    DNA     linear   CON 24-AUG-2026
+DEFINITION  Rhodococcus pyridinivorans strain B403 chromosome, complete genome.
+ACCESSION   NZ_CP066853 REGION: 255055..256576
+VERSION     NZ_CP066853.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN17150706
+            Assembly: GCF_016598695.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus pyridinivorans
+  ORGANISM  Rhodococcus pyridinivorans
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1522)
+  AUTHORS   Meng,Y.
+  TITLE     Effect of adaptive evolution on the abilities of Rhodococcus
+            biphenylophilus strain B403 to degrade phenolic compounds
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1522)
+  AUTHORS   Meng,Y.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-DEC-2020) College of Life Sciences Hubei University,
+            Hubei University, Youyi Avenue, Wuhan, Hubei 430062, China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP066853.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Unicycler v. 0.4.8
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 200.0x
+            Sequencing Technology  :: Illumina; Nanopore
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_016598695.1-RS_2026_08_24
+            Annotation Date                   :: 08/24/2026 20:28:24
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 4,726
+            CDSs (total)                      :: 4,657
+            Genes (coding)                    :: 4,536
+            CDSs (with protein)               :: 4,536
+            Genes (RNA)                       :: 69
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 54
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 121
+            CDSs (without protein)            :: 121
+            Pseudo Genes (ambiguous residues) :: 0 of 121
+            Pseudo Genes (frameshifted)       :: 44 of 121
+            Pseudo Genes (incomplete)         :: 90 of 121
+            Pseudo Genes (internal stop)      :: 12 of 121
+            Pseudo Genes (multiple problems)  :: 25 of 121
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1522
+                     /organism="Rhodococcus pyridinivorans"
+                     /mol_type="genomic DNA"
+                     /strain="B403"
+                     /isolation_source="activated sludge"
+                     /db_xref="taxon:103816"
+                     /geo_loc_name="China: Xiaochang"
+                     /collection_date="2018-07"
+     gene            1..1522
+                     /locus_tag="JGU70_RS01195"
+                     /old_locus_tag="JGU70_01195"
+     rRNA            1..1522
+                     /locus_tag="JGU70_RS01195"
+                     /old_locus_tag="JGU70_01195"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacgat gaagcccagc ttgctgggtg gattagtggc gaacgggtga gtaacacgtg
+      121 ggtgatctgc cctgcactct gggataagcc tgggaaactg ggtctaatac cggatatgac
+      181 ctcttgctgc atggcgaggg gtggaaagtt tttcggtgca ggatgagccc gcggcctatc
+      241 agcttgttgg tggggtaatg gcctaccaag gcgacgacgg gtagccggcc tgagagggcg
+      301 accggccaca ctgggactga gacacggccc agactcctac gggaggcagc agtggggaat
+      361 attgcacaat gggcgcaagc ctgatgcagc gacgccgcgt gagggatgac ggccttcggg
+      421 ttgtaaacct ctttcaccca tgacgaagcg caagtgacgg tagtgggaga agaagcaccg
+      481 gccaactacg tgccagcagc cgcggtaata cgtagggtgc gagcgttgtc cggaattact
+      541 gggcgtaaag agctcgtagg cggtttgtcg cgtcgtctgt gaaatcccgc agctcaactg
+      601 cgggcttgca ggcgatacgg gcagactcga gtactgcagg ggagactgga attcctggtg
+      661 tagcggtgaa atgcgcagat atcaggagga acaccggtgg cgaaggcggg tctctgggca
+      721 gtaactgacg ctgaggagcg aaagcgtggg tagcgaacag gattagatac cctggtagtc
+      781 cacgccgtaa acggtgggcg ctaggtgtgg gtttccttcc acgggatccg tgccgtagcc
+      841 aacgcattaa gcgccccgcc tggggagtac ggccgcaagg ctaaaactca aaggaattga
+      901 cgggggcccg cacaagcggc ggagcatgtg gattaattcg atgcaacgcg aagaacctta
+      961 cctgggtttg acatgtaccg gacgactgca gagatgtggt ttcccttgtg gccggtagac
+     1021 aggtggtgca tggctgtcgt cagctcgtgt cgtgagatgt tgggttaagt cccgcaacga
+     1081 gcgcaaccct tgtcctgtgt tgccagcacg tgatggtggg gactcgcagg agactgccgg
+     1141 ggtcaactcg gaggaaggtg gggacgacgt caagtcatca tgccccttat gtccagggct
+     1201 tcacacatgc tacaatggtc ggtacagagg gctgcgatac cgtgaggtgg agcgaatccc
+     1261 ttaaagccgg tctcagttcg gatcggggtc tgcaactcga ccccgtgaag tcggagtcgc
+     1321 tagtaatcgc agatcagcaa cgctgcggtg aatacgttcc cgggccttgt acacaccgcc
+     1381 cgtcacgtca tgaaagtcgg taacacccga agccggtggc ctaacccctt gtgggaggga
+     1441 gccgtcgaag gtgggatcgg cgattgggac gaagtcgtaa caaggtagcc gtaccggaag
+     1501 gtgcggctgg atcacctcct tt
+//
+
+
+LOCUS       NZ_CP041647             1519 bp    DNA     linear   CON 14-MAR-2026
+DEFINITION  Rhodococcus (subgen. Prescottella) equi strain WY chromosome,
+            complete genome.
+ACCESSION   NZ_CP041647 REGION: 922206..923724
+VERSION     NZ_CP041647.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN12259024
+            Assembly: GCF_007197835.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus (subgen. Prescottella) equi
+  ORGANISM  Rhodococcus (subgen. Prescottella) equi
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus (subgen.
+            Prescottella).
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Ying,J.
+  TITLE     Comparative genomics analysis of Rhodococcus equi: an insight into
+            genomic diversity and genome evolution
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Ying,J.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (12-JUL-2019) School of Laboratory Medicine and Life
+            Science/Institute of Biomedical Informatics, Wenzhou Medical
+            University, Chashan Town, Wenzhou 325000, China
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP041647.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Canu v. v1.5
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 50.0x
+            Sequencing Technology  :: PacBio RSII
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_007197835.1-RS_2026_03_13
+            Annotation Date                   :: 03/13/2026 10:02:58
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 4,927
+            CDSs (total)                      :: 4,854
+            Genes (coding)                    :: 4,812
+            CDSs (with protein)               :: 4,812
+            Genes (RNA)                       :: 73
+            rRNAs                             :: 5, 5, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 5, 5, 5 (5S, 16S, 23S)
+            tRNAs                             :: 55
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 42
+            CDSs (without protein)            :: 42
+            Pseudo Genes (ambiguous residues) :: 0 of 42
+            Pseudo Genes (frameshifted)       :: 19 of 42
+            Pseudo Genes (incomplete)         :: 25 of 42
+            Pseudo Genes (internal stop)      :: 3 of 42
+            Pseudo Genes (multiple problems)  :: 5 of 42
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus (subgen. Prescottella) equi"
+                     /mol_type="genomic DNA"
+                     /strain="WY"
+                     /isolation_source="sputum"
+                     /host="Homo sapiens"
+                     /db_xref="taxon:43767"
+                     /geo_loc_name="China: Lishui"
+                     /lat_lon="28.57 N 120.26 E"
+                     /collection_date="2014-04-05"
+     gene            1..1519
+                     /locus_tag="FNU77_RS04840"
+                     /old_locus_tag="FNU77_04845"
+     rRNA            1..1519
+                     /locus_tag="FNU77_RS04840"
+                     /old_locus_tag="FNU77_04845"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacggt aaggcccctt cgggggtaca cgagtggcga acgggtgagt aacacgtggg
+      121 tgatctgccc tgcactctgg gataagcctg ggaaactggg tctaataccg gatatgagct
+      181 cctgtcgcat ggcgggggtt ggaaaggttt actggtgcag gatgggcccg cggcctatca
+      241 gcttgttggt ggggtaatgg cctaccaagg cgacgacggg tagccggcct gagagggcga
+      301 ccggccacac tgggactgag acacggccca gactcctacg ggaggcagca gtggggaata
+      361 ttgcacaatg ggcgaaagcc tgatgcagcg acgccgcgtg agggatgacg gccttcgggt
+      421 tgtaaacctc tttcagcagg gacgaagcga gagtgacggt acctgcagaa gaagcaccgg
+      481 ccaactacgt gccagcagcc gcggtaatac gtagggtgcg agcgttgtcc ggaattactg
+      541 ggcgtaaaga gctcgtaggc ggtttgtcgc gtcgtccgtg aaaacttggg gctcaacccc
+      601 aagcttgcgg gcgatacggg cagacttgag tactgcaggg gagactggaa ttcctggtgt
+      661 agcggtgaaa tgcgcagata tcaggaggaa caccggtggc gaaggcgggt ctctgggcag
+      721 taactgacgc tgaggagcga aagcgtgggt agcgaacagg attagatacc ctggtagtcc
+      781 acgccgtaaa cggtgggcgc taggtgtggg tttccttcca cgggatccgt gccgtagcta
+      841 acgcattaag cgccccgcct ggggagtacg gccgcaaggc taaaactcaa aggaattgac
+      901 gggggcccgc acaagcggcg gagcatgtgg attaattcga tgcaacgcga agaaccttac
+      961 ctgggtttga catataccgg aaagccgtag agatacggcc ccccttgtgg tcggtataca
+     1021 ggtggtgcat ggctgtcgtc agctcgtgtc gtgagatgtt gggttaagtc ccgcaacgag
+     1081 cgcaaccctt gtcctgtgtt gccagcgcgt aatggcgggg actcgcagga gactgccggg
+     1141 gtcaactcgg aggaaggtgg ggacgacgtc aagtcatcat gccccttatg tccagggctt
+     1201 cacacatgct acaatggccg gtacagaggg ctgcgatacc gtgaggtgga gcgaatccct
+     1261 taaagccggt ctcagttcgg atcggggtct gcaactcgac cccgtgaagt cggagtcgct
+     1321 agtaatcgca gatcagcaac gctgcggtga atacgttccc gggccttgta cacaccgccc
+     1381 gtcacgtcat gaaagtcggt aacacccgaa gccggtggcc taacccttgt ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NZ_CP093553             1519 bp    DNA     linear   CON 02-MAY-2026
+DEFINITION  Rhodococcus (subgen. Prescottella) equi strain P2117036 chromosome,
+            complete genome.
+ACCESSION   NZ_CP093553 REGION: 239217..240735
+VERSION     NZ_CP093553.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN25558261
+            Assembly: GCF_022691685.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus (subgen. Prescottella) equi
+  ORGANISM  Rhodococcus (subgen. Prescottella) equi
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus; Rhodococcus (subgen.
+            Prescottella).
+REFERENCE   1  (bases 1 to 1519)
+  AUTHORS   Sekhwal,M.K., Byukusenge,M., Jayarao,B.M. and Li,L.
+  TITLE     Complete Genome Sequences of two Rhodococcus hoagii strains from
+            Equine in USA
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1519)
+  AUTHORS   Sekhwal,M.K., Byukusenge,M., Jayarao,B.M. and Li,L.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (16-MAR-2022) Animal Diagnostic Lab, Penn State
+            University, Wiley Lane, University Park, PA 16802, USA
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP093553.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: Unicylcer v. 0.4.8
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 68x
+            Sequencing Technology  :: Illumina+Nanopore
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_022691685.1-RS_2026_05_01
+            Annotation Date                   :: 05/01/2026 04:40:34
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.11
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 4,845
+            CDSs (total)                      :: 4,775
+            Genes (coding)                    :: 4,735
+            CDSs (with protein)               :: 4,735
+            Genes (RNA)                       :: 70
+            rRNAs                             :: 5, 5, 5 (5S, 16S, 23S)
+            complete rRNAs                    :: 5, 5, 5 (5S, 16S, 23S)
+            tRNAs                             :: 52
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 40
+            CDSs (without protein)            :: 40
+            Pseudo Genes (ambiguous residues) :: 0 of 40
+            Pseudo Genes (frameshifted)       :: 13 of 40
+            Pseudo Genes (incomplete)         :: 29 of 40
+            Pseudo Genes (internal stop)      :: 3 of 40
+            Pseudo Genes (multiple problems)  :: 5 of 40
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1519
+                     /organism="Rhodococcus (subgen. Prescottella) equi"
+                     /mol_type="genomic DNA"
+                     /strain="P2117036"
+                     /isolation_source="animal"
+                     /host="Equus caballus"
+                     /db_xref="taxon:43767"
+                     /geo_loc_name="USA: PA"
+                     /collection_date="2021-06-27"
+                     /collected_by="Penn state university"
+     gene            1..1519
+                     /locus_tag="MPC38_RS01065"
+                     /old_locus_tag="MPC38_01065"
+     rRNA            1..1519
+                     /locus_tag="MPC38_RS01065"
+                     /old_locus_tag="MPC38_01065"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgaacggt aaggcccctt cgggggtaca cgagtggcga acgggtgagt aacacgtggg
+      121 tgatctgccc tgcactctgg gataagcctg ggaaactggg tctaataccg gatatgagct
+      181 cctgtcgcat ggcgggggtt ggaaaggttt actggtgcag gatgggcccg cggcctatca
+      241 gcttgttggt ggggtaatgg cctaccaagg cgacgacggg tagccggcct gagagggcga
+      301 ccggccacac tgggactgag acacggccca gactcctacg ggaggcagca gtggggaata
+      361 ttgcacaatg ggcgaaagcc tgatgcagcg acgccgcgtg agggatgacg gccttcgggt
+      421 tgtaaacctc tttcagcagg gacgaagcga gagtgacggt acctgcagaa gaagcaccgg
+      481 ccaactacgt gccagcagcc gcggtaatac gtagggtgcg agcgttgtcc ggaattactg
+      541 ggcgtaaaga gctcgtaggc ggtttgtcgc gtcgtccgtg aaaacttggg gctcaacccc
+      601 aagcttgcgg gcgatacggg cagacttgag tactgcaggg gagactggaa ttcctggtgt
+      661 agcggtgaaa tgcgcagata tcaggaggaa caccggtggc gaaggcgggt ctctgggcag
+      721 taactgacgc tgaggagcga aagcgtgggt agcgaacagg attagatacc ctggtagtcc
+      781 acgccgtaaa cggtgggcgc taggtgtggg tttccttcca cgggatccgt gccgtagcta
+      841 acgcattaag cgccccgcct ggggagtacg gccgcaaggc taaaactcaa aggaattgac
+      901 gggggcccgc acaagcggcg gagcatgtgg attaattcga tgcaacgcga agaaccttac
+      961 ctgggtttga catataccgg aaagccgtag agatacggcc ccccttgtgg tcggtataca
+     1021 ggtggtgcat ggctgtcgtc agctcgtgtc gtgagatgtt gggttaagtc ccgcaacgag
+     1081 cgcaaccctt gtcctgtgtt gccagcgcgt aatggcgggg actcgcagga gactgccggg
+     1141 gtcaactcgg aggaaggtgg ggacgacgtc aagtcatcat gccccttatg tccagggctt
+     1201 cacacatgct acaatggccg gtacagaggg ctgcgatacc gtgaggtgga gcgaatccct
+     1261 taaagccggt ctcagttcgg atcggggtct gcaactcgac cccgtgaagt cggagtcgct
+     1321 agtaatcgca gatcagcaac gctgcggtga atacgttccc gggccttgta cacaccgccc
+     1381 gtcacgtcat gaaagtcggt aacacccgaa gccggtggcc taacccttgt ggagggagcc
+     1441 gtcgaaggtg ggatcggcga ttgggacgaa gtcgtaacaa ggtagccgta ccggaaggtg
+     1501 cggctggatc acctccttt
+//
+
+
+LOCUS       NZ_QGNK01000043         1518 bp    DNA     linear   CON 30-MAY-2024
+DEFINITION  Rhodococcus sp. Eu-32 NODE_43_length_5286_cov_132.158, whole genome
+            sequence.
+ACCESSION   NZ_QGNK01000043 REGION: 8..1525
+VERSION     NZ_QGNK01000043.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN09240609
+            Assembly: GCF_003336925.1
+KEYWORDS    WGS; RefSeq.
+SOURCE      Rhodococcus sp. Eu-32
+  ORGANISM  Rhodococcus sp. Eu-32
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Akhtar,N., Ghauri,M.A., Akhtar,K., Ali,A., Schierack,P. and
+            Farooq,M.
+  TITLE     Draft genome sequence of a dibenzothiophene desulfurizing
+            bacterium, Rhodococcus sp. Eu-32
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Akhtar,N., Ghauri,M.A., Akhtar,K., Ali,A., Schierack,P. and
+            Farooq,M.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (23-MAY-2018) Industrial Biotechnology Division, National
+            Institute for Biotechnology and Genetic Engineering, P. O. Box 577,
+            Jhang Road, Faisalabad, Punjab 38000, Pakistan
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            QGNK01000043.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 2017
+            Assembly Method        :: SPAdes v. 3.10.1
+            Genome Representation  :: Full
+            Expected Final Version :: No
+            Genome Coverage        :: 172.0x
+            Sequencing Technology  :: Illumina MiSeq
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_003336925.1-RS_2024_05_30
+            Annotation Date                   :: 05/30/2024 01:46:26
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.7
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 5,289
+            CDSs (total)                      :: 5,219
+            Genes (coding)                    :: 5,165
+            CDSs (with protein)               :: 5,165
+            Genes (RNA)                       :: 70
+            rRNAs                             :: 3, 12, 1 (5S, 16S, 23S)
+            complete rRNAs                    :: 3, 1, 1 (5S, 16S, 23S)
+            partial rRNAs                     :: 11 (16S)
+            tRNAs                             :: 51
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 54
+            CDSs (without protein)            :: 54
+            Pseudo Genes (ambiguous residues) :: 0 of 54
+            Pseudo Genes (frameshifted)       :: 15 of 54
+            Pseudo Genes (incomplete)         :: 40 of 54
+            Pseudo Genes (internal stop)      :: 4 of 54
+            Pseudo Genes (multiple problems)  :: 5 of 54
+            ##Genome-Annotation-Data-END##
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus sp. Eu-32"
+                     /mol_type="genomic DNA"
+                     /submitter_seqid="NODE_43_length_5286_cov_132.158"
+                     /strain="Eu-32"
+                     /isolation_source="soil from the roots of Eucalyptus tree"
+                     /db_xref="taxon:1017319"
+                     /geo_loc_name="Pakistan"
+                     /collection_date="2005"
+     gene            1..1518
+                     /locus_tag="DK926_RS26175"
+                     /old_locus_tag="DK926_26030"
+     rRNA            1..1518
+                     /locus_tag="DK926_RS26175"
+                     /old_locus_tag="DK926_26030"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:14.4:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tttacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcctttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cactctggga taagcctggg aaactgggtc taataccgga tatgaccatt
+      181 ccatgcatgt ggggtggtgg aaagatttat cggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cggaagcctg atgcagcgac gccgcgtgag ggatgaaggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgtga gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcgag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aacccggggc tcaacttcgg
+      601 gcttgcaggc gatacgggca gacttgagtg tttcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggaaaca
+      721 actgacgctg aggaacgaaa gcgtgggtag caaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg gatctgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat acaccagaca gctgtagaga tacggtttcc cttgtggttg gtgtacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccttgtc ttatgttgcc agcacgtgat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcctaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP046572             1518 bp    DNA     linear   CON 27-AUG-2025
+DEFINITION  Rhodococcus sp. WAY2 chromosome, complete genome.
+ACCESSION   NZ_CP046572 REGION: 721940..723457
+VERSION     NZ_CP046572.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN13151932
+            Assembly: GCF_009859915.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus sp. WAY2
+  ORGANISM  Rhodococcus sp. WAY2
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1518)
+  AUTHORS   Garrido-Sanz,D., Sansegundo-Lobato,P., Redondo-Nieto,M., Suman,J.,
+            Cajthaml,T., Blanco-Romero,E., Martin,M., Uhlik,O. and Rivilla,R.
+  TITLE     Analysis of the biodegradative and adaptive potential of
+            Rhodococcus sp. WAY2 revealed by its complete genome sequence
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1518)
+  AUTHORS   Garrido-Sanz,D., Sansegundo-Lobato,P., Redondo-Nieto,M.,
+            Blanco-Romero,E., Martin,M. and Rivilla,R.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (05-DEC-2019) Biology, Universidad Autonoma de Madrid,
+            Darwin, 2, Cantoblanco, Madrid 28049, Spain
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP046572.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            Bacteria and source DNA available from Rafael Rivilla. Universidad
+            Autonoma de Madrid. Darwin 2, 28049 Madrid, Spain.
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Method        :: SPAdes v. 3.13
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 232.0x
+            Sequencing Technology  :: Illumina MiSeq; PacBio RSII
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_009859915.1-RS_2025_08_25
+            Annotation Date                   :: 08/25/2025 12:19:04
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,820
+            CDSs (total)                      :: 7,753
+            Genes (coding)                    :: 7,459
+            CDSs (with protein)               :: 7,459
+            Genes (RNA)                       :: 67
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 52
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 294
+            CDSs (without protein)            :: 294
+            Pseudo Genes (ambiguous residues) :: 0 of 294
+            Pseudo Genes (frameshifted)       :: 156 of 294
+            Pseudo Genes (incomplete)         :: 219 of 294
+            Pseudo Genes (internal stop)      :: 17 of 294
+            Pseudo Genes (multiple problems)  :: 92 of 294
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1518
+                     /organism="Rhodococcus sp. WAY2"
+                     /mol_type="genomic DNA"
+                     /strain="WAY2"
+                     /isolation_source="bacterial consortium"
+                     /db_xref="taxon:2663121"
+                     /geo_loc_name="Spain:Madrid"
+                     /collection_date="2016"
+     gene            1..1518
+                     /locus_tag="GFS60_RS03460"
+                     /old_locus_tag="GFS60_00714"
+     rRNA            1..1518
+                     /locus_tag="GFS60_RS03460"
+                     /old_locus_tag="GFS60_00714"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcccggg aaactgggtc taataccgga tacgaccttc
+      181 ggctgcatgg ctgggggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgaaggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcgcaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aactcacagc tcaactgtga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatctgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gccgtagaga tacggccccc cttgtggtcg gtatacaggt
+     1021 ggtgcatggc tgtcgtcagc tcgtgtcgtg agatgttggg ttaagtcccg caacgagcgc
+     1081 aacccttgtc ttatgttgcc agcacgtaat ggtggggact cgtaagagac tgccggggtc
+     1141 aactcggagg aaggtgggga cgacgtcaag tcatcatgcc ccttatgtcc agggcttcac
+     1201 acatgctaca atggccagta cagagggctg cgagaccgtg aggtggagcg aatcccttaa
+     1261 agctggtctc agttcggatc ggggtctgca actcgacccc gtgaagtcgg agtcgctagt
+     1321 aatcgcagat cagcaacgct gcggtgaata cgttcccggg ccttgtacac accgcccgtc
+     1381 acgtcatgaa agtcggtaac acccgaagcc ggtggcctaa ccccttgtgg gagggagccg
+     1441 tcgaaggtgg gatcggcgat tgggacgaag tcgtaacaag gtagccgtac cggaaggtgc
+     1501 ggctggatca cctccttt
+//
+
+
+LOCUS       NZ_CP021354             1520 bp    DNA     linear   CON 07-MAR-2026
+DEFINITION  Rhodococcus oxybenzonivorans strain S2-17 chromosome, complete
+            genome.
+ACCESSION   NZ_CP021354 REGION: 2774117..2775636
+VERSION     NZ_CP021354.1
+DBLINK      BioProject: PRJNA224116
+            BioSample: SAMN07126182
+            Assembly: GCF_003130705.1
+KEYWORDS    RefSeq.
+SOURCE      Rhodococcus oxybenzonivorans
+  ORGANISM  Rhodococcus oxybenzonivorans
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Rhodococcus.
+REFERENCE   1  (bases 1 to 1520)
+  AUTHORS   Lee,Y., Kim,K.H., Chun,B.H., Jung,H.S. and Jeon,C.O.
+  TITLE     Isolation of Rhodococcus sp. S2-17 biodegrading of BP-3
+  JOURNAL   Unpublished
+REFERENCE   2  (bases 1 to 1520)
+  AUTHORS   Lee,Y., Kim,K.H., Chun,B.H., Jung,H.S. and Jeon,C.O.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (17-MAY-2017) Life Science, Chung-Ang University, 84,
+            Heukseok-ro, Dongjak-gu, Seoul 06974, South Korea
+COMMENT     REFSEQ INFORMATION: The reference sequence is identical to
+            CP021354.1.
+            The annotation was added by the NCBI Prokaryotic Genome Annotation
+            Pipeline (PGAP). Information about PGAP can be found here:
+            https://www.ncbi.nlm.nih.gov/genome/annotation_prok/
+            
+            ##Genome-Assembly-Data-START##
+            Assembly Date          :: 04-MAY-2017
+            Assembly Method        :: HGAP v. MAY-2017
+            Genome Representation  :: Full
+            Expected Final Version :: Yes
+            Genome Coverage        :: 81.0x
+            Sequencing Technology  :: PacBio
+            ##Genome-Assembly-Data-END##
+            
+            ##Genome-Annotation-Data-START##
+            Annotation Provider               :: NCBI RefSeq
+            Annotation Name                   :: GCF_003130705.1-RS_2026_03_05
+            Annotation Date                   :: 03/05/2026 15:30:05
+            Annotation Pipeline               :: NCBI Prokaryotic Genome
+                                                 Annotation Pipeline (PGAP)
+            Annotation Method                 :: Best-placed reference protein
+                                                 set; GeneMarkS-2+
+            Annotation Software revision      :: 6.10
+            Features Annotated                :: Gene; CDS; rRNA; tRNA; ncRNA
+            Genes (total)                     :: 7,528
+            CDSs (total)                      :: 7,464
+            Genes (coding)                    :: 7,068
+            CDSs (with protein)               :: 7,068
+            Genes (RNA)                       :: 64
+            rRNAs                             :: 4, 4, 4 (5S, 16S, 23S)
+            complete rRNAs                    :: 4, 4, 4 (5S, 16S, 23S)
+            tRNAs                             :: 49
+            ncRNAs                            :: 3
+            Pseudo Genes (total)              :: 396
+            CDSs (without protein)            :: 396
+            Pseudo Genes (ambiguous residues) :: 0 of 396
+            Pseudo Genes (frameshifted)       :: 222 of 396
+            Pseudo Genes (incomplete)         :: 272 of 396
+            Pseudo Genes (internal stop)      :: 24 of 396
+            Pseudo Genes (multiple problems)  :: 113 of 396
+            ##Genome-Annotation-Data-END##
+            COMPLETENESS: full length.
+FEATURES             Location/Qualifiers
+     source          1..1520
+                     /organism="Rhodococcus oxybenzonivorans"
+                     /mol_type="genomic DNA"
+                     /strain="S2-17"
+                     /isolation_source="river sediment"
+                     /type_material="type strain of Rhodococcus
+                     oxybenzonivorans"
+                     /db_xref="taxon:1990687"
+                     /geo_loc_name="South Korea: Incheon"
+                     /lat_lon="37.4 N 126.67 E"
+                     /collection_date="2015-11-27"
+     gene            1..1520
+                     /locus_tag="CBI38_RS13240"
+                     /old_locus_tag="CBI38_13150"
+     rRNA            1..1520
+                     /locus_tag="CBI38_RS13240"
+                     /old_locus_tag="CBI38_13150"
+                     /product="16S ribosomal RNA"
+                     /inference="COORDINATES: nucleotide
+                     motif:Rfam:15.0:RF00177"
+                     /inference="COORDINATES: profile:INFERNAL:1.1.5"
+                     /note="Derived by automated computational analysis using
+                     gene prediction method: cmsearch."
+                     /db_xref="RFAM:RF00177"
+ORIGIN      
+        1 tcaacggaga gtttgatcct ggctcaggac gaacgctggc ggcgtgctta acacatgcaa
+       61 gtcgagcggt aaggcccttc ggggtacacg agcggcgaac gggtgagtaa cacgtgggtg
+      121 atctgccctg cacttcggga taagcccggg aaactgggtc taataccgga tacgaccttc
+      181 ggctgcatgg ctgggggtgg aaaggtttac tggtgcagga tgggcccgcg gcctatcagc
+      241 ttgttggtgg ggtaatggcc taccaaggcg acgacgggta gccgacctga gagggtgacc
+      301 ggccacactg ggactgagac acggcccaga ctcctacggg aggcagcagt ggggaatatt
+      361 gcacaatggg cgaaagcctg atgcagcgac gccgcgtgag ggatgaaggc cttcgggttg
+      421 taaacctctt tcagcaggga cgaagcggaa gtgacggtac ctgcagaaga agcaccggct
+      481 aactacgtgc cagcagccgc ggtaatacgt agggtgcaag cgttgtccgg aattactggg
+      541 cgtaaagagt tcgtaggcgg tttgtcgcgt cgtttgtgaa aactcacagc tcaactgtga
+      601 gcttgcaggc gatacgggca gacttgagta ctgcagggga gactggaatt cctggtgtag
+      661 cggtgaaatg cgcagatatc aggaggaaca ccggtggcga aggcgggtct ctgggcagta
+      721 actgacgctg aggaacgaaa gcgtgggtag cgaacaggat tagataccct ggtagtccac
+      781 gccgtaaacg gtgggcgcta ggtgtgggtt ccttccacgg aatctgtgcc gtagctaacg
+      841 cattaagcgc cccgcctggg gagtacggcc gcaaggctaa aactcaaagg aattgacggg
+      901 ggcccgcaca agcggcggag catgtggatt aattcgatgc aacgcgaaga accttacctg
+      961 ggtttgacat ataccggaaa gccgtagaga tacggccccc ccttgtggtc ggtatacagg
+     1021 tggtgcatgg ctgtcgtcag ctcgtgtcgt gagatgttgg gttaagtccc gcaacgagcg
+     1081 caacccttgt cttatgttgc cagcacgtaa tggtggggac tcgtaagaga ctgccggggt
+     1141 caactcggag gaaggtgggg acgacgtcaa gtcatcatgc cccttatgtc cagggcttca
+     1201 cacatgctac aatggccagt acagagggct gcgagaccgt gaggtggagc gaatccctta
+     1261 aagctggtct cagttcggat cggggtctgc aactcgaccc cgtgaagtcg gagtcgctag
+     1321 taatcgcaga tcagcaacgc tgcggtgaat acgttcccgg gccttgtaca caccgcccgt
+     1381 cacgtcatga aagtcggtaa cacccgaagc cggtggccta acccccttgt gggagggagc
+     1441 cgtcgaaggt gggatcggcg attgggacga agtcgtaaca aggtagccgt accggaaggt
+     1501 gcggctggat cacctccttt
+//
+

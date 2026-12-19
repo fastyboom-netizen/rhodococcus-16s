@@ -1,0 +1,212 @@
+[
+  {
+    "number": 1,
+    "label": "R._rhodochrous_ATCC_17895",
+    "name": "Rhodococcus rhodochrous ATCC 17895",
+    "species": "rhodochrous",
+    "strain": "ATCC 17895"
+  },
+  {
+    "number": 2,
+    "label": "R._erythropolis_PR4",
+    "name": "Rhodococcus erythropolis PR4",
+    "species": "erythropolis",
+    "strain": "PR4"
+  },
+  {
+    "number": 3,
+    "label": "R._erythropolis_FUR100",
+    "name": "Rhodococcus erythropolis FUR100",
+    "species": "erythropolis",
+    "strain": "FUR100"
+  },
+  {
+    "number": 4,
+    "label": "R._qingshengii_VT6",
+    "name": "Rhodococcus qingshengii VT6",
+    "species": "qingshengii",
+    "strain": "VT6"
+  },
+  {
+    "number": 5,
+    "label": "R._sp._BH4",
+    "name": "Rhodococcus sp BH4",
+    "species": "sp",
+    "strain": "BH4"
+  },
+  {
+    "number": 6,
+    "label": "R._qingshengii_VER34",
+    "name": "Rhodococcus qingshengii VER34",
+    "species": "qingshengii",
+    "strain": "VER34"
+  },
+  {
+    "number": 7,
+    "label": "R._qingshengii_VKM_Ac-2784D",
+    "name": "Rhodococcus qingshengii VKM Ac-2784D",
+    "species": "qingshengii",
+    "strain": "VKM Ac-2784D"
+  },
+  {
+    "number": 8,
+    "label": "R._qingshengii_djl-6",
+    "name": "Rhodococcus qingshengii djl-6",
+    "species": "qingshengii",
+    "strain": "djl-6"
+  },
+  {
+    "number": 9,
+    "label": "R._sp._NCIMB_12038",
+    "name": "Rhodococcus sp NCIMB 12038",
+    "species": "sp",
+    "strain": "NCIMB 12038"
+  },
+  {
+    "number": 10,
+    "label": "R._sp._USK10",
+    "name": "Rhodococcus sp USK10",
+    "species": "sp",
+    "strain": "USK10"
+  },
+  {
+    "number": 11,
+    "label": "R._opacus_PD630",
+    "name": "Rhodococcus opacus PD630",
+    "species": "opacus",
+    "strain": "PD630"
+  },
+  {
+    "number": 12,
+    "label": "R._sp._WB9",
+    "name": "Rhodococcus sp WB9",
+    "species": "sp",
+    "strain": "WB9"
+  },
+  {
+    "number": 13,
+    "label": "R._opacus_3D",
+    "name": "Rhodococcus opacus 3D",
+    "species": "opacus",
+    "strain": "3D"
+  },
+  {
+    "number": 14,
+    "label": "R._opacus_S8",
+    "name": "Rhodococcus opacus S8",
+    "species": "opacus",
+    "strain": "S8"
+  },
+  {
+    "number": 15,
+    "label": "R._opacus_R7",
+    "name": "Rhodococcus opacus R7",
+    "species": "opacus",
+    "strain": "R7"
+  },
+  {
+    "number": 16,
+    "label": "R._jostii_RHA1",
+    "name": "Rhodococcus jostii RHA1",
+    "species": "jostii",
+    "strain": "RHA1"
+  },
+  {
+    "number": 17,
+    "label": "R._sp._DK17",
+    "name": "Rhodococcus sp DK17",
+    "species": "sp",
+    "strain": "DK17"
+  },
+  {
+    "number": 18,
+    "label": "R._sp._BCP1",
+    "name": "Rhodococcus sp BCP1",
+    "species": "sp",
+    "strain": "BCP1"
+  },
+  {
+    "number": 19,
+    "label": "R._ruber_YC-YT1",
+    "name": "Rhodococcus ruber YC-YT1",
+    "species": "ruber",
+    "strain": "YC-YT1"
+  },
+  {
+    "number": 20,
+    "label": "R._sp._P14",
+    "name": "Rhodococcus sp P14",
+    "species": "sp",
+    "strain": "P14"
+  },
+  {
+    "number": 21,
+    "label": "R._ruber_R1",
+    "name": "Rhodococcus ruber R1",
+    "species": "ruber",
+    "strain": "R1"
+  },
+  {
+    "number": 22,
+    "label": "R._sp._Q1",
+    "name": "Rhodococcus sp Q1",
+    "species": "sp",
+    "strain": "Q1"
+  },
+  {
+    "number": 23,
+    "label": "R._rhodochrous_ATCC_BAA870",
+    "name": "Rhodococcus rhodochrous ATCC BAA870",
+    "species": "rhodochrous",
+    "strain": "ATCC BAA870"
+  },
+  {
+    "number": 24,
+    "label": "R._pyridinivorans_5Ap",
+    "name": "Rhodococcus pyridinivorans 5Ap",
+    "species": "pyridinivorans",
+    "strain": "5Ap"
+  },
+  {
+    "number": 25,
+    "label": "R._pyridinivorans_B403",
+    "name": "Rhodococcus pyridinivorans B403",
+    "species": "pyridinivorans",
+    "strain": "B403"
+  },
+  {
+    "number": 26,
+    "label": "R._hoagii_WY",
+    "name": "Rhodococcus hoagii WY",
+    "species": "hoagii",
+    "strain": "WY"
+  },
+  {
+    "number": 27,
+    "label": "R._hoagii_P2117036",
+    "name": "Rhodococcus hoagii P2117036",
+    "species": "hoagii",
+    "strain": "P2117036"
+  },
+  {
+    "number": 28,
+    "label": "R._sp._Eu-32",
+    "name": "Rhodococcus sp Eu-32",
+    "species": "sp",
+    "strain": "Eu-32"
+  },
+  {
+    "number": 29,
+    "label": "R._sp._WAY2",
+    "name": "Rhodococcus sp WAY2",
+    "species": "sp",
+    "strain": "WAY2"
+  },
+  {
+    "number": 30,
+    "label": "R._sp._S2-17",
+    "name": "Rhodococcus sp S2-17",
+    "species": "sp",
+    "strain": "S2-17"
+  }
+]

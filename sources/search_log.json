@@ -1,0 +1,1044 @@
+{
+  "date": "2026-12-18",
+  "standalone_searches": [
+    {
+      "label": "R._rhodochrous_ATCC_17895",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"ATCC 17895\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"ATCC 17895\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"ATCC 17895\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"ATCC 17895\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._erythropolis_PR4",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"PR4\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"PR4\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"PR4\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "2313070"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"PR4\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "D84420.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "PR4"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1249,
+          "description": "Rhodococcus sp. 16S rRNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._erythropolis_FUR100",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"FUR100\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"FUR100\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"FUR100\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"FUR100\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._qingshengii_VT6",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"VT6\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"VT6\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"VT6\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"VT6\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._sp._BH4",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"BH4\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"BH4\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"BH4\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "343787560"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"BH4\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "JN378528.1",
+          "organism": "Rhodococcus qingshengii",
+          "strain": [
+            "PCSY-1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1153,
+          "description": "Rhodococcus qingshengii strain PCSY-1 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._qingshengii_VER34",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"VER34\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"VER34\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"VER34\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"VER34\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._qingshengii_VKM_Ac-2784D",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"VKM Ac-2784D\"[All Fields] OR \"VKM Ac-2784\"[All Fields] OR \"Ac-2784D\"[All Fields] OR \"Ac-2784\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND (\"VKM Ac-2784D\"[All Fields] OR \"Ac-2784D\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"VKM Ac-2784D\"[All Fields] OR \"VKM Ac-2784\"[All Fields] OR \"Ac-2784D\"[All Fields] OR \"Ac-2784\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND (\"VKM Ac-2784D\"[All Fields] OR \"Ac-2784D\"[All Fields]) AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._qingshengii_djl-6",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"djl-6\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "343203016"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"djl-6\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"djl-6\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 3,
+        "ids": [
+          "3130908130",
+          "343203016",
+          "68989434"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"djl-6\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "PX703090.1",
+          "organism": "Rhodococcus ruber",
+          "strain": [
+            "DJL-6"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1375,
+          "description": "Rhodococcus ruber strain DJL-6 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "NR_043535.1",
+          "organism": "Rhodococcus qingshengii JCM 15477",
+          "strain": [
+            "djl-6"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1484,
+          "description": "Rhodococcus qingshengii JCM 15477 strain djl-6 16S ribosomal RNA, partial sequence"
+        },
+        {
+          "accession": "DQ090961.1",
+          "organism": "Rhodococcus qingshengii JCM 15477",
+          "strain": [
+            "djl-6"
+          ],
+          "isolate": null,
+          "notes": [
+            "type strain of Rhodococcus qingshengii"
+          ],
+          "length": 1484,
+          "description": "Rhodococcus qingshengii strain djl-6 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._NCIMB_12038",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"NCIMB 12038\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"NCIMB 12038\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"NCIMB 12038\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "38122544"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"NCIMB 12038\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "AY426699.1",
+          "organism": "Rhodococcus sp. NCIMB 12038",
+          "strain": [
+            "NCIMB 12038"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1459,
+          "description": "Rhodococcus sp. NCIMB12038 16S ribosomal RNA, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._USK10",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"USK10\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"USK10\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"USK10\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"USK10\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._opacus_PD630",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"PD630\"[All Fields] OR \"PD 630\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"PD630\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"PD630\"[All Fields] OR \"PD 630\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"PD630\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._sp._WB9",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"WB9\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WB9\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"WB9\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "1698527128"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WB9\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "MN148635.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "WB9"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1378,
+          "description": "Rhodococcus sp. (in: high G+C Gram-positive bacteria) strain WB9 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._opacus_3D",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"3D\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"3D\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"3D\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 2,
+        "ids": [
+          "1330558258",
+          "1417721503"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"3D\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "MG802882.1",
+          "organism": "uncultured Rhodococcus sp.",
+          "strain": null,
+          "isolate": null,
+          "notes": null,
+          "length": 447,
+          "description": "Uncultured Rhodococcus sp. clone 3d_24283 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MH553083.1",
+          "organism": "Rhodococcus opacus",
+          "strain": [
+            "3D"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1374,
+          "description": "Rhodococcus opacus strain 3D 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._opacus_S8",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"S8\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"S8\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"S8\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 7,
+        "ids": [
+          "2428167481",
+          "1995032766",
+          "1940120241",
+          "1940120180",
+          "1487718152",
+          "1567019189",
+          "747174894"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"S8\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "OQ255319.1",
+          "organism": "Rhodococcus cerastii",
+          "strain": [
+            "S8-48"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1412,
+          "description": "Rhodococcus cerastii strain S8-48 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MW664292.1",
+          "organism": "Rhodococcus sovatensis",
+          "strain": [
+            "S8-40"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1371,
+          "description": "Rhodococcus sovatensis strain S8-40 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MW339015.1",
+          "organism": "Rhodococcus sovatensis",
+          "strain": [
+            "S8-40"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1371,
+          "description": "Rhodococcus sovatensis strain S8-40 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MW338954.1",
+          "organism": "Rhodococcus sovatensis",
+          "strain": [
+            "S8-40"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1371,
+          "description": "Rhodococcus sovatensis strain S8-40 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MK031930.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "S8"
+          ],
+          "isolate": [
+            "Soil"
+          ],
+          "notes": null,
+          "length": 1399,
+          "description": "Rhodococcus sp. (in: high G+C Gram-positive bacteria) strain S8 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MK484202.1",
+          "organism": "Rhodococcus coprophilus",
+          "strain": [
+            "1393_S8"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 836,
+          "description": "Rhodococcus coprophilus strain 1393_S8 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "KP091903.1",
+          "organism": "Rhodococcus sp. TPH-S8",
+          "strain": [
+            "TPH-S8"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1482,
+          "description": "Rhodococcus sp. TPH-S8 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._opacus_R7",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"R7\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"R7\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"R7\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "2703972001"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"R7\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "PP535707.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "R7_7"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1372,
+          "description": "Rhodococcus sp. (in: high G+C Gram-positive bacteria) strain R7_7 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._jostii_RHA1",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"RHA1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "645321460"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"RHA1\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"RHA1\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 4,
+        "ids": [
+          "1909391972",
+          "645321460",
+          "392283717",
+          "575439"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"RHA1\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "MW037124.1",
+          "organism": "Rhodococcus jostii RHA1",
+          "strain": [
+            "SKNI 20.9"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1095,
+          "description": "Rhodococcus jostii RHA1 strain SKNI 20.9 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "NR_118421.1",
+          "organism": "Rhodococcus jostii",
+          "strain": [
+            "IFO 16295"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1420,
+          "description": "Rhodococcus jostii strain IFO 16295 16S ribosomal RNA, partial sequence"
+        },
+        {
+          "accession": "JQ828847.1",
+          "organism": "Rhodococcus jostii",
+          "strain": [
+            "IFO 16295"
+          ],
+          "isolate": null,
+          "notes": [
+            "type strain of Rhodococcus jostii"
+          ],
+          "length": 1420,
+          "description": "Rhodococcus jostii strain IFO 16295 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "U16312.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "RHA1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 933,
+          "description": "Rhodococcus sp. RHA1 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._DK17",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"DK17\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"DK17\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"DK17\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 2,
+        "ids": [
+          "2837307329",
+          "18653437"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"DK17\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "PQ489412.1",
+          "organism": "Rhodococcus aromaticivorans",
+          "strain": [
+            "DK17"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1430,
+          "description": "Rhodococcus aromaticivorans strain DK17 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "AF468521.1",
+          "organism": "Rhodococcus aromaticivorans",
+          "strain": [
+            "DK17"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1419,
+          "description": "Rhodococcus sp. DK17 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._BCP1",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"BCP1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"BCP1\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"BCP1\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "62865828"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"BCP1\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "DQ001072.1",
+          "organism": "Rhodococcus sp. F",
+          "strain": [
+            "F"
+          ],
+          "isolate": null,
+          "notes": [
+            "able to grow on gaseous alkane; cometabolic degradation of chloroform"
+          ],
+          "length": 1518,
+          "description": "Rhodococcus sp. F 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._ruber_YC-YT1",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"YC-YT1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"YC-YT1\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"YC-YT1\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "1104687977"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"YC-YT1\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "KY228387.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "YC-YT1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1484,
+          "description": "Rhodococcus sp. (in: high G+C Gram-positive bacteria) 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._P14",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"P14\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"P14\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"P14\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "149389592"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"P14\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "EF634456.1",
+          "organism": "Rhodococcus sp. P14",
+          "strain": [
+            "P14"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1499,
+          "description": "Rhodococcus sp. P14 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._ruber_R1",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"R1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"R1\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"R1\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 12,
+        "ids": [
+          "2809216420",
+          "2294991569",
+          "2167557272",
+          "2167557257",
+          "1720313924",
+          "1093406028",
+          "807197231",
+          "592971050",
+          "296516840",
+          "295853619",
+          "291163271",
+          "166407634"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"R1\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "PQ373044.1",
+          "organism": "Rhodococcus gordoniae",
+          "strain": [
+            "R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1418,
+          "description": "Rhodococcus gordoniae strain R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "OP364101.1",
+          "organism": "Rhodococcus erythropolis",
+          "strain": [
+            "SMV504-R1_L19"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1235,
+          "description": "Rhodococcus erythropolis strain SMV504-R1_L19 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "OL906147.1",
+          "organism": "Rhodococcus cercidiphylli",
+          "strain": [
+            "S7-E2-R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1102,
+          "description": "Rhodococcus cercidiphylli strain S7-E2-R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "OL906141.1",
+          "organism": "Rhodococcus cercidiphylli",
+          "strain": [
+            "S5-E2-R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1233,
+          "description": "Rhodococcus cercidiphylli strain S5-E2-R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "MN270910.1",
+          "organism": "uncultured Rhodococcus sp.",
+          "strain": null,
+          "isolate": null,
+          "notes": null,
+          "length": 1351,
+          "description": "Uncultured Rhodococcus sp. clone R1_D54_S20_D05 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "KY052180.1",
+          "organism": "Rhodococcus sp. RS-R2",
+          "strain": [
+            "RS-R2"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1479,
+          "description": "Rhodococcus sp. RS-R2 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "KP259623.1",
+          "organism": "Rhodococcus (subgen. Prescottella) equi",
+          "strain": [
+            "PD-R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 400,
+          "description": "Rhodococcus equi strain PD-R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "AB915625.1",
+          "organism": "Rhodococcus gordoniae",
+          "strain": [
+            "W4937"
+          ],
+          "isolate": null,
+          "notes": [
+            "R1-3/G103; type strain of Rhodococcus gordoniae"
+          ],
+          "length": 947,
+          "description": "Rhodococcus gordoniae gene for 16S ribosomal RNA, partial sequence, strain: W4937"
+        },
+        {
+          "accession": "FN825678.1",
+          "organism": "Rhodococcus sp. R1",
+          "strain": [
+            "R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 792,
+          "description": "Rhodococcus sp. R1 partial 16S rRNA gene, strain R1"
+        },
+        {
+          "accession": "HM037906.1",
+          "organism": "Rhodococcus sp. WTZ-R1",
+          "strain": [
+            "WTZ-R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1438,
+          "description": "Rhodococcus sp. WTZ-R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "GU570564.1",
+          "organism": "Rhodococcus erythropolis",
+          "strain": [
+            "R1"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 466,
+          "description": "Rhodococcus erythropolis strain R1 16S ribosomal RNA gene, partial sequence"
+        },
+        {
+          "accession": "EU375011.1",
+          "organism": "uncultured Rhodococcus sp.",
+          "strain": null,
+          "isolate": [
+            "DGGE gel band R1"
+          ],
+          "notes": null,
+          "length": 509,
+          "description": "Uncultured Rhodococcus sp. isolate DGGE gel band R1 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._Q1",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"Q1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND (\"Quambalaria coyrecup\"[Organism] OR \"Q1\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"Q1\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND (\"Quambalaria coyrecup\"[Organism] OR \"Q1\"[All Fields]) AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._rhodochrous_ATCC_BAA870",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"ATCC BAA870\"[All Fields] OR \"ATCC BAA-870\"[All Fields] OR \"BAA-870\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"ATCC BAA870\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"ATCC BAA870\"[All Fields] OR \"ATCC BAA-870\"[All Fields] OR \"BAA-870\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"ATCC BAA870\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._pyridinivorans_5Ap",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"5Ap\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"5Ap\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"5Ap\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"5Ap\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._pyridinivorans_B403",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"B403\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"B403\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"B403\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"B403\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._hoagii_WY",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"WY\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WY\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"WY\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WY\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._hoagii_P2117036",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"P2117036\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"P2117036\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"P2117036\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"P2117036\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": []
+    },
+    {
+      "label": "R._sp._Eu-32",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"Eu-32\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"Eu-32\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"Eu-32\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "330857325"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"Eu-32\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "DQ386111.2",
+          "organism": "Rhodococcus sp. Eu-32",
+          "strain": [
+            "Eu-32"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1481,
+          "description": "Rhodococcus sp. Eu-32 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._WAY2",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"WAY2\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 0,
+        "ids": [],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WAY2\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"WAY2\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "1246431402"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"WAY2\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "MF996860.1",
+          "organism": "Rhodococcus sp. (in: high G+C Gram-positive bacteria)",
+          "strain": [
+            "WAY2"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1483,
+          "description": "Rhodococcus sp. (in: high G+C Gram-positive bacteria) strain WAY2 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    },
+    {
+      "label": "R._sp._S2-17",
+      "rrna_filter": {
+        "term": "Rhodococcus[Organism] AND (\"S2-17\"[All Fields]) AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])",
+        "count": 1,
+        "ids": [
+          "2363081782"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"S2-17\"[All Fields] AND biomol_rrna[PROP] AND (16S[Title] OR small subunit[Title])"
+      },
+      "broad_16S": {
+        "term": "Rhodococcus[Organism] AND (\"S2-17\"[All Fields]) AND (16S[Title] OR small subunit[Title])",
+        "count": 2,
+        "ids": [
+          "2363081782",
+          "1158987290"
+        ],
+        "translation": "(\"Rhodococcus\"[Organism] OR \"Gloeocapsa\"[Organism] OR \"Rhodococcus\"[Organism]) AND \"S2-17\"[All Fields] AND (16S[Title] OR small subunit[Title])"
+      },
+      "candidates": [
+        {
+          "accession": "NR_179137.1",
+          "organism": "Rhodococcus oxybenzonivorans",
+          "strain": [
+            "S2-17"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1451,
+          "description": "Rhodococcus oxybenzonivorans strain S2-17 16S ribosomal RNA, partial sequence"
+        },
+        {
+          "accession": "KY765341.1",
+          "organism": "Rhodococcus oxybenzonivorans",
+          "strain": [
+            "S2-17"
+          ],
+          "isolate": null,
+          "notes": null,
+          "length": 1451,
+          "description": "Rhodococcus oxybenzonivorans strain S2-17 16S ribosomal RNA gene, partial sequence"
+        }
+      ]
+    }
+  ],
+  "vkm_all_nucleotide": {
+    "term": "(\"Ac-2784D\"[All Fields] OR \"Ac-2784\"[All Fields] OR \"2784D\"[All Fields] OR \"VKM Ac 2784D\"[All Fields])",
+    "count": 2,
+    "ids": [
+      "2020380058",
+      "1935600385"
+    ],
+    "translation": "\"Ac-2784D\"[All Fields] OR \"2784D\"[All Fields] OR \"VKM Ac 2784D\"[All Fields]"
+  }
+}

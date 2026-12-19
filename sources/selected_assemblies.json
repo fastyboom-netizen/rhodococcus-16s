@@ -1,0 +1,3119 @@
+[
+  {
+    "label": "R._rhodochrous_ATCC_17895",
+    "assembly": {
+      "uid": "64931",
+      "rsuid": "1077908",
+      "gbuid": "786278",
+      "assemblyaccession": "GCF_000469645.1",
+      "lastmajorreleaseaccession": "GCF_000469645.1",
+      "latestaccession": "",
+      "chainid": "469645",
+      "assemblyname": "ASM46964v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1833",
+      "organism": "Rhodococcus erythropolis (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1833",
+      "speciesname": "Rhodococcus erythropolis",
+      "assemblytype": "haploid",
+      "assemblystatus": "Contig",
+      "assemblystatussort": 6,
+      "wgs": "ASJJ01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA201088",
+          "bioprojectid": 201088
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN02469312",
+      "biosampleid": "2469312",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "culture-collection",
+            "sub_value": "ATCC:17895"
+          },
+          {
+            "sub_type": "strain",
+            "sub_value": "ATCC 17895"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "50",
+      "partialgenomerepresentation": "false",
+      "primary": "1077898",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2013/09/23 00:00",
+      "asmreleasedate_refseq": "2014/05/23 00:00",
+      "seqreleasedate": "2013/09/23 00:00",
+      "asmupdatedate": "2026/09/10 00:00",
+      "submissiondate": "2013/09/23 00:00",
+      "lastupdatedate": "2026/09/10 00:00",
+      "submitterorganization": "Delft University of Technology, Department of Biotechnology, Biocatalysis and Organic Chemistry, Julianalaan 136, 2628 BL Delft, the Netherlands",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_000469645.1",
+        "refseq": "GCF_000469645.1",
+        "similarity": "identical"
+      },
+      "contign50": 126685,
+      "scaffoldn50": 126685,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/469/645/GCA_000469645.1_ASM46964v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1/GCF_000469645.1_ASM46964v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1/GCF_000469645.1_ASM46964v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C6X908E9998733140004696459898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">423</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">16</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">126685</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">423</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">423</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">16</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">126685</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">6867235</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">6867235</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1/GCF_000469645.1_ASM46964v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/469/645/GCA_000469645.1_ASM46964v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/469/645/GCF_000469645.1_ASM46964v1/GCF_000469645.1_ASM46964v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>1</assembly-level> <assembly-status>Contig</assembly-status> <representative-status>na</representative-status> <submitter-organization>Delft University of Technology, Department of Biotechnology, Biocatalysis and Organic Chemistry, Julianalaan 136, 2628 BL Delft, the Netherlands</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._erythropolis_PR4",
+    "assembly": {
+      "uid": "31608",
+      "rsuid": "31608",
+      "gbuid": "10908",
+      "assemblyaccession": "GCF_000010105.1",
+      "lastmajorreleaseaccession": "GCF_000010105.1",
+      "latestaccession": "",
+      "chainid": "10105",
+      "assemblyname": "ASM1010v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "234621",
+      "organism": "Rhodococcus erythropolis PR4 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1833",
+      "speciesname": "Rhodococcus erythropolis",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJDA20395",
+          "bioprojectid": 20395
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [],
+      "rs_projects": [],
+      "biosampleaccn": "SAMD00060932",
+      "biosampleid": "5831735",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "PR4"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "",
+      "partialgenomerepresentation": "false",
+      "primary": "31598",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2010/05/12 00:00",
+      "asmreleasedate_refseq": "2010/05/13 00:00",
+      "seqreleasedate": "2009/04/02 00:00",
+      "asmupdatedate": "2026/04/03 00:00",
+      "submissiondate": "2009/04/02 00:00",
+      "lastupdatedate": "2026/04/03 00:00",
+      "submitterorganization": "NITE",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_000010105.1",
+        "refseq": "GCF_000010105.1",
+        "similarity": "identical"
+      },
+      "contign50": 6516310,
+      "scaffoldn50": 6516310,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/010/105/GCA_000010105.1_ASM1010v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1/GCF_000010105.1_ASM1010v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1/GCF_000010105.1_ASM1010v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1X90B99934836890000101059898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6516310</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6516310</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">6895538</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">6895538</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1/GCF_000010105.1_ASM1010v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/010/105/GCA_000010105.1_ASM1010v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/010/105/GCF_000010105.1_ASM1010v1/GCF_000010105.1_ASM1010v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>NITE</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._erythropolis_FUR100",
+    "assembly": {
+      "uid": "8815241",
+      "rsuid": "23951088",
+      "gbuid": "23862678",
+      "assemblyaccession": "GCF_016019085.1",
+      "lastmajorreleaseaccession": "GCF_016019085.1",
+      "latestaccession": "",
+      "chainid": "16019085",
+      "assemblyname": "ASM1601908v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1833",
+      "organism": "Rhodococcus erythropolis (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1833",
+      "speciesname": "Rhodococcus erythropolis",
+      "assemblytype": "haploid",
+      "assemblystatus": "Scaffold",
+      "assemblystatussort": 6,
+      "wgs": "JAECSB01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA680546",
+          "bioprojectid": 680546
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN16882220",
+      "biosampleid": "16882220",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "FUR100"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "215",
+      "partialgenomerepresentation": "false",
+      "primary": "23951078",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/12/14 00:00",
+      "asmreleasedate_refseq": "2020/12/15 00:00",
+      "seqreleasedate": "2020/12/14 00:00",
+      "asmupdatedate": "2026/10/16 00:00",
+      "submissiondate": "2020/12/14 00:00",
+      "lastupdatedate": "2026/10/16 00:00",
+      "submitterorganization": "University of Stuttgart",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_016019085.1",
+        "refseq": "GCF_016019085.1",
+        "similarity": "identical"
+      },
+      "contign50": 145273,
+      "scaffoldn50": 160657,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/019/085/GCA_016019085.1_ASM1601908v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1/GCF_016019085.1_ASM1601908v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1/GCF_016019085.1_ASM1601908v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C6X908E9998547260160190859898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">115</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">16</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">145273</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">105</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">105</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">14</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">160657</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">7667056</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">7666431</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1/GCF_016019085.1_ASM1601908v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/019/085/GCA_016019085.1_ASM1601908v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/019/085/GCF_016019085.1_ASM1601908v1/GCF_016019085.1_ASM1601908v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>8</assembly-level> <assembly-status>Scaffold</assembly-status> <representative-status>na</representative-status> <submitter-organization>University of Stuttgart</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._qingshengii_VT6",
+    "assembly": {
+      "uid": "11605601",
+      "rsuid": "30578208",
+      "gbuid": "30565118",
+      "assemblyaccession": "GCF_021165975.1",
+      "lastmajorreleaseaccession": "GCF_021165975.1",
+      "latestaccession": "",
+      "chainid": "21165975",
+      "assemblyname": "ASM2116597v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "334542",
+      "organism": "Rhodococcus qingshengii (high G+C Gram-positive bacteria)",
+      "speciestaxid": "334542",
+      "speciesname": "Rhodococcus qingshengii",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA784759",
+          "bioprojectid": 784759
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN23500510",
+      "biosampleid": "23500510",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "VT6"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "321",
+      "partialgenomerepresentation": "false",
+      "primary": "30578198",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2021/12/12 00:00",
+      "asmreleasedate_refseq": "2021/12/13 00:00",
+      "seqreleasedate": "2021/12/12 00:00",
+      "asmupdatedate": "2021/12/13 00:00",
+      "submissiondate": "2021/12/12 00:00",
+      "lastupdatedate": "2021/12/13 00:00",
+      "submitterorganization": "IBPM RAS",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_021165975.1",
+        "refseq": "GCF_021165975.1",
+        "similarity": "identical"
+      },
+      "contign50": 6457868,
+      "scaffoldn50": 6457868,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/165/975/GCA_021165975.1_ASM2116597v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1/GCF_021165975.1_ASM2116597v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1/GCF_021165975.1_ASM2116597v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1X978E9935421310211659759898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6457868</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6457868</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">7381754</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">7381754</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1/GCF_021165975.1_ASM2116597v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/021/165/975/GCA_021165975.1_ASM2116597v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/021/165/975/GCF_021165975.1_ASM2116597v1/GCF_021165975.1_ASM2116597v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>IBPM RAS</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._BH4",
+    "assembly": {
+      "uid": "1062041",
+      "rsuid": "4346588",
+      "gbuid": "4341188",
+      "assemblyaccession": "GCF_002079265.1",
+      "lastmajorreleaseaccession": "GCF_002079265.1",
+      "latestaccession": "",
+      "chainid": "2079265",
+      "assemblyname": "ASM207926v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1807790",
+      "organism": "Rhodococcus sp. BH4 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1807790",
+      "speciesname": "Rhodococcus sp. BH4",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA313101",
+          "bioprojectid": 313101
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN04538165",
+      "biosampleid": "4538165",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "BH4"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "120.8",
+      "partialgenomerepresentation": "false",
+      "primary": "4346578",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2017/04/05 00:00",
+      "asmreleasedate_refseq": "2017/04/08 00:00",
+      "seqreleasedate": "2017/04/05 00:00",
+      "asmupdatedate": "2017/04/08 00:00",
+      "submissiondate": "2017/04/05 00:00",
+      "lastupdatedate": "2017/04/08 00:00",
+      "submitterorganization": "KRIBB",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_002079265.1",
+        "refseq": "GCF_002079265.1",
+        "similarity": "identical"
+      },
+      "contign50": 6314891,
+      "scaffoldn50": 6314891,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/079/265/GCA_002079265.1_ASM207926v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1/GCF_002079265.1_ASM207926v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1/GCF_002079265.1_ASM207926v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XFFFF9936851080020792659898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6314891</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6314891</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">7019149</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">7019149</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1/GCF_002079265.1_ASM207926v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/079/265/GCA_002079265.1_ASM207926v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/079/265/GCF_002079265.1_ASM207926v1/GCF_002079265.1_ASM207926v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>KRIBB</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._qingshengii_VER34",
+    "assembly": {
+      "uid": "11253401",
+      "rsuid": "30314238",
+      "gbuid": "29667888",
+      "assemblyaccession": "GCF_020535445.1",
+      "lastmajorreleaseaccession": "GCF_020535445.1",
+      "latestaccession": "",
+      "chainid": "20535445",
+      "assemblyname": "ASM2053544v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "334542",
+      "organism": "Rhodococcus qingshengii (high G+C Gram-positive bacteria)",
+      "speciestaxid": "334542",
+      "speciesname": "Rhodococcus qingshengii",
+      "assemblytype": "haploid",
+      "assemblystatus": "Chromosome",
+      "assemblystatussort": 2,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA768104",
+          "bioprojectid": 768104
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN22014169",
+      "biosampleid": "22014169",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "VER34"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "506",
+      "partialgenomerepresentation": "false",
+      "primary": "30314228",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2021/10/20 00:00",
+      "asmreleasedate_refseq": "2021/11/27 00:00",
+      "seqreleasedate": "2021/10/20 00:00",
+      "asmupdatedate": "2021/11/27 00:00",
+      "submissiondate": "2021/10/20 00:00",
+      "lastupdatedate": "2021/11/27 00:00",
+      "submitterorganization": "P.G. Demidov Yaroslavl State University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "reference-guided",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_020535445.1",
+        "refseq": "GCF_020535445.1",
+        "similarity": "identical"
+      },
+      "contign50": 400672,
+      "scaffoldn50": 6286261,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/535/445/GCA_020535445.1_ASM2053544v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1/GCF_020535445.1_ASM2053544v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1/GCF_020535445.1_ASM2053544v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C2X978E9995993270205354459898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">31</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">400672</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6286261</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">6286261</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">6261572</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1/GCF_020535445.1_ASM2053544v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/535/445/GCA_020535445.1_ASM2053544v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/535/445/GCF_020535445.1_ASM2053544v1/GCF_020535445.1_ASM2053544v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>4</assembly-level> <assembly-status>Chromosome</assembly-status> <representative-status>na</representative-status> <submitter-organization>P.G. Demidov Yaroslavl State University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._qingshengii_VKM_Ac-2784D",
+    "assembly": {
+      "uid": "8647591",
+      "rsuid": "25907128",
+      "gbuid": "23431238",
+      "assemblyaccession": "GCF_015678935.1",
+      "lastmajorreleaseaccession": "GCF_015678935.1",
+      "latestaccession": "",
+      "chainid": "15678935",
+      "assemblyname": "ASM1567893v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "334542",
+      "organism": "Rhodococcus qingshengii (high G+C Gram-positive bacteria)",
+      "speciestaxid": "334542",
+      "speciesname": "Rhodococcus qingshengii",
+      "assemblytype": "haploid",
+      "assemblystatus": "Chromosome",
+      "assemblystatussort": 2,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA673759",
+          "bioprojectid": 673759
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN16622803",
+      "biosampleid": "16622803",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "VKM Ac-2784D"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "360",
+      "partialgenomerepresentation": "false",
+      "primary": "25907118",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/11/24 00:00",
+      "asmreleasedate_refseq": "2021/03/31 00:00",
+      "seqreleasedate": "2020/11/24 00:00",
+      "asmupdatedate": "2021/03/31 00:00",
+      "submissiondate": "2020/11/24 00:00",
+      "lastupdatedate": "2021/03/31 00:00",
+      "submitterorganization": "Limnological Institute Siberian Branch of the Russian Academy of Sciences",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_015678935.1",
+        "refseq": "GCF_015678935.1",
+        "similarity": "identical"
+      },
+      "contign50": 675127,
+      "scaffoldn50": 6251765,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/678/935/GCA_015678935.1_ASM1567893v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1/GCF_015678935.1_ASM1567893v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1/GCF_015678935.1_ASM1567893v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C2X978E9993248720156789359898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">16</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">675127</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6251765</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">6251765</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">6231923</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1/GCF_015678935.1_ASM1567893v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/678/935/GCA_015678935.1_ASM1567893v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/678/935/GCF_015678935.1_ASM1567893v1/GCF_015678935.1_ASM1567893v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>4</assembly-level> <assembly-status>Chromosome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Limnological Institute Siberian Branch of the Russian Academy of Sciences</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._qingshengii_djl-6",
+    "assembly": {
+      "uid": "12644261",
+      "rsuid": "33206798",
+      "gbuid": "33084208",
+      "assemblyaccession": "GCF_023221595.1",
+      "lastmajorreleaseaccession": "GCF_023221595.1",
+      "latestaccession": "",
+      "chainid": "23221595",
+      "assemblyname": "ASM2322159v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1303681",
+      "organism": "Rhodococcus qingshengii JCM 15477 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "334542",
+      "speciesname": "Rhodococcus qingshengii",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA831584",
+          "bioprojectid": 831584
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN27755118",
+      "biosampleid": "27755118",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "djl-6"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "733",
+      "partialgenomerepresentation": "false",
+      "primary": "33206788",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2022/05/03 00:00",
+      "asmreleasedate_refseq": "2022/05/10 00:00",
+      "seqreleasedate": "2022/05/03 00:00",
+      "asmupdatedate": "2022/05/10 00:00",
+      "submissiondate": "2022/05/03 00:00",
+      "lastupdatedate": "2022/05/10 00:00",
+      "submitterorganization": "Nanjing Agricultural University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "from-type",
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "assembly from type material",
+      "synonym": {
+        "genbank": "GCA_023221595.1",
+        "refseq": "GCF_023221595.1",
+        "similarity": "identical"
+      },
+      "contign50": 6405102,
+      "scaffoldn50": 6405102,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/221/595/GCA_023221595.1_ASM2322159v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1/GCF_023221595.1_ASM2322159v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1/GCF_023221595.1_ASM2322159v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1T97FF9935948970232215959898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6405102</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6405102</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">7513265</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">7513265</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1/GCF_023221595.1_ASM2322159v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/023/221/595/GCA_023221595.1_ASM2322159v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/023/221/595/GCF_023221595.1_ASM2322159v1/GCF_023221595.1_ASM2322159v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Nanjing Agricultural University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._NCIMB_12038",
+    "assembly": {
+      "uid": "1117311",
+      "rsuid": "4549628",
+      "gbuid": "4547498",
+      "assemblyaccession": "GCF_002165735.1",
+      "lastmajorreleaseaccession": "GCF_002165735.1",
+      "latestaccession": "",
+      "chainid": "2165735",
+      "assemblyname": "ASM216573v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "933800",
+      "organism": "Rhodococcus sp. NCIMB 12038 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "933800",
+      "speciesname": "Rhodococcus sp. NCIMB 12038",
+      "assemblytype": "haploid",
+      "assemblystatus": "Contig",
+      "assemblystatussort": 6,
+      "wgs": "NHML01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA386481",
+          "bioprojectid": 386481
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN06957463",
+      "biosampleid": "6957463",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "culture-collection",
+            "sub_value": "NCIMB:12038"
+          },
+          {
+            "sub_type": "strain",
+            "sub_value": "NCIMB 12038"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "40",
+      "partialgenomerepresentation": "false",
+      "primary": "4549618",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2017/06/02 00:00",
+      "asmreleasedate_refseq": "2017/06/05 00:00",
+      "seqreleasedate": "2017/06/02 00:00",
+      "asmupdatedate": "2026/09/23 00:00",
+      "submissiondate": "2017/06/02 00:00",
+      "lastupdatedate": "2026/09/23 00:00",
+      "submitterorganization": "Queens University Belfast",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_002165735.1",
+        "refseq": "GCF_002165735.1",
+        "similarity": "identical"
+      },
+      "contign50": 271264,
+      "scaffoldn50": 271264,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/165/735/GCA_002165735.1_ASM216573v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1/GCF_002165735.1_ASM216573v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1/GCF_002165735.1_ASM216573v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C6XFFFF9997287350021657359898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">109</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">13</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">271264</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">109</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">109</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">13</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">271264</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">9266480</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">9266480</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1/GCF_002165735.1_ASM216573v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/165/735/GCA_002165735.1_ASM216573v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/165/735/GCF_002165735.1_ASM216573v1/GCF_002165735.1_ASM216573v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>1</assembly-level> <assembly-status>Contig</assembly-status> <representative-status>na</representative-status> <submitter-organization>Queens University Belfast</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._USK10",
+    "assembly": {
+      "uid": "10588321",
+      "rsuid": "28119248",
+      "gbuid": "28079188",
+      "assemblyaccession": "GCF_019378875.1",
+      "lastmajorreleaseaccession": "GCF_019378875.1",
+      "latestaccession": "",
+      "chainid": "19378875",
+      "assemblyname": "ASM1937887v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "2789739",
+      "organism": "Rhodococcus sp. USK10 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "2789739",
+      "speciesname": "Rhodococcus sp. USK10",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA679163",
+          "bioprojectid": 679163
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN16789174",
+      "biosampleid": "16789174",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "USK10"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "84",
+      "partialgenomerepresentation": "false",
+      "primary": "28119238",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2021/07/28 00:00",
+      "asmreleasedate_refseq": "2021/07/30 00:00",
+      "seqreleasedate": "2021/07/28 00:00",
+      "asmupdatedate": "2021/07/30 00:00",
+      "submissiondate": "2021/07/28 00:00",
+      "lastupdatedate": "2021/07/30 00:00",
+      "submitterorganization": "Aarhus University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_019378875.1",
+        "refseq": "GCF_019378875.1",
+        "similarity": "identical"
+      },
+      "contign50": 8396788,
+      "scaffoldn50": 8396788,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/378/875/GCA_019378875.1_ASM1937887v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1/GCF_019378875.1_ASM1937887v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1/GCF_019378875.1_ASM1937887v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XFFFF9916032110193788759898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">8396788</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">8396788</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">9870030</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">9870030</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1/GCF_019378875.1_ASM1937887v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/019/378/875/GCA_019378875.1_ASM1937887v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/019/378/875/GCF_019378875.1_ASM1937887v1/GCF_019378875.1_ASM1937887v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Aarhus University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._opacus_PD630",
+    "assembly": {
+      "uid": "30959041",
+      "rsuid": "80433798",
+      "gbuid": "80397158",
+      "assemblyaccession": "GCF_020542785.2",
+      "lastmajorreleaseaccession": "GCF_020542785.2",
+      "latestaccession": "",
+      "chainid": "20542785",
+      "assemblyname": "ASM2054278v2",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "543736",
+      "organism": "Rhodococcus opacus PD630 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "37919",
+      "speciesname": "Rhodococcus opacus",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA752705",
+          "bioprojectid": 752705
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN20605963",
+      "biosampleid": "20605963",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "PD630"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "438.9",
+      "partialgenomerepresentation": "false",
+      "primary": "80433788",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2026/01/05 00:00",
+      "asmreleasedate_refseq": "2026/01/06 00:00",
+      "seqreleasedate": "2025/06/06 00:00",
+      "asmupdatedate": "2026/01/06 00:00",
+      "submissiondate": "2025/06/06 00:00",
+      "lastupdatedate": "2026/01/06 00:00",
+      "submitterorganization": "University of Bologna",
+      "refseq_category": "reference genome",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "reference",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_020542785.2",
+        "refseq": "GCF_020542785.2",
+        "similarity": "identical"
+      },
+      "contign50": 8374416,
+      "scaffoldn50": 8374416,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/542/785/GCA_020542785.2_ASM2054278v2",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2/GCF_020542785.2_ASM2054278v2_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2/GCF_020542785.2_ASM2054278v2_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "1C1XA8B59916255830205427859797",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">8374416</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">8374416</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">9166292</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">9166292</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2/GCF_020542785.2_ASM2054278v2_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/020/542/785/GCA_020542785.2_ASM2054278v2</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/020/542/785/GCF_020542785.2_ASM2054278v2/GCF_020542785.2_ASM2054278v2_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>reference genome</representative-status> <submitter-organization>University of Bologna</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._WB9",
+    "assembly": {
+      "uid": "4113221",
+      "rsuid": "12993768",
+      "gbuid": "12685948",
+      "assemblyaccession": "GCF_007558985.1",
+      "lastmajorreleaseaccession": "GCF_007558985.1",
+      "latestaccession": "",
+      "chainid": "7558985",
+      "assemblyname": "ASM755898v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "2594007",
+      "organism": "Rhodococcus sp. WB9 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "2594007",
+      "speciesname": "Rhodococcus sp. WB9",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA553321",
+          "bioprojectid": 553321
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN12234611",
+      "biosampleid": "12234611",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "WB9"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "151.29",
+      "partialgenomerepresentation": "false",
+      "primary": "12993758",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2019/07/28 00:00",
+      "asmreleasedate_refseq": "2019/08/03 00:00",
+      "seqreleasedate": "2019/07/28 00:00",
+      "asmupdatedate": "2019/08/03 00:00",
+      "submissiondate": "2019/07/28 00:00",
+      "lastupdatedate": "2019/08/03 00:00",
+      "submitterorganization": "Zhejiang University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_007558985.1",
+        "refseq": "GCF_007558985.1",
+        "similarity": "identical"
+      },
+      "contign50": 7704423,
+      "scaffoldn50": 7704423,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/558/985/GCA_007558985.1_ASM755898v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1/GCF_007558985.1_ASM755898v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1/GCF_007558985.1_ASM755898v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XFFFF9922955760075589859898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">7704423</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">7704423</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">7704423</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">7704423</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1/GCF_007558985.1_ASM755898v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/558/985/GCA_007558985.1_ASM755898v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/558/985/GCF_007558985.1_ASM755898v1/GCF_007558985.1_ASM755898v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Zhejiang University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._opacus_3D",
+    "assembly": {
+      "uid": "17662111",
+      "rsuid": "",
+      "gbuid": "45256898",
+      "assemblyaccession": "GCA_012971805.2",
+      "lastmajorreleaseaccession": "GCA_012971805.2",
+      "latestaccession": "",
+      "chainid": "12971805",
+      "assemblyname": "ASM1297180v2",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "37919",
+      "organism": "Rhodococcus opacus (high G+C Gram-positive bacteria)",
+      "speciestaxid": "37919",
+      "speciesname": "Rhodococcus opacus",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA627471",
+          "bioprojectid": 627471
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN14671279",
+      "biosampleid": "14671279",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "3D"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "15",
+      "partialgenomerepresentation": "false",
+      "primary": "45256888",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2023/07/19 00:00",
+      "asmreleasedate_refseq": "1/01/01 00:00",
+      "seqreleasedate": "2023/07/19 00:00",
+      "asmupdatedate": "2023/07/19 00:00",
+      "submissiondate": "2023/07/19 00:00",
+      "lastupdatedate": "2023/07/19 00:00",
+      "submitterorganization": "IBPM RAS",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [
+        "many frameshifted proteins"
+      ],
+      "propertylist": [
+        "excluded-from-refseq",
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_012971805.2",
+        "refseq": "",
+        "similarity": ""
+      },
+      "contign50": 7901160,
+      "scaffoldn50": 7901160,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2",
+      "ftppath_refseq": "",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2/GCA_012971805.2_ASM1297180v2_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2/GCA_012971805.2_ASM1297180v2_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "9C1XA8A69920988390129718059700",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">7901160</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">7901160</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">10275967</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">10275967</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2/GCA_012971805.2_ASM1297180v2_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/012/971/805/GCA_012971805.2_ASM1297180v2/GCA_012971805.2_ASM1297180v2_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>IBPM RAS</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._opacus_S8",
+    "assembly": {
+      "uid": "12355461",
+      "rsuid": "32436968",
+      "gbuid": "32376718",
+      "assemblyaccession": "GCF_022655485.1",
+      "lastmajorreleaseaccession": "GCF_022655485.1",
+      "latestaccession": "",
+      "chainid": "22655485",
+      "assemblyname": "ASM2265548v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "37919",
+      "organism": "Rhodococcus opacus (high G+C Gram-positive bacteria)",
+      "speciestaxid": "37919",
+      "speciesname": "Rhodococcus opacus",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA815953",
+          "bioprojectid": 815953
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN26652345",
+      "biosampleid": "26652345",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "S8"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "172",
+      "partialgenomerepresentation": "false",
+      "primary": "32436958",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2022/03/21 00:00",
+      "asmreleasedate_refseq": "2022/03/25 00:00",
+      "seqreleasedate": "2022/03/21 00:00",
+      "asmupdatedate": "2022/03/25 00:00",
+      "submissiondate": "2022/03/21 00:00",
+      "lastupdatedate": "2022/03/25 00:00",
+      "submitterorganization": "IBPM RAS",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_022655485.1",
+        "refseq": "GCF_022655485.1",
+        "similarity": "identical"
+      },
+      "contign50": 7749377,
+      "scaffoldn50": 7749377,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/655/485/GCA_022655485.1_ASM2265548v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1/GCF_022655485.1_ASM2265548v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1/GCF_022655485.1_ASM2265548v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA8A69922506220226554859898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">7749377</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">7749377</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">8778379</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">8778379</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1/GCF_022655485.1_ASM2265548v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/655/485/GCA_022655485.1_ASM2265548v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/655/485/GCF_022655485.1_ASM2265548v1/GCF_022655485.1_ASM2265548v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>IBPM RAS</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._opacus_R7",
+    "assembly": {
+      "uid": "201611",
+      "rsuid": "8340628",
+      "gbuid": "1181888",
+      "assemblyaccession": "GCF_000736435.1",
+      "lastmajorreleaseaccession": "GCF_000736435.1",
+      "latestaccession": "",
+      "chainid": "736435",
+      "assemblyname": "ASM73643v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "37919",
+      "organism": "Rhodococcus opacus (high G+C Gram-positive bacteria)",
+      "speciestaxid": "37919",
+      "speciesname": "Rhodococcus opacus",
+      "assemblytype": "haploid",
+      "assemblystatus": "Chromosome",
+      "assemblystatussort": 2,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA246296",
+          "bioprojectid": 246296
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN02769606",
+      "biosampleid": "2769606",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "culture-collection",
+            "sub_value": "CIP:107348"
+          },
+          {
+            "sub_type": "strain",
+            "sub_value": "R7"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "17",
+      "partialgenomerepresentation": "false",
+      "primary": "8340618",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2014/07/30 00:00",
+      "asmreleasedate_refseq": "2019/01/23 00:00",
+      "seqreleasedate": "2014/07/30 00:00",
+      "asmupdatedate": "2019/01/31 00:00",
+      "submissiondate": "2014/07/30 00:00",
+      "lastupdatedate": "2019/01/31 00:00",
+      "submitterorganization": "Consiglio Nazionale delle Ricerche",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_000736435.1",
+        "refseq": "GCF_000736435.1",
+        "similarity": "identical"
+      },
+      "contign50": 453891,
+      "scaffoldn50": 8466345,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/736/435/GCA_000736435.1_ASM73643v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1/GCF_000736435.1_ASM73643v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1/GCF_000736435.1_ASM73643v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C2XA8A69995461080007364359898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">40</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">7</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">453891</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">8466345</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">10118052</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">10090122</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1/GCF_000736435.1_ASM73643v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/736/435/GCA_000736435.1_ASM73643v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/736/435/GCF_000736435.1_ASM73643v1/GCF_000736435.1_ASM73643v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>4</assembly-level> <assembly-status>Chromosome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Consiglio Nazionale delle Ricerche</submitter-organization> <taxonomy-check-status>Inconclusive</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._jostii_RHA1",
+    "assembly": {
+      "uid": "35668",
+      "rsuid": "35668",
+      "gbuid": "15368",
+      "assemblyaccession": "GCF_000014565.1",
+      "lastmajorreleaseaccession": "GCF_000014565.1",
+      "latestaccession": "",
+      "chainid": "14565",
+      "assemblyname": "ASM1456v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "101510",
+      "organism": "Rhodococcus jostii RHA1 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "132919",
+      "speciesname": "Rhodococcus jostii",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA13693",
+          "bioprojectid": 13693
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN02604146",
+      "biosampleid": "2604146",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "RHA1"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "",
+      "partialgenomerepresentation": "false",
+      "primary": "35658",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2010/05/12 00:00",
+      "asmreleasedate_refseq": "2010/05/13 00:00",
+      "seqreleasedate": "2006/07/28 00:00",
+      "asmupdatedate": "2026/10/13 00:00",
+      "submissiondate": "2006/07/28 00:00",
+      "lastupdatedate": "2026/10/13 00:00",
+      "submitterorganization": "University of British Columbia",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_000014565.1",
+        "refseq": "GCF_000014565.1",
+        "similarity": "identical"
+      },
+      "contign50": 7804765,
+      "scaffoldn50": 7804765,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/014/565/GCA_000014565.1_ASM1456v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1/GCF_000014565.1_ASM1456v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1/GCF_000014565.1_ASM1456v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XB6B09921952340000145659898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">7804765</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">7804765</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">9702737</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">9702737</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1/GCF_000014565.1_ASM1456v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/014/565/GCA_000014565.1_ASM1456v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/014/565/GCF_000014565.1_ASM1456v1/GCF_000014565.1_ASM1456v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>University of British Columbia</submitter-organization> <taxonomy-check-status>Failed</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._DK17",
+    "assembly": {
+      "uid": "68278788",
+      "rsuid": "68374278",
+      "gbuid": "68278788",
+      "assemblyaccession": "GCF_038447505.2",
+      "lastmajorreleaseaccession": "GCF_038447505.2",
+      "latestaccession": "",
+      "chainid": "38447505",
+      "assemblyname": "DK17",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "186196",
+      "organism": "Rhodococcus aromaticivorans (high G+C Gram-positive bacteria)",
+      "speciestaxid": "186196",
+      "speciesname": "Rhodococcus aromaticivorans",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA514400",
+          "bioprojectid": 514400
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN33169483",
+      "biosampleid": "33169483",
+      "biosource": {
+        "infraspecieslist": [],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "243",
+      "partialgenomerepresentation": "false",
+      "primary": "68374288",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2025/01/15 00:00",
+      "asmreleasedate_refseq": "2025/01/16 00:00",
+      "seqreleasedate": "2025/01/16 00:00",
+      "asmupdatedate": "2026/06/29 00:00",
+      "submissiondate": "2025/01/16 00:00",
+      "lastupdatedate": "2026/06/29 00:00",
+      "submitterorganization": "Korea Polar Research Institute",
+      "refseq_category": "reference genome",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "from-type",
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "reference",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "assembly from type material",
+      "synonym": {
+        "genbank": "GCA_038447505.2",
+        "refseq": "GCF_038447505.2",
+        "similarity": "identical"
+      },
+      "contign50": 7909450,
+      "scaffoldn50": 7909450,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/038/447/505/GCA_038447505.2_DK17",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17/GCF_038447505.2_DK17_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17/GCF_038447505.2_DK17_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "1C1TFFFF9920905490384475059797",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">7909450</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">6</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">7909450</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">9527724</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">9527724</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17/GCF_038447505.2_DK17_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/038/447/505/GCA_038447505.2_DK17</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/038/447/505/GCF_038447505.2_DK17/GCF_038447505.2_DK17_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>reference genome</representative-status> <submitter-organization>Korea Polar Research Institute</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": "BioSample SAMN33169483 strain=DK17"
+  },
+  {
+    "label": "R._sp._BCP1",
+    "assembly": {
+      "uid": "65951",
+      "rsuid": "1143018",
+      "gbuid": "789458",
+      "assemblyaccession": "GCF_000470885.1",
+      "lastmajorreleaseaccession": "GCF_000470885.1",
+      "latestaccession": "",
+      "chainid": "470885",
+      "assemblyname": "RhoBCP1_1.0",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "191292",
+      "organism": "Rhodococcus aetherivorans (high G+C Gram-positive bacteria)",
+      "speciestaxid": "191292",
+      "speciesname": "Rhodococcus aetherivorans",
+      "assemblytype": "haploid",
+      "assemblystatus": "Chromosome",
+      "assemblystatussort": 3,
+      "wgs": "AVAE01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA213668",
+          "bioprojectid": 213668
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN02470652",
+      "biosampleid": "2470652",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "BCP1"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "65",
+      "partialgenomerepresentation": "false",
+      "primary": "1143008",
+      "assemblydescription": "Rhodococcus sp. BCP1_1.0",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2013/09/27 00:00",
+      "asmreleasedate_refseq": "2014/06/19 00:00",
+      "seqreleasedate": "2013/09/26 00:00",
+      "asmupdatedate": "2026/09/10 00:00",
+      "submissiondate": "2013/09/26 00:00",
+      "lastupdatedate": "2026/09/10 00:00",
+      "submitterorganization": "Consiglio Nazionale delle Ricerche",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_000470885.1",
+        "refseq": "GCF_000470885.1",
+        "similarity": "identical"
+      },
+      "contign50": 389028,
+      "scaffoldn50": 6008321,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/470/885/GCA_000470885.1_RhoBCP1_1.0",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0/GCF_000470885.1_RhoBCP1_1.0_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0/GCF_000470885.1_RhoBCP1_1.0_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C3XB7AD9996109710004708859898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">30</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">5</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">389028</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6008321</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">6231823</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">6212057</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0/GCF_000470885.1_RhoBCP1_1.0_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/470/885/GCA_000470885.1_RhoBCP1_1.0</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/000/470/885/GCF_000470885.1_RhoBCP1_1.0/GCF_000470885.1_RhoBCP1_1.0_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>3</assembly-level> <assembly-status>Chromosome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Consiglio Nazionale delle Ricerche</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._ruber_YC-YT1",
+    "assembly": {
+      "uid": "1987981",
+      "rsuid": "7496218",
+      "gbuid": "7478208",
+      "assemblyaccession": "GCF_003586525.1",
+      "lastmajorreleaseaccession": "GCF_003586525.1",
+      "latestaccession": "",
+      "chainid": "3586525",
+      "assemblyname": "ASM358652v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1830",
+      "organism": "Rhodococcus ruber (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1830",
+      "speciesname": "Rhodococcus ruber",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA401381",
+          "bioprojectid": 401381
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN07604018",
+      "biosampleid": "7604018",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "YC-YT1"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "128",
+      "partialgenomerepresentation": "false",
+      "primary": "7496208",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2018/09/21 00:00",
+      "asmreleasedate_refseq": "2018/09/25 00:00",
+      "seqreleasedate": "2018/09/21 00:00",
+      "asmupdatedate": "2018/09/25 00:00",
+      "submissiondate": "2018/09/21 00:00",
+      "lastupdatedate": "2018/09/25 00:00",
+      "submitterorganization": "Chinese Academy of Agricultural Sciences",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_003586525.1",
+        "refseq": "GCF_003586525.1",
+        "similarity": "identical"
+      },
+      "contign50": 5669852,
+      "scaffoldn50": 5669852,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/586/525/GCA_003586525.1_ASM358652v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1/GCF_003586525.1_ASM358652v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1/GCF_003586525.1_ASM358652v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA79F9943301470035865259898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5669852</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5669852</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5907935</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5907935</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1/GCF_003586525.1_ASM358652v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/586/525/GCA_003586525.1_ASM358652v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/586/525/GCF_003586525.1_ASM358652v1/GCF_003586525.1_ASM358652v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Chinese Academy of Agricultural Sciences</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._P14",
+    "assembly": {
+      "uid": "1424141",
+      "rsuid": "5612318",
+      "gbuid": "5602288",
+      "assemblyaccession": "GCF_002741725.1",
+      "lastmajorreleaseaccession": "GCF_002741725.1",
+      "latestaccession": "",
+      "chainid": "2741725",
+      "assemblyname": "ASM274172v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1830",
+      "organism": "Rhodococcus ruber (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1830",
+      "speciesname": "Rhodococcus ruber",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA415879",
+          "bioprojectid": 415879
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN07836922",
+      "biosampleid": "7836922",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "P14"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "10",
+      "partialgenomerepresentation": "false",
+      "primary": "5612308",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2017/11/02 00:00",
+      "asmreleasedate_refseq": "2017/11/05 00:00",
+      "seqreleasedate": "2017/11/02 00:00",
+      "asmupdatedate": "2017/11/05 00:00",
+      "submissiondate": "2017/11/02 00:00",
+      "lastupdatedate": "2017/11/05 00:00",
+      "submitterorganization": "shantou university",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_002741725.1",
+        "refseq": "GCF_002741725.1",
+        "similarity": "identical"
+      },
+      "contign50": 5522075,
+      "scaffoldn50": 5522075,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/741/725/GCA_002741725.1_ASM274172v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1/GCF_002741725.1_ASM274172v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1/GCF_002741725.1_ASM274172v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA79F9944779240027417259898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5522075</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5522075</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5522075</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5522075</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1/GCF_002741725.1_ASM274172v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/002/741/725/GCA_002741725.1_ASM274172v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/002/741/725/GCF_002741725.1_ASM274172v1/GCF_002741725.1_ASM274172v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>shantou university</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._ruber_R1",
+    "assembly": {
+      "uid": "5501151",
+      "rsuid": "16101188",
+      "gbuid": "15961988",
+      "assemblyaccession": "GCF_006351985.2",
+      "lastmajorreleaseaccession": "GCF_006351985.2",
+      "latestaccession": "",
+      "chainid": "6351985",
+      "assemblyname": "ASM635198v2",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1830",
+      "organism": "Rhodococcus ruber (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1830",
+      "speciesname": "Rhodococcus ruber",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA527802",
+          "bioprojectid": 527802
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN11160054",
+      "biosampleid": "11160054",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "R1"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "1",
+      "partialgenomerepresentation": "false",
+      "primary": "16101178",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/01/28 00:00",
+      "asmreleasedate_refseq": "2020/01/30 00:00",
+      "seqreleasedate": "2019/12/05 00:00",
+      "asmupdatedate": "2020/01/30 00:00",
+      "submissiondate": "2019/12/05 00:00",
+      "lastupdatedate": "2020/01/30 00:00",
+      "submitterorganization": "Universidad Tecnologica Metropolitana (UTEM)",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_006351985.2",
+        "refseq": "GCF_006351985.2",
+        "similarity": "identical"
+      },
+      "contign50": 5352622,
+      "scaffoldn50": 5352622,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/006/351/985/GCA_006351985.2_ASM635198v2",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2/GCF_006351985.2_ASM635198v2_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2/GCF_006351985.2_ASM635198v2_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA79F9946473770063519859797",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5352622</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">3</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5352622</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5564747</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5564747</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2/GCF_006351985.2_ASM635198v2_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/006/351/985/GCA_006351985.2_ASM635198v2</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/006/351/985/GCF_006351985.2_ASM635198v2/GCF_006351985.2_ASM635198v2_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Universidad Tecnologica Metropolitana (UTEM)</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._Q1",
+    "assembly": {
+      "uid": "2255291",
+      "rsuid": "8544878",
+      "gbuid": "8467638",
+      "assemblyaccession": "GCF_004153645.1",
+      "lastmajorreleaseaccession": "GCF_004153645.1",
+      "latestaccession": "",
+      "chainid": "4153645",
+      "assemblyname": "ASM415364v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "2508718",
+      "organism": "Rhodococcus sp. Q1 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "2508718",
+      "speciesname": "Rhodococcus sp. Q1",
+      "assemblytype": "haploid",
+      "assemblystatus": "Scaffold",
+      "assemblystatussort": 6,
+      "wgs": "SDMJ01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA515506",
+          "bioprojectid": 515506
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN10756431",
+      "biosampleid": "10756431",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "culture-collection",
+            "sub_value": "ATCC:49988"
+          },
+          {
+            "sub_type": "strain",
+            "sub_value": "Q1"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "409",
+      "partialgenomerepresentation": "false",
+      "primary": "8544868",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2019/02/11 00:00",
+      "asmreleasedate_refseq": "2019/02/19 00:00",
+      "seqreleasedate": "2019/02/11 00:00",
+      "asmupdatedate": "2019/02/19 00:00",
+      "submissiondate": "2019/02/11 00:00",
+      "lastupdatedate": "2019/02/19 00:00",
+      "submitterorganization": "University of Chicago/Argonne national Lab",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_004153645.1",
+        "refseq": "GCF_004153645.1",
+        "similarity": "identical"
+      },
+      "contign50": 402565,
+      "scaffoldn50": 792857,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/153/645/GCA_004153645.1_ASM415364v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1/GCF_004153645.1_ASM415364v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1/GCF_004153645.1_ASM415364v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C6XFFFF9995974340041536459898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">32</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">5</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">402565</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">26</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">26</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">3</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">792857</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">4969798</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">4969218</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1/GCF_004153645.1_ASM415364v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/004/153/645/GCA_004153645.1_ASM415364v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/004/153/645/GCF_004153645.1_ASM415364v1/GCF_004153645.1_ASM415364v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>8</assembly-level> <assembly-status>Scaffold</assembly-status> <representative-status>na</representative-status> <submitter-organization>University of Chicago/Argonne national Lab</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._rhodochrous_ATCC_BAA870",
+    "assembly": {
+      "uid": "5466281",
+      "rsuid": "15849388",
+      "gbuid": "15803828",
+      "assemblyaccession": "GCF_009883715.1",
+      "lastmajorreleaseaccession": "GCF_009883715.1",
+      "latestaccession": "",
+      "chainid": "9883715",
+      "assemblyname": "ASM988371v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1829",
+      "organism": "Rhodococcus rhodochrous (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1829",
+      "speciesname": "Rhodococcus rhodochrous",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA487734",
+          "bioprojectid": 487734
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN09909133",
+      "biosampleid": "9909133",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "culture-collection",
+            "sub_value": "ATCC:BAA870"
+          },
+          {
+            "sub_type": "strain",
+            "sub_value": "ATCC BAA870"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "927",
+      "partialgenomerepresentation": "false",
+      "primary": "15849378",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/01/15 00:00",
+      "asmreleasedate_refseq": "2020/01/17 00:00",
+      "seqreleasedate": "2020/01/15 00:00",
+      "asmupdatedate": "2020/01/17 00:00",
+      "submissiondate": "2020/01/15 00:00",
+      "lastupdatedate": "2020/01/17 00:00",
+      "submitterorganization": "CSIR",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_009883715.1",
+        "refseq": "GCF_009883715.1",
+        "similarity": "identical"
+      },
+      "contign50": 5370536,
+      "scaffoldn50": 5370536,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/883/715/GCA_009883715.1_ASM988371v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1/GCF_009883715.1_ASM988371v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1/GCF_009883715.1_ASM988371v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XB1AB9946294630098837159898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5370536</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5370536</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5903823</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5903823</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1/GCF_009883715.1_ASM988371v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/883/715/GCA_009883715.1_ASM988371v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/883/715/GCF_009883715.1_ASM988371v1/GCF_009883715.1_ASM988371v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>CSIR</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._pyridinivorans_5Ap",
+    "assembly": {
+      "uid": "8384401",
+      "rsuid": "22907498",
+      "gbuid": "22838208",
+      "assemblyaccession": "GCF_015169995.1",
+      "lastmajorreleaseaccession": "GCF_015169995.1",
+      "latestaccession": "",
+      "chainid": "15169995",
+      "assemblyname": "ASM1516999v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "103816",
+      "organism": "Rhodococcus pyridinivorans (high G+C Gram-positive bacteria)",
+      "speciestaxid": "103816",
+      "speciesname": "Rhodococcus pyridinivorans",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA670094",
+          "bioprojectid": 670094
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN16483867",
+      "biosampleid": "16483867",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "5Ap"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "100",
+      "partialgenomerepresentation": "false",
+      "primary": "22907488",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/11/02 00:00",
+      "asmreleasedate_refseq": "2020/11/04 00:00",
+      "seqreleasedate": "2020/11/02 00:00",
+      "asmupdatedate": "2020/11/04 00:00",
+      "submissiondate": "2020/11/02 00:00",
+      "lastupdatedate": "2020/11/04 00:00",
+      "submitterorganization": "Belarusian State University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_015169995.1",
+        "refseq": "GCF_015169995.1",
+        "similarity": "identical"
+      },
+      "contign50": 5220735,
+      "scaffoldn50": 5220735,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/169/995/GCA_015169995.1_ASM1516999v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1/GCF_015169995.1_ASM1516999v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1/GCF_015169995.1_ASM1516999v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA49F9947792640151699959898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5220735</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5220735</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5922266</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5922266</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1/GCF_015169995.1_ASM1516999v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/015/169/995/GCA_015169995.1_ASM1516999v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/015/169/995/GCF_015169995.1_ASM1516999v1/GCF_015169995.1_ASM1516999v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Belarusian State University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._pyridinivorans_B403",
+    "assembly": {
+      "uid": "9108181",
+      "rsuid": "24570618",
+      "gbuid": "24512808",
+      "assemblyaccession": "GCF_016598695.1",
+      "lastmajorreleaseaccession": "GCF_016598695.1",
+      "latestaccession": "",
+      "chainid": "16598695",
+      "assemblyname": "ASM1659869v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "103816",
+      "organism": "Rhodococcus pyridinivorans (high G+C Gram-positive bacteria)",
+      "speciestaxid": "103816",
+      "speciesname": "Rhodococcus pyridinivorans",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA687595",
+          "bioprojectid": 687595
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN17150706",
+      "biosampleid": "17150706",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "B403"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "200",
+      "partialgenomerepresentation": "false",
+      "primary": "24570608",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2021/01/10 00:00",
+      "asmreleasedate_refseq": "2021/01/14 00:00",
+      "seqreleasedate": "2021/01/10 00:00",
+      "asmupdatedate": "2021/01/14 00:00",
+      "submissiondate": "2021/01/10 00:00",
+      "lastupdatedate": "2021/01/14 00:00",
+      "submitterorganization": "Hubei University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_016598695.1",
+        "refseq": "GCF_016598695.1",
+        "similarity": "identical"
+      },
+      "contign50": 4944495,
+      "scaffoldn50": 4944495,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/598/695/GCA_016598695.1_ASM1659869v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1/GCF_016598695.1_ASM1659869v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1/GCF_016598695.1_ASM1659869v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA49F9950555040165986959898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">4944495</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">4944495</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5078695</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5078695</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1/GCF_016598695.1_ASM1659869v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/016/598/695/GCA_016598695.1_ASM1659869v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/016/598/695/GCF_016598695.1_ASM1659869v1/GCF_016598695.1_ASM1659869v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Hubei University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._hoagii_WY",
+    "assembly": {
+      "uid": "3932781",
+      "rsuid": "12842618",
+      "gbuid": "12323488",
+      "assemblyaccession": "GCF_007197835.1",
+      "lastmajorreleaseaccession": "GCF_007197835.1",
+      "latestaccession": "",
+      "chainid": "7197835",
+      "assemblyname": "ASM719783v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "43767",
+      "organism": "Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria)",
+      "speciestaxid": "43767",
+      "speciesname": "Rhodococcus (subgen. Prescottella) equi",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA554230",
+          "bioprojectid": 554230
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN12259024",
+      "biosampleid": "12259024",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "WY"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "50",
+      "partialgenomerepresentation": "false",
+      "primary": "12842608",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2019/07/21 00:00",
+      "asmreleasedate_refseq": "2019/07/30 00:00",
+      "seqreleasedate": "2019/07/21 00:00",
+      "asmupdatedate": "2026/09/18 00:00",
+      "submissiondate": "2019/07/21 00:00",
+      "lastupdatedate": "2026/09/18 00:00",
+      "submitterorganization": "Wenzhou Medical University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_007197835.1",
+        "refseq": "GCF_007197835.1",
+        "similarity": "identical"
+      },
+      "contign50": 5131576,
+      "scaffoldn50": 5131576,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/197/835/GCA_007197835.1_ASM719783v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1/GCF_007197835.1_ASM719783v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1/GCF_007197835.1_ASM719783v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA8A19948684230071978359898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5131576</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">2</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5131576</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5213571</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5213571</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1/GCF_007197835.1_ASM719783v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/007/197/835/GCA_007197835.1_ASM719783v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/007/197/835/GCF_007197835.1_ASM719783v1/GCF_007197835.1_ASM719783v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Wenzhou Medical University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._hoagii_P2117036",
+    "assembly": {
+      "uid": "12381911",
+      "rsuid": "32440408",
+      "gbuid": "32423458",
+      "assemblyaccession": "GCF_022691685.1",
+      "lastmajorreleaseaccession": "GCF_022691685.1",
+      "latestaccession": "",
+      "chainid": "22691685",
+      "assemblyname": "ASM2269168v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "43767",
+      "organism": "Rhodococcus (subgen. Prescottella) equi (high G+C Gram-positive bacteria)",
+      "speciestaxid": "43767",
+      "speciesname": "Rhodococcus (subgen. Prescottella) equi",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA802590",
+          "bioprojectid": 802590
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN25558261",
+      "biosampleid": "25558261",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "P2117036"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "68",
+      "partialgenomerepresentation": "false",
+      "primary": "32440398",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2022/03/24 00:00",
+      "asmreleasedate_refseq": "2022/03/26 00:00",
+      "seqreleasedate": "2022/03/24 00:00",
+      "asmupdatedate": "2026/09/18 00:00",
+      "submissiondate": "2022/03/24 00:00",
+      "lastupdatedate": "2026/09/18 00:00",
+      "submitterorganization": "Penn State University",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_022691685.1",
+        "refseq": "GCF_022691685.1",
+        "similarity": "identical"
+      },
+      "contign50": 5142908,
+      "scaffoldn50": 5142908,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/691/685/GCA_022691685.1_ASM2269168v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1/GCF_022691685.1_ASM2269168v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1/GCF_022691685.1_ASM2269168v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XA8A19948570910226916859898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">5142908</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">1</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">5142908</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5142908</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5142908</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1/GCF_022691685.1_ASM2269168v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/022/691/685/GCA_022691685.1_ASM2269168v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/022/691/685/GCF_022691685.1_ASM2269168v1/GCF_022691685.1_ASM2269168v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Penn State University</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._Eu-32",
+    "assembly": {
+      "uid": "1832611",
+      "rsuid": "6950698",
+      "gbuid": "6943358",
+      "assemblyaccession": "GCF_003336925.1",
+      "lastmajorreleaseaccession": "GCF_003336925.1",
+      "latestaccession": "",
+      "chainid": "3336925",
+      "assemblyname": "ASM333692v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1017319",
+      "organism": "Rhodococcus sp. Eu-32 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1017319",
+      "speciesname": "Rhodococcus sp. Eu-32",
+      "assemblytype": "haploid",
+      "assemblystatus": "Contig",
+      "assemblystatussort": 6,
+      "wgs": "QGNK01",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA472681",
+          "bioprojectid": 472681
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN09240609",
+      "biosampleid": "9240609",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "Eu-32"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "172",
+      "partialgenomerepresentation": "false",
+      "primary": "6950688",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2018/07/24 00:00",
+      "asmreleasedate_refseq": "2018/07/26 00:00",
+      "seqreleasedate": "2018/07/24 00:00",
+      "asmupdatedate": "2026/09/26 00:00",
+      "submissiondate": "2018/07/24 00:00",
+      "lastupdatedate": "2026/09/26 00:00",
+      "submitterorganization": "National Institute for Biotechnology and Genetic Engineering",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation",
+        "wgs"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_003336925.1",
+        "refseq": "GCF_003336925.1",
+        "similarity": "identical"
+      },
+      "contign50": 239284,
+      "scaffoldn50": 239284,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/336/925/GCA_003336925.1_ASM333692v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1/GCF_003336925.1_ASM333692v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1/GCF_003336925.1_ASM333692v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C6XFFFF9997607150033369259898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">83</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">9</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">239284</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">83</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">83</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">9</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">239284</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">5612319</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">5612319</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1/GCF_003336925.1_ASM333692v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/336/925/GCA_003336925.1_ASM333692v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/336/925/GCF_003336925.1_ASM333692v1/GCF_003336925.1_ASM333692v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>1</assembly-level> <assembly-status>Contig</assembly-status> <representative-status>na</representative-status> <submitter-organization>National Institute for Biotechnology and Genetic Engineering</submitter-organization> <taxonomy-check-status>Inconclusive</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._WAY2",
+    "assembly": {
+      "uid": "5454881",
+      "rsuid": "15858158",
+      "gbuid": "15779738",
+      "assemblyaccession": "GCF_009859915.1",
+      "lastmajorreleaseaccession": "GCF_009859915.1",
+      "latestaccession": "",
+      "chainid": "9859915",
+      "assemblyname": "ASM985991v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "2663121",
+      "organism": "Rhodococcus sp. WAY2 (high G+C Gram-positive bacteria)",
+      "speciestaxid": "2663121",
+      "speciesname": "Rhodococcus sp. WAY2",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA580179",
+          "bioprojectid": 580179
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN13151932",
+      "biosampleid": "13151932",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "WAY2"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "232",
+      "partialgenomerepresentation": "false",
+      "primary": "15858148",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2020/01/13 00:00",
+      "asmreleasedate_refseq": "2020/01/19 00:00",
+      "seqreleasedate": "2020/01/13 00:00",
+      "asmupdatedate": "2020/01/19 00:00",
+      "submissiondate": "2020/01/13 00:00",
+      "lastupdatedate": "2020/01/19 00:00",
+      "submitterorganization": "Universidad Autonoma de Madrid",
+      "refseq_category": "na",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "",
+      "synonym": {
+        "genbank": "GCA_009859915.1",
+        "refseq": "GCF_009859915.1",
+        "similarity": "identical"
+      },
+      "contign50": 6622033,
+      "scaffoldn50": 6622033,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/859/915/GCA_009859915.1_ASM985991v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1/GCF_009859915.1_ASM985991v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1/GCF_009859915.1_ASM985991v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "5C1XFFFF9933779660098599159898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6622033</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">5</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6622033</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">8443333</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">8443333</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1/GCF_009859915.1_ASM985991v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/009/859/915/GCA_009859915.1_ASM985991v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/009/859/915/GCF_009859915.1_ASM985991v1/GCF_009859915.1_ASM985991v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>na</representative-status> <submitter-organization>Universidad Autonoma de Madrid</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  },
+  {
+    "label": "R._sp._S2-17",
+    "assembly": {
+      "uid": "1701121",
+      "rsuid": "6576588",
+      "gbuid": "6500518",
+      "assemblyaccession": "GCF_003130705.1",
+      "lastmajorreleaseaccession": "GCF_003130705.1",
+      "latestaccession": "",
+      "chainid": "3130705",
+      "assemblyname": "ASM313070v1",
+      "ucscname": "",
+      "ensemblname": "",
+      "taxid": "1990687",
+      "organism": "Rhodococcus oxybenzonivorans (high G+C Gram-positive bacteria)",
+      "speciestaxid": "1990687",
+      "speciesname": "Rhodococcus oxybenzonivorans",
+      "assemblytype": "haploid",
+      "assemblystatus": "Complete Genome",
+      "assemblystatussort": 1,
+      "wgs": "",
+      "gb_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA386772",
+          "bioprojectid": 386772
+        }
+      ],
+      "gb_projects": [],
+      "rs_bioprojects": [
+        {
+          "bioprojectaccn": "PRJNA224116",
+          "bioprojectid": 224116
+        }
+      ],
+      "rs_projects": [],
+      "biosampleaccn": "SAMN07126182",
+      "biosampleid": "7126182",
+      "biosource": {
+        "infraspecieslist": [
+          {
+            "sub_type": "strain",
+            "sub_value": "S2-17"
+          }
+        ],
+        "sex": "",
+        "isolate": ""
+      },
+      "coverage": "81",
+      "partialgenomerepresentation": "false",
+      "primary": "6576578",
+      "assemblydescription": "",
+      "releaselevel": "Major",
+      "releasetype": "Major",
+      "asmreleasedate_genbank": "2018/05/17 00:00",
+      "asmreleasedate_refseq": "2018/05/30 00:00",
+      "seqreleasedate": "2018/05/17 00:00",
+      "asmupdatedate": "2018/05/30 00:00",
+      "submissiondate": "2018/05/17 00:00",
+      "lastupdatedate": "2018/05/30 00:00",
+      "submitterorganization": "Chung-Ang university",
+      "refseq_category": "reference genome",
+      "anomalouslist": [],
+      "exclfromrefseq": [],
+      "propertylist": [
+        "from-type",
+        "full-genome-representation",
+        "genbank_has_annotation",
+        "has-chromosome",
+        "has-plasmid",
+        "has_annotation",
+        "latest",
+        "latest_genbank",
+        "latest_refseq",
+        "reference",
+        "refseq_has_annotation"
+      ],
+      "fromtype": "assembly from type material",
+      "synonym": {
+        "genbank": "GCA_003130705.1",
+        "refseq": "GCF_003130705.1",
+        "similarity": "identical"
+      },
+      "contign50": 6611769,
+      "scaffoldn50": 6611769,
+      "annotrpturl": "",
+      "ftppath_genbank": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/130/705/GCA_003130705.1_ASM313070v1",
+      "ftppath_refseq": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1",
+      "ftppath_assembly_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1/GCF_003130705.1_ASM313070v1_assembly_report.txt",
+      "ftppath_stats_rpt": "ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1/GCF_003130705.1_ASM313070v1_assembly_stats.txt",
+      "ftppath_regions_rpt": "",
+      "busco": {
+        "refseqannotationrelease": "",
+        "buscolineage": "",
+        "buscover": "",
+        "complete": "",
+        "singlecopy": "",
+        "duplicated": "",
+        "fragmented": "",
+        "missing": "",
+        "totalcount": ""
+      },
+      "sortorder": "1C1TC4B99933882300031307059898",
+      "meta": " <Stats> <Stat category=\"alt_loci_count\" sequence_tag=\"all\">0</Stat> <Stat category=\"chromosome_count\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"contig_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"contig_n50\" sequence_tag=\"all\">6611769</Stat> <Stat category=\"non_chromosome_replicon_count\" sequence_tag=\"all\">3</Stat> <Stat category=\"replicon_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"all\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"placed\">4</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unlocalized\">0</Stat> <Stat category=\"scaffold_count\" sequence_tag=\"unplaced\">0</Stat> <Stat category=\"scaffold_l50\" sequence_tag=\"all\">1</Stat> <Stat category=\"scaffold_n50\" sequence_tag=\"all\">6611769</Stat> <Stat category=\"total_length\" sequence_tag=\"all\">8014224</Stat> <Stat category=\"ungapped_length\" sequence_tag=\"all\">8014224</Stat> </Stats> <FtpSites>   <FtpPath type=\"Assembly_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1/GCF_003130705.1_ASM313070v1_assembly_report.txt</FtpPath>   <FtpPath type=\"GenBank\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/003/130/705/GCA_003130705.1_ASM313070v1</FtpPath>   <FtpPath type=\"RefSeq\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1</FtpPath>   <FtpPath type=\"Stats_rpt\">ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCF/003/130/705/GCF_003130705.1_ASM313070v1/GCF_003130705.1_ASM313070v1_assembly_stats.txt</FtpPath> </FtpSites> <assembly-level>90</assembly-level> <assembly-status>Complete Genome</assembly-status> <representative-status>reference genome</representative-status> <submitter-organization>Chung-Ang university</submitter-organization> <taxonomy-check-status>OK</taxonomy-check-status>    "
+    },
+    "strain_verified_by": null
+  }
+]
