@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "taxa": 30,
+  "ingroup": 29,
+  "outgroup": "AF430019.1",
+  "bootstrap_replicates": 1000,
+  "effective_alignment_sites": 1484,
+  "bootstrap_support_units": "proportion (0..1)",
+  "unique_ingroup_sequences": 17,
+  "pairwise_distances_checked": 435,
+  "maximum_rooting_distance_error": 1.9883122925890007e-12,
+  "all_source_sequences_preserved_in_alignment": true,
+  "all_taxa_preserved_in_collapsed_display": true,
+  "minimum_support": 0.392,
+  "maximum_support": 1.0
+}

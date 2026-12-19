@@ -1,0 +1,2 @@
+biopython==1.89
+matplotlib==3.11.2

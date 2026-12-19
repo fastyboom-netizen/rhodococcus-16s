@@ -1,0 +1,3 @@
+Started Sat Dec 19 14:00:04 2026
+E:/Games/MEGA12/muscleWin64.exe -in C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\rhodococcus-16s\phylogeny\inputs\30_sequences_unaligned.fasta -out C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\rhodococcus-16s\phylogeny\alignment\30_sequences_full.fasta -maxiters 16 -log C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\rhodococcus-16s\phylogeny\alignment\muscle.log 
+Finished Sat Dec 19 14:00:10 2026

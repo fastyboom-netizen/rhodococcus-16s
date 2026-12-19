@@ -1,0 +1,99 @@
+;   MEGA-CC (Molecular Evolutionary Genetics Analysis Compute Core)
+;
+;   Suggested Citation for MEGA-CC 12:
+;
+;   Kumar S, Stecher G, Suleski M, Sanderford M, Sharma S, and Tamura K.
+;   Molecular Evolutionary Genetics Analysis Version 12 for adaptive and green computing.
+;   Molecular Biology and Evolution (2024) (in review)
+;
+;   Kumar S, Stecher G, Peterson D, and Tamura K
+;   MEGA-CC: Computing Core of Molecular Evolutionary Genetics Analysis Program for Automated and Iterative Data Analysis
+;   Bioinformatics (2012) 28:2685-2686 (Epub 2012 Aug 24)
+
+[Application Info]
+
+	Version                                 = 12.0.4
+	Build                                   = 12241219-x86_64
+	User Interface                          = CommandLine
+	Operating System                        = windows
+
+[General Info]
+
+	Data Type                               = nucleotide (non-coding)
+	No. of Taxa                             =       30
+	No. of Sites                            =    1 484
+	Data File                               = 'C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\rhodococcus-16s\phylogeny\alignment\30_sequences_trimmed.meg'
+	Settings File                           = 'C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\rhodococcus-16s\phylogeny\settings\ml_TN93_G_bootstrap1000.mao'
+	Command Line                            = C:\Users\FastyBOOM\Documents\ChatGPT\Математические методы Николайчук\work\phylogeny\megacc.exe -a ..\..\rhodococcus-16s\phylogeny\settings\ml_TN93_G_bootstrap1000.mao -d ..\..\rhodococcus-16s\phylogeny\alignment\30_sequences_trimmed.meg -g ..\..\rhodococcus-16s\phylogeny\settings\outgroup.txt -o ..\..\rhodococcus-16s\phylogeny\results\ML_TN93_G_1000 -s
+
+[Analysis Settings]
+
+	Analysis                                = Phylogeny Reconstruction
+	Statistical Method                      = Maximum Likelihood
+	Test of Phylogeny                       = Standard Bootstrap (slow)
+	Bootstrap Replicates                    = 1000
+	Substitutions Type                      = Nucleotide
+	Model/Method                            = Tamura-Nei model
+	Rates among Sites                       = Gamma Distributed (G)
+	No of Discrete Gamma Categories         = 5
+	Gaps/Missing Data                       = Complete deletion
+	Site Coverage Cutoff (%)                = Not Applicable
+	ML Heuristic Method                     = Nearest-Neighbor-Interchange (NNI)
+	Initial Tree for ML                     = Make initial tree automatically (Default - NJ/BioNJ)
+	Branch Swap Filter                      = None
+	Number of Threads                       = 4
+	Has Time Limit                          = False
+	Maximum Execution Time                  = -1
+	datatype                                = snNucleotide
+	containsCodingNuc                       = False
+	MissingBaseSymbol                       = ?
+	IdenticalBaseSymbol                     = .
+	GapSymbol                               = -
+
+[Analysis Statistics]
+
+	Start Time                              = 19.12.2026 19:17:27
+	End Time                                = 19.12.2026 19:44:12
+	Execution Time                          = 1604.702 (seconds)
+	Peak Memory Used(Working Set)           = 1389.492 (MB)
+	ML Tree Search Start Time               = 19.12.2026 19:17:27
+	ML Tree Search End Time                 = 19.12.2026 19:17:30
+	ML Tree Search Execution Time           =    3.008 (seconds)
+	ML Tree Search Memory Used              =    5.387 (MB)
+	ML Bootstrap Start Time                 = 19.12.2026 19:17:27
+	ML Bootstrap End Time                   = 19.12.2026 19:44:12
+	ML Bootstrap Execution Time             = 1604.671 (seconds)
+	ML Bootstrap Memory Used                = 1374.547 (MB)
+	Sum of branch lengths                   =    0.258
+	Model                                   = Tamura-Nei (1993) model (+G)
+	No. of params                           =       63
+	No. of rates                            =        5
+	AICc                                    = 7073.067
+	BIC                                     = 7621.218
+	LnL                                     = -3473.443
+	No. of sites                            = 1 484
+	No. of common sites                     = 1 484
+	No. of invar sites                      = 1 343
+	No. of gap sites                        = 0
+	Site coverage                           = 30
+	Use invar                               = False
+	Invar                                   = n/a
+	Gamma                                   = 0.05290
+	Ts/Tv                                   =    2.467
+	Rate[1]                                 = 0.00
+	Rate[2]                                 = 0.00
+	Rate[3]                                 = 0.00
+	Rate[4]                                 = 0.03
+	Rate[5]                                 = 4.97
+	r(A->T)                                 = 0.02617286495814
+	r(A->C)                                 = 0.034050527365068
+	r(A->G)                                 = 0.139761551150333
+	r(T->A)                                 = 0.031122051442682
+	r(T->C)                                 = 0.277612949387064
+	r(T->G)                                 = 0.0470576858143919
+	r(C->A)                                 = 0.031122051442682
+	r(C->T)                                 = 0.213386599186496
+	r(C->G)                                 = 0.0470576858143919
+	r(G->A)                                 = 0.0924326411155436
+	r(G->T)                                 = 0.02617286495814
+	r(G->C)                                 = 0.034050527365068

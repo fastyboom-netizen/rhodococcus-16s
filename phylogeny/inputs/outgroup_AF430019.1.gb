@@ -1,0 +1,62 @@
+LOCUS       AF430019                1492 bp    DNA     linear   BCT 12-MAR-2019
+DEFINITION  Nocardia asteroides NBRC 15531 strain DSM 43757 16S ribosomal RNA
+            gene, complete sequence.
+ACCESSION   AF430019
+VERSION     AF430019.1
+KEYWORDS    .
+SOURCE      Nocardia asteroides NBRC 15531
+  ORGANISM  Nocardia asteroides NBRC 15531
+            Bacteria; Bacillati; Actinomycetota; Actinomycetes;
+            Mycobacteriales; Nocardiaceae; Nocardia.
+REFERENCE   1  (bases 1 to 1492)
+  AUTHORS   Roth,A., Andrees,S., Kroppenstedt,R.M., Harmsen,D. and Mauch,H.
+  TITLE     Phylogeny of the genus Nocardia based on reassessed 16S rRNA gene
+            sequences reveals underspeciation and division of strains
+            classified as Nocardia asteroides into three established species
+            and two unnamed taxons
+  JOURNAL   J. Clin. Microbiol. 41 (2), 851-856 (2003)
+   PUBMED   12574299
+REFERENCE   2  (bases 1 to 1492)
+  AUTHORS   Andrees,S. and Roth,A.
+  TITLE     Direct Submission
+  JOURNAL   Submitted (08-OCT-2001) Zentralklinik Emil v. Behring, Institut
+            fuer Mikrobiologie und Immunologie, Zum Heckeshorn 33, Berlin
+            14109, Germany
+FEATURES             Location/Qualifiers
+     source          1..1492
+                     /organism="Nocardia asteroides NBRC 15531"
+                     /mol_type="genomic DNA"
+                     /strain="DSM 43757"
+                     /type_material="type strain of Nocardia asteroides"
+                     /db_xref="taxon:1110697"
+                     /note="type strain"
+     rRNA            1..1492
+                     /product="16S ribosomal RNA"
+ORIGIN      
+        1 gacgaacgct ggcggcgtgc ttaacacatg caagtcgagc ggtaaggccc ttcggggtac
+       61 acgagcggcg aacgggtgag taacacgtgg gtgatctgcc tcgtacttcg ggataagcct
+      121 gggaaactgg gtctaatacc ggatatgacc ttcggatgca tgtctgaggg tggaaagatt
+      181 tatcggtacg agatgggccc gcggcctatc agcttgttgg tggggtaatg gcctaccaag
+      241 gcgacgacgg gtagccggcc tgagagggcg accggccaca ctgggactga gacacggccc
+      301 agactcctac gggaggcagc agtggggaat attgcacaat gggcgaaagc ctgatgcagc
+      361 gacgccgcgt gagggatgac ggccttcggg ttgtaaacct ctttcgacag ggacgaagcg
+      421 caagtgacgg tacctgtaga agaagcaccg gccaactacg tgccagcagc cgcggtaata
+      481 cgtagggtgc gagcgttgtc cggaattact gggcgtaaag agcttgtagg cggttcgtcg
+      541 cgtcgttcgt gaaaacttgg ggctcaaccc caagcttgcg ggcgatacgg gcggactaga
+      601 gtacttcagg ggagactgga attcctggtg tagcggtgaa atgcgcagat atcaggagga
+      661 acaccggtgg cgaaggcggg tctctgggaa gtaactgacg ctgagaagcg aaagcgtggg
+      721 tagcgaacag gattagatac cctggtagtc cacgccgtaa acggtgggta ctaggtgtgg
+      781 gtttccttcc acgggatccg tgccgtagct aacgcattaa gtaccccgcc tggggagtac
+      841 ggccgcaagg ctaaaactca aaggaattga cgggggcccg cacaagcggc ggagcatgtg
+      901 gattaattcg atgcaacgcg aagaacctta cctgggtttg acatacaccg gaaacctgca
+      961 gagatgtagg cccccttgtg gtcggtgtac aggtggtgca tggctgtcgt cagctcgtgt
+     1021 cgtgagatgt tgggttaagt cccgcaacga gcgcaaccct tatcttatgt tgccagcgcg
+     1081 taatggcggg gactcgtgag agactgccgg ggtcaactcg gaggaaggtg gggacgacgt
+     1141 caagtcatca tgccccttat gtccagggct tcacacatgc tacaatggcc ggtacagagg
+     1201 gctgcgatac cgtgaggtgg agcgaatccc ttaaagccgg tctcagttcg gatcggggtc
+     1261 tgcaactcga ccccgtgaag ttggagtcgc tagtaatcgc agatcagcaa cgctgcggtg
+     1321 aatacgttcc cgggccttgt acacaccgcc cgtcacgtca tgaaagtcgg taacacccga
+     1381 agccggtggc ctaacccttg tggagggagc cgtcgaaggt gggatcggcg attgggacga
+     1441 agtcgtaaca aggtagccgt accggaaggt gcggctggat cacctccttt ct
+//
+

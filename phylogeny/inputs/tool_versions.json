@@ -1,0 +1,18 @@
+{
+  "megacc": {
+    "version": "12.0.4",
+    "build": "12241219",
+    "platform": "Windows x86_64",
+    "source": "https://github.com/KumarMEGALab/MEGA-source-code/blob/master/MEGA12-source/WIN64/megacc.exe",
+    "git_blob_sha": "0df85a9f9edb07b55b23308da2b33cf344fdbf27",
+    "sha256": "dd1014985af0bfabbf33460e9ffd0c149c10a40fc8949180612366083c5a5b3a"
+  },
+  "muscle": {
+    "version": "3.8.31",
+    "source": "Bundled with installed MEGA 12.1.4",
+    "sha256": "bca041c70e2721ada1c8b1248de5b4c3ed5f1e21692435d3a20b4f5c086bc0ba"
+  },
+  "biopython": "1.89",
+  "matplotlib": "3.11.2",
+  "retrieved_date": "2026-12-19"
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "taxa": [
+      "T01",
+      "T02",
+      "T03"
+    ],
+    "names": [
+      "Rhodococcus rhodochrous ATCC 17895",
+      "Rhodococcus erythropolis PR4",
+      "Rhodococcus erythropolis FUR100"
+    ]
+  },
+  {
+    "taxa": [
+      "T04",
+      "T05",
+      "T08"
+    ],
+    "names": [
+      "Rhodococcus qingshengii VT6",
+      "Rhodococcus sp. BH4",
+      "Rhodococcus qingshengii djl-6"
+    ]
+  },
+  {
+    "taxa": [
+      "T10",
+      "T12"
+    ],
+    "names": [
+      "Rhodococcus sp. USK10",
+      "Rhodococcus sp. WB9"
+    ]
+  },
+  {
+    "taxa": [
+      "T11",
+      "T13",
+      "T14",
+      "T15"
+    ],
+    "names": [
+      "Rhodococcus opacus PD630",
+      "Rhodococcus opacus 3D",
+      "Rhodococcus opacus S8",
+      "Rhodococcus opacus R7"
+    ]
+  },
+  {
+    "taxa": [
+      "T16",
+      "T17"
+    ],
+    "names": [
+      "Rhodococcus jostii RHA1",
+      "Rhodococcus sp. DK17"
+    ]
+  },
+  {
+    "taxa": [
+      "T19",
+      "T20",
+      "T21"
+    ],
+    "names": [
+      "Rhodococcus ruber YC-YT1",
+      "Rhodococcus sp. P14",
+      "Rhodococcus ruber R1"
+    ]
+  },
+  {
+    "taxa": [
+      "T26",
+      "T27"
+    ],
+    "names": [
+      "Rhodococcus hoagii WY",
+      "Rhodococcus hoagii P2117036"
+    ]
+  }
+]
